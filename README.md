@@ -27,3 +27,7 @@ A six-month course for DaVinci Resolve (free version), 156 days, shot on a Sony 
 ## Rules
 - Do not commit Blackmagic training books or other copyrighted PDFs to this repository.
 - Do not commit personal footage or grades.
+
+## Install and offline use
+
+`manifest.webmanifest`, `sw.js` and `icons/` make the GitHub Pages site installable from the browser and usable offline. When a new script or style file is added, add it to the `FILES` list in `sw.js`.
