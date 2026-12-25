@@ -15,7 +15,7 @@ const DIAG=[
 [2,'A sound feels detached from the action.','The sound does not match what the viewer sees.','Replace or add a sound that fits the movement, then compare.','U'],
 [2,'A dark close-up is grainy after brightening.','Noise is brightened together with the picture.','Add light on set. Image noise reduction is [STUDIO-ONLY] (Colorist Guide 20, Lesson 8).','U'],
 [2,'Your .drp opens without any video elsewhere.','A .drp holds project data only.','Copy the media too, or make a project archive (.dra).','V:bm'],
-[3,'You cannot find a clip you know you have.','No metadata or keywords to search by.','Add keywords at import, then use bins built on them.','U'],
+[3,'You cannot find a clip you know you have.','No metadata or keywords to search by.','Add keywords at import, then use bins built on them.','V:bm'],
 [3,'One side of the product has a different color.','Two light colors on the same object.','Use one light color and block the other.','U'],
 [4,'Two people do not seem to look at each other.','The camera crossed to the other side of the action.','Keep every angle on the same side.','V:pur'],
 [4,'The dialogue cuts feel mechanical.','Sound and picture always change at the same instant.','Use J-cuts and L-cuts.','V:osu'],
