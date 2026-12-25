@@ -1,5 +1,4 @@
 // Month 1 (W01-W04): causal dependency graph, genre matrix, weekly briefs.
-SR.cg20=['Blackmagic Design, The Colorist Guide to DaVinci Resolve 20','https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Colorist-Guide.pdf','Manufacturer'];
 
 const NOTES={
  10:'Second camera: your phone is fine.',
@@ -9,7 +8,7 @@ const NOTES={
 };
 
 // Short source names used in the [source · section · status] tags
-const ID={bm:'BM Beginner\'s Guide 17',cg20:'BM Colorist Guide 20',fio:'Frame.io 2019',sh:'Sharman, Editing',shs:'Sharman, Sound',chi:'Chion',pur:'Purdue notes',osu:'Ohio State textbook',mur:'Murch (summary)'};
+const ID={yl:'Yale editing guide',rm18:'BM Reference Manual 18, ch. 16',rm12:'BM Reference Manual 12, ch. 17',pb:'Frame.io 2023',pre:'Frame.io 2024',asc:'ASC Shot Craft',bm:'BM Beginner\'s Guide 17',cg20:'BM Colorist Guide 20',fio:'Frame.io 2019',sh:'Sharman, Editing',shs:'Sharman, Sound',chi:'Chion',pur:'Purdue notes',osu:'Ohio State textbook',mur:'Murch (summary)'};
 const ver=(k,sec)=>' <a class="st" href="'+SR[k][1]+'" target="_blank" rel="noopener">'+ID[k]+' · '+sec+' · VERIFIED</a>';
 const unv=q=>' <span class="st u">UNVERIFIED · query: '+q+'</span>';
 
@@ -32,13 +31,13 @@ const M1={
   'Foley fills in sounds that are missing.'+ver('shs','Sound')],
  ceil:['Dark close-ups brightened in post show noise, so add light on set.'+unv('noise behaviour of the a6100'),
   'Image noise reduction needs Studio [STUDIO-ONLY]. Free workaround: more light and correct exposure.'+ver('cg20','Lesson 8, pp. 362-363'),
-  '+4 and +10 close-up filters give very thin focus.'+unv('diopter effect on focus distance and depth of field')],
+  '+4 and +10 close-up filters give very thin focus.'+ver('asc','diopters')],
  drill:'Play one pour muted, then with a wrong sound, then with the right one. Name what changes.',
- days:['Reorganize project and media; shoot 8 close-ups.','J-K-L editing.'+unv('BM Beginner\'s Guide 20, J-K-L'),'Second edit from your own checklist.','Color review.','Backup and Export Project: a .drp holds project data, not media.'+ver('bm','§ n/r')],
+ days:['Reorganize project and media; shoot 8 close-ups.','J-K-L editing.'+ver('bm','Lesson 4'),'Second edit from your own checklist.','Color review.','Backup and Export Project: a .drp holds project data, not media.'+ver('bm','§ n/r')],
  brief:[['40 min','Macro and SFX shoot (CPL, +4, PavoTube)'],['80 min','Edit, export, save the .drp']]},
 3:{genre:'Product spot, 20 s',it:'spot di prodotto',neu:'cataloging and template',old:'chain and backup',
  pre:'W01 and W02 finished and backed up.',
- theory:['Cataloging (catalogazione) lets you find a shot by what it is.'+unv('BM sections on Project Libraries, metadata, Smart Bins, Power Bins'),
+ theory:['Cataloging (catalogazione) lets you find a shot by what it is.'+ver('bm','Lesson 3')+ver('rm18','Project Libraries')+ver('pb','Power Bins'),
   'A .dra archive includes the media, a .drp does not.'+ver('bm','§ n/r')],
  ceil:['Mixed light on a product is hard to separate later, so use one color of light.'+unv('source on mixed lighting'),
   'Variable ND and polarizer can shift color.'+unv('source on VND and CPL color shift')],
@@ -50,7 +49,7 @@ const M1={
  theory:['J-cut and L-cut separate the sound cut from the picture cut.'+ver('osu','sound and editing'),
   'Ripple changes the total duration, Roll moves the cut point.'+ver('bm','§ n/r'),
   'Slip keeps position and duration.'+ver('bm','§ n/r'),
-  'Slide trim.'+unv('BM Editor\'s Guide 20, Slide'),
+  'Slide keeps the clip content and length and moves it.'+ver('rm12','Slide'),
   'Stay on one side of the action.'+ver('pur','§ n/r'),
   'Murch ranks emotion first.'+ver('mur','Rule of Six, secondary summary')],
  ceil:['Two faces share one white balance, so light both in the same way.'+unv('source on white balance with two subjects'),
@@ -75,11 +74,15 @@ const month1Html=()=>'<details class="wk" id="m1" style="--c:var(--g1)"><summary
  const inner=body;
  body=(w,d)=>{
   let h;
-  if(w>=2&&w<=4){
+  if(w>=2&&w<=4&&!L[w+'-'+d]){
    h='<div class="note">The full lesson for this day is not written yet. Below is the locked plan for the week.</div>'
     +(d<6?'<h3>Today\'s task</h3><p>'+M1[w].days[d-1]+'</p>':briefHtml(w))+weekTheory(w);
   }else{
    h=inner(w,d);
+   if(w>=2&&w<=4){
+    if(d===1)h='<details class="wk"><summary>Week '+w+' overview: genre, prerequisites, limits, drill</summary><div style="padding:0 12px 12px">'+weekTheory(w)+'</div></details>'+h;
+    if(d===6)h=briefHtml(w)+h;
+   }
    if(w===1&&d===6)h=briefHtml(1)+h;
    if(NOTES[w])h='<p class="note">'+NOTES[w]+'</p>'+h;
   }

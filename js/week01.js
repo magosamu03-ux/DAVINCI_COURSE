@@ -120,7 +120,7 @@ ask:['Why is a .drp not a backup of your video?','What is the difference between
 
 const link=k=>'<a href="'+SR[k][1]+'" target="_blank" rel="noopener">'+SR[k][0]+'</a>';
 const passage=([k,s])=>'<div class="src"><div class="q">'+(s[0]==='~'?'<em>Summary:</em> '+s.slice(1):s)+'</div><div class="who"><span class="tag">'+SR[k][2]+'</span>'+link(k)+'</div></div>';
-const KEYNOTE='<div class="note"><b>How to read a lesson.</b> Each idea starts with the <b>source</b>: a quoted passage, or a line marked Summary. <b>In plain words</b> is my explanation of it, so it is not part of the source. A dashed <b>Not verified</b> box holds practice for which I found no source. The books read are for Resolve 17 and 18, so your version may differ in places.</div>';
+const KEYNOTE='<div class="note"><b>How to read a lesson.</b> Each idea starts with the <b>source</b>: a quoted passage, or a line marked Summary. <b>In plain words</b> is my explanation of it, so it is not part of the source. A dashed <b>Not verified</b> box holds practice for which I found no source. The books read are for Resolve 17 and 18 (one trimming chapter is for Resolve 12 and is marked), so your version may differ in places.</div>';
 const lessonHtml=d=>{const x=DAY[d],used=[...new Set(x.topics.flatMap(t=>t[1].map(p=>p[0])).concat(x.docs.map(r=>r[2])))];
  return '<p class="mute">About 2 hours: theory, tools, practice, self-check</p>'+KEYNOTE+'<h3>Where you are</h3><p>'+x.now+'</p><h3>1. Theory, and why</h3>'+x.topics.map(t_=>'<div class="topic"><h4>'+t_[0]+'</h4>'+t_[1].map(passage).join('')+'<p><b>In plain words:</b> '+t_[2]+'</p>'+(t_[3]||'')+'</div>').join('')
  +'<h3>2. Documented commands</h3>'+t(['To do this','Command or effect','Source'],x.docs.map(r=>[r[0],r[1],SR[r[2]][2]]))
