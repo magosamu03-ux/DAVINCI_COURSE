@@ -1,0 +1,414 @@
+1063|Giorno #: Project Manager e Project Libraries
+1064|Spot di prodotto, # s
+1065|(spot di prodotto)
+1066|<1>Prerequisiti:</1> W# e W# finite e con backup.
+1067|La catalogazione ti permette di trovare un'inquadratura per quello che è.
+1068|Un archivio .dra include i media, un .drp no.
+1069|La luce mista su un prodotto è difficile da separare dopo, quindi usa un solo colore di luce.
+1070|UNVERIFIED · domanda: fonte sull'illuminazione mista
+1071|ND variabile e polarizzatore possono spostare il colore.
+1072|UNVERIFIED · domanda: fonte sulla dominante di VND e CPL
+1073|Cronometrati mentre trovi # clip specifiche, aggiungi i metadata, poi cronometrati di nuovo.
+1074|Hai due film e i loro project. Da questa settimana smetti di lavorare film per film e costruisci un sistema. Oggi: dove stanno i project e come tenerli in ordine.
+1075|La Project Library
+1076|<1>In parole semplici:</1> pensa a tre livelli. La library è l'armadio, ogni project è una cartella al suo interno, e timeline e bin sono i fogli dentro la cartella. I libri più vecchi chiamano la library "database": è la stessa cosa.
+1077|Il video resta fuori
+1078|<1>In parole semplici:</1> la library resta piccola anche con ore di footage, perché contiene solo decisioni. Quindi le cartelle della camera sono una cosa separata da organizzare e copiare.
+1079|Più di una library
+1080|“Creare un nuovo database può essere utile per l'organizzazione”
+1081|“Puoi importare project library esistenti per passare più project da un sistema all'altro.”
+1082|<1>In parole semplici:</1> potresti tenere una library per gli esercizi del corso e una per il lavoro vero. Così gli esercizi non compaiono mai accanto a un project per un cliente, e puoi fare il backup di ognuna con la sua frequenza.
+1083|Gestiscila solo da dentro Resolve
+1084|“Puoi anche fare il backup delle project library esportandole, e poi reimportarle in seguito.”
+1085|<1>In parole semplici:</1> i file di una library non sono fatti per essere spostati, rinominati o ripuliti da te. Usa la barra laterale delle library per ogni operazione.
+1086|Nuova library locale
+1087|Barra laterale Project Libraries, Local, Add Project Library, Create, nome e posizione, Create
+1088|Fare il backup di una library
+1089|Selezionala, apri i suoi dettagli, Back Up
+1090|Ripristinare una library
+1091|Pulsante Restore in cima alla barra laterale
+1092|Apri il Project Manager e mostra la barra laterale Project Libraries.
+1093|Crea una library locale "course" in una cartella a tua scelta.
+1094|Crea un project al suo interno e controlla di poter passare da una library all'altra.
+1095|Non spostare niente a mano: per copiare i vecchi project, esporta ognuno come .drp e importalo.
+1096|Una library per ogni tipo di lavoro.
+1097|Dai ai project nomi con settimana e soggetto, per esempio W#_spot.
+1098|Cloud e network library: non fanno parte di questo corso gratuito e per un solo utente, quindi non le studiamo.
+1099|Crea la library <1>course</1>. Porta al suo interno i project di W# e W#. Poi fai il backup della library e scrivi dove si trova il file .diskdb.
+1100|<1>Finito quando:</1> i tuoi tre project sono in un'unica library e ne hai un backup.
+1101|Che differenza c'è tra una library e un project?
+1102|Perché una library è piccola?
+1103|Perché terresti due library?
+1104|Dove sta il lavoro
+1105|Backup in un solo file
+1106|Timeline
+1107|Grade
+1108|Metadata
+1109|File della camera
+1110|Copie separate
+1111|Regola
+1112|Non rinominare a mano
+1113|Schema: livelli
+1114|La library contiene i project, che contengono bin e timeline, che puntano ai file
+1115|Project Library
+1116|Bin e timeline
+1117|Collegamenti ai file sul tuo disco
+1118|Strumento: dove si trova?
+1119|È dentro la Project Library o fuori?
+1120|<1># / #:</1> Una timeline
+1121|Nella library
+1122|Fuori, sul disco
+1123|Come si chiamava prima una Project Library?
+1124|<1>Sintomo:</1> non riesci a trovare una clip che sai di avere.
+1125|<1># / #:</1> Il file .MP# della camera
+1126|<1>No, è Nella library.</1> Fa parte del project.
+1127|<1># / #:</1> Un color grade
+1128|<1>No, è Fuori, sul disco.</1> La library conserva solo istruzioni che lo riguardano.
+1129|<1># / #:</1> Le keyword che hai scritto su una clip
+1130|<1>Giusto.</1> I grade sono salvati nel project.
+1131|<1># / #:</1> Un file musicale che hai scaricato
+1132|<1>No, è Nella library.</1> I metadata delle clip fanno parte del project.
+1133|<1>Giusto.</1> È un media.
+1134|<1>Giusto.</1> Fa parte del project.
+1135|<1>Giusto.</1> La library conserva solo istruzioni che lo riguardano.
+1136|<1>Giusto.</1> I metadata delle clip fanno parte del project.
+1137|<1>No, è Nella library.</1> I grade sono salvati nel project.
+1138|<1>No, è Fuori, sul disco.</1> È un media.
+1139|Project database.
+1140|Conserva il tuo video?
+1141|Conviene rinominare le cartelle al suo interno?
+1142|Nessun metadata o keyword con cui cercare.
+1143|Aggiungi le keyword all'import, poi usa bin costruiti su di esse.
+1144|<1>Sintomo:</1> un lato del prodotto ha un colore diverso.
+1145|Due colori di luce sullo stesso oggetto.
+1146|Usa un solo colore di luce e blocca l'altro.
+1147|Giorno #: Project preset
+1148|Finora a ogni nuovo project hai dovuto riscrivere le stesse impostazioni. Oggi le salvi una volta sola.
+1149|Un preset è un insieme salvato di impostazioni
+1150|“Per creare un project preset, vai su File->Project Settings (Shift+#).”
+1151|Dopo aver regolato le impostazioni, apri il menu con i tre puntini, scegli Save Current Settings as Preset, dagli un nome e premi OK.
+1152|<1>In parole semplici:</1> frame rate, resolution e le altre impostazioni del project si possono salvare con un nome. La volta dopo scegli il nome invece di impostare ogni valore. Meno scelte fatte a memoria significa meno errori.
+1153|Perché conta soprattutto per il frame rate
+1154|<1>In parole semplici:</1> un frame rate sbagliato scoperto dopo il montaggio non si può correggere in quel project. Un preset che dice già # elimina il rischio di dimenticare.
+1155|Un default per i nuovi project
+1156|L'articolo mostra come “applicare questo preset a ogni nuovo project d'ora in poi.”
+1157|<1>In parole semplici:</1> puoi fare un passo in più e rendere il tuo preset il punto di partenza di ogni nuovo project.
+1158|I render preset sono un'altra cosa
+1159|Quando scegli un preset, “DaVinci Resolve configura le Render Settings” in base alla destinazione.
+1160|“In cima alle Render Settings, scegli Options > Save As New Preset.”
+1161|<1>In parole semplici:</1> un project preset descrive come <2>lavori</2> sulla timeline. Un render preset descrive il <3>file che esporti</3>. Ti serve uno di ciascuno.
+1162|Aprire Project Settings
+1163|File, Project Settings, oppure Shift+#
+1164|Salvare un project preset
+1165|Menu a tre puntini, Save Current Settings as Preset
+1166|Salvare un render preset
+1167|Deliver page, in cima alle Render Settings, Options, Save As New Preset
+1168|Nuovo project vuoto, apri Project Settings.
+1169|Timeline resolution # x # oppure # x #, timeline frame rate #.
+1170|Salva il preset come "a#_#p".
+1171|Nella Deliver page imposta MP# e H.#, poi salva il render preset "web_#".
+1172|Metti la camera e il frame rate nel nome del preset.
+1173|Scrivi negli appunti qual è ogni valore e perché, così il preset non resta una scatola nera.
+1174|Il resto della pagina delle impostazioni (color management) arriva nella settimana #.
+1175|Salva i due preset. Poi crea un nuovo project, applica <1>a#_#p</1> e controlla ogni valore uno per uno.
+1176|<1>Finito quando:</1> un nuovo project è pronto per l'import in meno di un minuto.
+1177|Che differenza c'è tra un project preset e un render preset?
+1178|Perché il frame rate deve essere giusto prima di importare?
+1179|Quale dei tuoi valori cambieresti per una timeline a # fps, e perché no?
+1180|Preset
+1181|Project preset
+1182|Frame rate
+1183|Resolution
+1184|Come lavori
+1185|Render preset
+1186|Format
+1187|Codec
+1188|Cosa esporti
+1189|Vantaggio
+1190|Sempre uguale
+1191|Non serve la memoria
+1192|Schema: due preset, due estremità
+1193|Project preset all'inizio, render preset alla fine
+1194|Project preset: a#_#p
+1195|Import, cut, colore, suono
+1196|Render preset: web_#
+1197|File esportato
+1198|Strumento: quale preset lo contiene?
+1199|Dove lo imposti?
+1200|<1># / #:</1> Timeline frame rate
+1201|Project settings
+1202|Render settings
+1203|Shortcut per Project Settings?
+1204|<1># / #:</1> Container MP#
+1205|<1>No, è Project settings.</1> Definisce come gira la timeline.
+1206|<1># / #:</1> Codec H.#
+1207|<1>No, è Render settings.</1> Descrive il file esportato.
+1208|<1># / #:</1> Timeline resolution
+1209|<1>No, è Render settings.</1> Si sceglie nella Deliver page.
+1210|<1># / #:</1> Il nome del file esportato
+1211|<1>No, è Project settings.</1> È una proprietà della timeline.
+1212|<1>Giusto.</1> Si imposta nella Deliver page.
+1213|<1>Giusto.</1> Definisce come gira la timeline.
+1214|<1>Giusto.</1> Descrive il file esportato.
+1215|<1>Giusto.</1> È una proprietà della timeline.
+1216|<1>Giusto.</1> Si sceglie nella Deliver page.
+1217|<1>No, è Render settings.</1> Si imposta nella Deliver page.
+1218|Shift+#.
+1219|Quale preset descrive il file esportato?
+1220|Il render preset.
+1221|Perché mettere # fps in un preset?
+1222|Il frame rate non si può cambiare dopo l'import.
+1223|Giorno #: Metadata e keyword
+1224|Hai clip di due settimane con nomi tipo C#. Oggi le descrivi, per poter trovare un'inquadratura in base a ciò che mostra.
+1225|Metadata: informazioni su una clip
+1226|<1>In parole semplici:</1> alcuni li scrive la camera. Il resto lo aggiungi tu: cosa c'è nell'inquadratura, quale scena, se il take è buono.
+1227|Keyword
+1228|“Viene creato automaticamente uno smart bin per ogni keyword che assegni a una clip.”
+1229|Le keyword si scrivono nel Metadata Editor.
+1230|<1>In parole semplici:</1> una keyword (parola chiave) è un'etichetta. Una clip può averne diverse: hand, pour, macro. Una cartella non può farlo, perché una clip sta in un solo bin. Con le keyword la stessa clip si trova partendo da tre direzioni.
+1231|Molte clip insieme
+1232|“I metadata si possono aggiungere a una o a più clip contemporaneamente.”
+1233|<1>In parole semplici:</1> seleziona tutte le clip del caffè e assegna "coffee" con una sola azione. Poi rifinisci una per una con ciò che le distingue.
+1234|Un vocabolario piccolo e fisso
+1235|<1>In parole semplici:</1> gli studi sul cinema danno un nome ai tipi di inquadratura. Usare parole fisse conta più di quali parole scegli: se scrivi "close", "closeup" e "CU" per la stessa cosa, una ricerca trova solo un terzo delle tue inquadrature.
+1236|Aggiungere informazioni a una clip
+1237|Metadata Editor, campo keywords
+1238|Informazioni della camera
+1239|File Inspector
+1240|Modificare più clip
+1241|Selezionale insieme, poi scrivi una volta sola
+1242|Seleziona una clip nel Media Pool e apri il pannello Metadata.
+1243|Trova il campo keywords, scrivi una parola, premi Enter.
+1244|Seleziona più clip con Shift o Ctrl/Cmd e aggiungi la parola in comune.
+1245|Prima scrivi su carta la tua lista di parole: soggetto, azione, tipo di inquadratura, qualità.
+1246|Usa il singolare, le minuscole, una sola lingua.
+1247|Metti i tag subito dopo l'import, finché ricordi la ripresa.
+1248|Scrivi un elenco di massimo # keyword. Assegna a ogni clip di W# e W# almeno tre tag: <1>soggetto, azione, tipo di inquadratura</1>.
+1249|<1>Finito quando:</1> sai dire con quale keyword si trova qualsiasi inquadratura.
+1250|Cosa possono fare le keyword che i bin non possono?
+1251|Perché usare un vocabolario fisso?
+1252|Di’ tre keyword per la tua inquadratura del versamento.
+1253|Dalla camera
+1254|Da te
+1255|Soggetto
+1256|Azione
+1257|Tipo di inquadratura
+1258|Take buono
+1259|Parole fisse
+1260|Tag subito
+1261|Schema: una clip, più etichette
+1262|Una clip trovata per soggetto, azione o dimensione
+1263|Clip C#
+1264|soggetto: coffee
+1265|azione: pour
+1266|dimensione: macro
+1267|Strumento: dai un nome all'inquadratura
+1268|Quale parola assegneresti?
+1269|<1># / #:</1> Tutta la tavola con tazza, bollitore e mani.
+1270|establishing
+1271|cut-in
+1272|Che cosa sono i metadata?
+1273|<1># / #:</1> Solo il filo di liquido che tocca il caffè.
+1274|<1>No, è establishing.</1> Mostra come sono disposte le cose nello spazio.
+1275|<1># / #:</1> La cucina vista dalla porta.
+1276|<1>No, è cut-in.</1> Una vista più ravvicinata di una parte di quello spazio.
+1277|<1># / #:</1> Un polpastrello sul manico della tazza.
+1278|<1>Giusto.</1> Inquadratura da lontano.
+1279|<1>Giusto.</1> Una porzione dello spazio.
+1280|<1>Giusto.</1> Mostra come sono disposte le cose nello spazio.
+1281|<1>No, è establishing.</1> Inquadratura da lontano.
+1282|<1>No, è cut-in.</1> Una porzione dello spazio.
+1283|<1>Giusto.</1> Una vista più ravvicinata di una parte di quello spazio.
+1284|Informazioni su una clip.
+1285|Una clip può avere più keyword?
+1286|Sì.
+1287|Puoi modificare molte clip insieme?
+1288|Giorno #: Smart Bin e Power Bin
+1289|Le clip sono etichettate. Oggi le etichette cominciano a lavorare: bin che si riempiono da soli e uno scaffale condiviso da tutti i project.
+1290|Gli Smart Bin cercano per te
+1291|“Gli smart bin cercano in tutto il project per raggruppare le clip in base ai metadata che definisci tu.”
+1292|“il contenuto di uno smart bin si aggiorna continuamente man mano che aggiungi nuovo footage al project.”
+1293|<1>In parole semplici:</1> un bin normale è una scatola: le clip ce le metti tu. Uno Smart Bin è una domanda, per esempio "quali clip hanno la keyword macro?". La risposta cambia da sola quando importi e assegni altri tag. Le clip non si spostano.
+1294|Le keyword li creano in automatico
+1295|<1>In parole semplici:</1> il lavoro del giorno # ha già costruito dei bin. Le regole le scrivi tu quando ti serve una combinazione, per esempio macro e # fps.
+1296|I Power Bin attraversano i project
+1297|“In breve, un Power Bin è semplicemente un posto dove tenere gli asset che vuoi avere disponibili in più project di Resolve.”
+1298|In Resolve # e successivi si mostrano dal menu a tre puntini in cima al Media Pool; in # e precedenti da View, Show Power Bins.
+1299|<1>In parole semplici:</1> la musica che riusi, i tuoi room tone, un titolo: mettili in un Power Bin una volta e ci sono in ogni project di quella library. I file restano comunque sul disco, quindi tienili in una cartella che non si sposta mai.
+1300|Raggruppare clip con una regola
+1301|Smart Bin basato sui metadata
+1302|Mostrare i Power Bin (# e successivi)
+1303|Menu a tre puntini in cima al Media Pool
+1304|Mostrare i Power Bin (# e precedenti)
+1305|View, Show Power Bins
+1306|Sotto i bin cerca l'area Smart Bins e apri uno dei bin delle keyword.
+1307|Clic destro in quell'area per aggiungere uno Smart Bin, poi imposta la regola: keyword contiene macro.
+1308|Aggiungi una seconda condizione sul frame rate.
+1309|Mostra i Power Bin e aggiungi un bin "sfx_library".
+1310|Crea pochi Smart Bin che rispondano a domande che ti fai davvero.
+1311|Tieni sul disco una cartella chiamata library_assets per tutto ciò che sta nei Power Bin.
+1312|Se la tua versione mostra tutte le opzioni del libro: controllalo sullo schermo.
+1313|Crea due Smart Bin tuoi e un Power Bin con il tuo room tone e due suoni. Apri un altro project e controlla che il Power Bin ci sia.
+1314|<1>Finito quando:</1> una clip appena importata e taggata compare nello Smart Bin giusto senza trascinarla.
+1315|Che differenza c'è tra un bin e uno Smart Bin?
+1316|A cosa serve un Power Bin?
+1317|Cosa succede se sposti sul disco il file di un asset di un Power Bin?
+1318|Bin
+1319|Bin
+1320|Lo riempi tu
+1321|Un solo posto per clip
+1322|Smart Bin
+1323|Una regola
+1324|Si aggiorna da solo
+1325|Power Bin
+1326|Condiviso tra i project
+1327|Suoni, titoli
+1328|Schema: come si riempie ognuno
+1329|Bin riempito a mano, smart bin con una regola, power bin condiviso tra i project
+1330|trascini le clip
+1331|Smart
+1332|la regola trova le clip
+1333|Power
+1334|project A
+1335|project B
+1336|Strumento: simulatore Smart Bin
+1337|Imposta la regola dello Smart Bin.
+1338|keyword macro
+1339|keyword wide
+1340|qualsiasi keyword
+1341|qualsiasi fps
+1342|# fps
+1343|Contenuto dello Smart Bin (# di #):
+1344|# pour macro · # fps
+1345|# beans macro · # fps
+1346|# hands macro · # fps
+1347|Importa # nuove clip
+1348|Cosa riempie uno Smart Bin?
+1349|# cup wide · # fps
+1350|# kettle wide · # fps
+1351|# table wide · # fps
+1352|# steam macro · # fps
+1353|Una regola sui metadata.
+1354|Si aggiorna con il nuovo footage?
+1355|Che cos'è un Power Bin?
+1356|Un posto per asset condivisi tra i project.
+1357|Giorno #: Catalogare # clip
+1358|Oggi si fa pratica con un numero: # clip catalogate. Alcune sono vecchie, altre sono nuovi test sul tuo prodotto.
+1359|Lo scopo è trovare, non decorare
+1360|<1>In parole semplici:</1> ogni campo che compili deve rispondere a una domanda che ti farai dopo: cos'è, quanto è ravvicinato, è utilizzabile. Un campo che nessuno cerca è tempo perso.
+1361|Marker dentro una clip
+1362|“Puoi usare i marker per annotare le clip nella sorgente, identificare un momento preciso nella timeline o etichettare un intervallo di tempo.”
+1363|<1>In parole semplici:</1> le keyword descrivono tutta la clip. Un marker (segnalibro) descrive un momento: "qui cade la goccia", "entra la mano". In un take lungo ti evita di riguardarlo.
+1364|Prima a gruppi, poi il dettaglio
+1365|<1>In parole semplici:</1> primo passaggio: tutto ciò che interi gruppi hanno in comune. Secondo passaggio: una clip alla volta, solo ciò che la distingue.
+1366|Test sul prodotto
+1367|Il white balance Custom “Memorizza il colore bianco di base nelle condizioni di luce dell'ambiente di ripresa.”
+1368|“man mano che l'obiettivo si avvicina molto al soggetto, la profondità di campo si riduce molto rapidamente.”
+1369|<1>In parole semplici:</1> un prodotto deve mantenere il suo colore da un'inquadratura all'altra, quindi imposta un white balance custom sotto la tua lampada e non toccarlo. Se lo riprendi molto da vicino, controlla il fuoco sull'etichetta o sul logo.
+1370|Segnare un momento
+1371|Marker su una clip o sulla timeline
+1372|Taggare a gruppi
+1373|Seleziona più clip e aggiungi i metadata una volta sola
+1374|Riproduci una clip nel Source viewer e premi M dove succede qualcosa.
+1375|Doppio clic sul marker per dargli un nome.
+1376|Usa il campo di ricerca o uno Smart Bin per provare cosa trovi.
+1377|Segna i take buoni con una sola parola fissa, per esempio "keep".
+1378|Metti un tag anche ai take cattivi, così non li giudichi due volte.
+1379|Cataloga <1># clip</1>. Poi cronometrati mentre trovi queste cinque: un versamento, un campo largo, un'inquadratura con una mano, un'inquadratura a # fps, il tuo take migliore. Scrivi il tempo.
+1380|<1>Finito quando:</1> # clip hanno le keyword e ognuna delle cinque si trova in meno di # secondi.
+1381|Quando usi un marker invece di una keyword?
+1382|Perché taggare prima i gruppi?
+1383|Quale campo non hai mai cercato?
+1384|Catalogare
+1385|Passaggio #
+1386|Gruppi interi
+1387|Project, soggetto
+1388|keep o no
+1389|Momenti
+1390|Marker
+1391|Test
+1392|Tempo per trovare
+1393|Schema: due passaggi
+1394|Import, tag di gruppo, tag singoli, marker, test di ricerca
+1395|Importa # clip
+1396|Passaggio #: tag per gruppo
+1397|Passaggio #: tag uno per uno
+1398|Marker sui momenti chiave
+1399|Test di ricerca, con il timer
+1400|Strumento: checklist di catalogazione
+1401|# clip importate
+1402|Ogni clip ha soggetto, azione, tipo di inquadratura
+1403|Take buoni segnati keep
+1404|Marker su almeno # momenti
+1405|Due Smart Bin provati
+1406|Cinque ricerche cronometrate
+1407|Cosa descrive un marker?
+1408|<1># di #</1> · catalogo completo
+1409|Un momento o un intervallo di tempo.
+1410|Cosa descrive una keyword?
+1411|La clip.
+1412|Perché provare con un timer?
+1413|Per vedere se il catalogo fa risparmiare tempo.
+1414|Giorno #: Un project template riutilizzabile
+1415|Ripresa prodotto (polyboard, PavoTube, CPL, RS# Mini)
+1416|Monta dentro il tuo nuovo template, poi salva il template
+1417|Giorno #: giri uno spot di prodotto di # secondi e lo monti dentro un template che riuserai per il resto del corso.
+1418|Un template è un project vuoto, già pronto
+1419|<1>In parole semplici:</1> se un project contiene bin, impostazioni e una timeline vuota, senza video, il suo .drp è un template leggero. Lo importi, lo rinomini e parti. Tieni una copia pulita che non modifichi mai.
+1420|Uno spot è molto breve
+1421|“ellissi (ellipsis), un montaggio che taglia via il tempo o gli eventi che non serve vedere per seguire la storia.”
+1422|<1>In parole semplici:</1> in # secondi stanno poche inquadrature, e ognuna va letta subito. Scegli immagini semplici e chiare e salta ogni passaggio che lo spettatore può intuire.
+1423|Dove, poi cosa
+1424|<1>In parole semplici:</1> una vista del prodotto nel suo ambiente, poi i dettagli, poi di nuovo il prodotto, chiaro, alla fine. Questo ordine è un mio suggerimento, non una regola di una fonte.
+1425|Conserva tutto il lavoro
+1426|<1>In parole semplici:</1> esporta il .drp dello spot finito. Se per te conta, archivialo con i suoi media.
+1427|Salvare il template
+1428|Export Project, .drp
+1429|Esportare lo spot
+1430|Il tuo render preset, poi Add to Render Queue
+1431|Archive
+1432|Project Manager, Archive
+1433|Nuovo project dal preset a#_#p.
+1434|Crea i bin: video, audio, graphics, timelines; una timeline vuota.
+1435|Esportalo come TEMPLATE_a#.drp prima di importare qualsiasi clip.
+1436|Importa le inquadrature del prodotto, monta, esporta.
+1437|Su un prodotto usa una sola direzione e un solo colore di luce.
+1438|Guarda i riflessi: i prodotti lucidi mostrano la tua lampada e te stesso.
+1439|Tieni l'ultima inquadratura abbastanza a lungo da leggere il prodotto.
+1440|Schemi di luce per prodotto e luce mista: nessuna fonte letta.
+1441|Dominante di colore dei filtri ND variabile e polarizzatore: nessuna fonte letta.
+1442|Salva il template. Poi gira e monta lo <1>spot di # secondi</1> dentro una sua copia. Mandami il video, i due file .drp e tre righe di motivazione.
+1443|<1>Finito quando:</1> lo spot è di # secondi, il colore coincide tra le inquadrature e il template vuoto si apre da solo.
+1444|Cosa c'è nel tuo template e perché?
+1445|Quale inquadratura hai tolto, e si è perso qualcosa?
+1446|Dove lo spettatore capisce cos'è il prodotto?
+1447|Template
+1448|Impostazioni
+1449|Timeline vuota
+1450|Spot
+1451|Inquadrature chiare
+1452|Stesso colore
+1453|Due .drp
+1454|Schema: uno spot di # secondi
+1455|Luogo, dettagli, prodotto alla fine
+1456|luogo
+1457|dettaglio
+1458|uso
+1459|prodotto
+1460|Musica
+1461|un solo brano, fade alla fine
+1462|Strumento: checklist di template e spot
+1463|Template esportato prima di importare clip
+1464|Spot montato in una copia, non nel template
+1465|White balance custom usato in ripresa
+1466|Ogni inquadratura bilanciata su un solo riferimento
+1467|Perché un .drp è un buon template?
+1468|Un solo colore di luce sul prodotto
+1469|Montato dentro il nuovo template
+1470|# clip hanno i metadata
+1471|Template salvato
+1472|È leggero: impostazioni e struttura, senza media.
+1473|Si monta nel template o in una copia?
+1474|In una copia.
+1475|Cosa limita uno spot di # secondi?
+1476|Poche inquadrature, ognuna letta subito.
