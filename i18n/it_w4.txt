@@ -1,0 +1,362 @@
+1477|Giorno #: J-cut e L-cut
+1478|Dialogo a due + look, # min
+1479|(dialogo a due e look)
+1480|<1>Prerequisiti:</1> cut sull'azione (W#), template (W#), una seconda persona. Il tuo microfono economico va bene per studiare.
+1481|J-cut e L-cut separano il cut del suono dal cut dell'immagine.
+1482|Ripple cambia la durata totale, Roll sposta il punto di cut.
+1483|Slip mantiene posizione e durata.
+1484|Slide mantiene contenuto e durata della clip e la sposta.
+1485|Resta da un solo lato dell'azione.
+1486|Murch mette l'emozione al primo posto.
+1487|Due volti condividono un solo white balance, quindi illumina entrambi allo stesso modo.
+1488|UNVERIFIED · domanda: fonte sul white balance con due soggetti
+1489|Il rumore della stanza è difficile da togliere dopo.
+1490|UNVERIFIED · domanda: opzioni gratuite di audio noise reduction
+1491|Gira un controcampo dal lato sbagliato, poi spiega perché le eyeline si rompono.
+1492|Puoi tagliare immagine e suono insieme. In una conversazione suona rigido. Oggi impari a tagliarli in momenti diversi.
+1493|Due tipi di split edit
+1494|Il libro dice che i J-cut e gli L-cut sono “usati soprattutto nelle scene di dialogo”.
+1495|<1>In parole semplici:</1> i nomi vengono dalla forma delle clip sulla timeline: l'audio sporge a sinistra come il piede di una J, oppure a destra come il piede di una L.
+1496|Perché sembra naturale
+1497|Sharman scrive che il suono non si limita ad accompagnare l'immagine: “plasma il modo in cui vediamo ciò che è sullo schermo.”
+1498|<1>In parole semplici:</1> in una conversazione vera senti l'altra persona iniziare prima di girare la testa (J), e continui a sentire chi parla mentre guardi la reazione di chi ascolta (L). I cut che seguono questo comportamento sembrano attenzione, non una presentazione di diapositive.
+1499|Immagine e suono restano collegati finché non dici il contrario
+1500|“Anche se hai selezionato solo la traccia video, sono selezionate sia la traccia video sia quella audio.”
+1501|<1>In parole semplici:</1> come impostazione predefinita un clic prende immagine e suono insieme, il che protegge il sync. Per un J-cut o un L-cut sciogli il collegamento un momento, sposti un solo bordo, poi ricolleghi.
+1502|Chi ascolta porta il significato
+1503|<1>In parole semplici:</1> con un L-cut scegli cosa vede lo spettatore mentre sente una frase. Il volto di chi ascolta spesso dice più della bocca di chi parla.
+1504|Selezione di immagine e suono
+1505|Linked selection prende entrambi
+1506|Trim mode
+1507|Disattiva Linked Selection (icona della catena sopra la timeline), oppure fai Alt/Option-clic solo sul bordo audio.
+1508|Fai roll solo del taglio audio: in anticipo per un J-cut, in ritardo per un L-cut.
+1509|Riattiva Linked Selection.
+1510|Prima fai tutti i cut dritti, poi separa quelli che sembrano bruschi.
+1511|Parti con mezzo secondo e giudica a orecchio.
+1512|Il pulsante e il tasto modificatore esatti per scollegare: non sono in un passo che ho letto.
+1513|Registrati mentre dici due battute brevi in due clip. Fai una versione con cut dritti, una con un J-cut, una con un L-cut. Riproducile senza guardare la timeline e descrivi la differenza.
+1514|<1>Finito quando:</1> riconosci a orecchio quale versione è quale senza vedere la timeline.
+1515|Cosa inizia in anticipo in un J-cut?
+1516|Cosa continua in un L-cut?
+1517|Perché mostrare chi ascolta?
+1518|Split edit
+1519|Prima il suono
+1520|Ti tira avanti
+1521|Il suono resta
+1522|Mostra la reazione
+1523|Come
+1524|Scollega
+1525|Sposta un bordo
+1526|Ricollega
+1527|Schema: J e L sulla timeline
+1528|J-cut: il suono di B inizia prima dell'immagine di B; L-cut: il suono di A continua sopra l'immagine di B
+1529|J video
+1530|J suono
+1531|L video
+1532|L suono
+1533|Strumento: simulatore J-cut e L-cut
+1534|Sposta il cut del suono (frame, a sinistra è prima)
+1535|shot A
+1536|shot B
+1537|suono A
+1538|suono B
+1539|<1>Cut dritto:</1> immagine e suono cambiano sullo stesso frame.
+1540|J-cut?
+1541|<1>Sintomo:</1> due persone non sembrano guardarsi.
+1542|<1>L-cut:</1> senti ancora A per # s mentre vedi già B.
+1543|<1>J-cut:</1> senti B per # s prima di vederlo.
+1544|Il suono successivo inizia prima della sua immagine.
+1545|L-cut?
+1546|Il suono precedente continua sopra la nuova immagine.
+1547|Dove si usano di più?
+1548|Nelle scene di dialogo.
+1549|La camera è passata dall'altro lato dell'azione.
+1550|Tieni tutti gli angoli dallo stesso lato.
+1551|<1>Sintomo:</1> i cut del dialogo sembrano meccanici.
+1552|Suono e immagine cambiano sempre nello stesso istante.
+1553|Usa J-cut e L-cut.
+1554|<1>Sintomo:</1> vuoi una reazione migliore senza spostare il cut.
+1555|Si vede la parte sbagliata del take.
+1556|Fai slip della clip: stessa posizione, stessa durata.
+1557|Giorno #: Ripple e Roll
+1558|Il dialogo vive nel frame esatto in cui cambi inquadratura. Oggi sposti quei frame con due strumenti che si comportano in modo diverso.
+1559|Trim Edit mode
+1560|In Trim edit mode i trim fanno ripple della timeline invece di lasciare buchi.
+1561|“Clicca il pulsante Trim Edit, oppure premi il tasto T.”
+1562|Produttore, v#
+1563|<1>In parole semplici:</1> nel selection mode normale, accorciare una clip può lasciare un buco. In trim mode il resto della timeline segue.
+1564|Ripple: un lato, la durata cambia
+1565|Il Ripple “Accorcia o allunga la fine di una clip uscente o l'inizio di una clip entrante”.
+1566|<1>In parole semplici:</1> usalo quando è l'inquadratura stessa a essere troppo lunga o troppo corta: una pausa prima di una risposta, una coda dopo una battuta. Tutto ciò che viene dopo si sposta, quindi la durata totale cambia.
+1567|Roll: il punto di cut si sposta, la durata resta
+1568|“i roll trim rifilano contemporaneamente sia la fine della clip uscente sia l'inizio della clip entrante.”
+1569|<1>In parole semplici:</1> usalo quando entrambe le inquadrature vanno bene ed è sbagliato solo il momento del cambio. Ciò che una clip guadagna l'altra perde. Con la musica già posizionata, niente dopo il cut va fuori tempo.
+1570|Come scegliere
+1571|Criteri e pesi: emozione #%, storia #%, ritmo #%, eye-trace #%, piano bidimensionale dello schermo #%, spazio tridimensionale #%.
+1572|<1>In parole semplici:</1> chiediti prima se la pausa porta un'emozione. Un silenzio prima di un "sì" può essere la parte più importante della scena: non eliminarlo con un ripple solo per andare più veloce.
+1573|Entrare in Trim mode
+1574|T
+1575|Ripple con il mouse
+1576|Trascina un lato di un punto di edit
+1577|Roll con il mouse
+1578|Trascina il punto di edit tra due clip
+1579|Premi T.
+1580|Porta il mouse vicino al cut: da un lato ottieni la forma del ripple, al centro quella del roll.
+1581|Trascina, riproduci, annulla se è peggio.
+1582|Riproduci due secondi prima e dopo ogni trim.
+1583|Fai il trim del suono di una battuta a orecchio, poi controlla l'immagine.
+1584|Prendi il tuo test da due battute. Fai ripple finché la pausa sembra troppo corta, poi troppo lunga, poi giusta. Poi fai roll dello stesso cut di # frame in entrambe le direzioni. Segna ogni volta cosa è cambiato nella durata totale.
+1585|<1>Finito quando:</1> sai prevedere, prima di trascinare, se la durata totale cambierà.
+1586|Quale trim cambia il totale?
+1587|Quando faresti roll?
+1588|Quale criterio Murch mette al primo posto?
+1589|Ripple e Roll
+1590|Mode
+1591|Un lato
+1592|Il totale cambia
+1593|Entrambi i lati
+1594|Il totale resta
+1595|Giudicare
+1596|Prima l'emozione
+1597|Schema: stessa partenza, due risultati
+1598|Ripple accorcia il totale, roll lo mantiene
+1599|Strumento: lab Ripple e Roll
+1600|Trascina il punto di edit (frame)
+1601|C #
+1602|<1>Ripple:</1> cambia solo la fine della clip A. B e C si spostano, quindi il <2>totale cambia</2>.<3/>Totale: # frame (# s a # fps).
+1603|Tasto per il Trim mode?
+1604|<1>Roll:</1> A guadagna ciò che B perde. Il punto di cut si sposta, il <2>totale resta</2>.<3/>Totale: # frame (# s a # fps).
+1605|T.
+1606|Ripple cambia…
+1607|la durata totale.
+1608|Roll cambia…
+1609|solo la posizione del cut.
+1610|Giorno #: Slip e Slide
+1611|Altri due trim. Entrambi lasciano invariata la durata totale, ed entrambi ti evitano di cancellare una clip e rimetterla.
+1612|Slip: stesso posto, contenuto diverso
+1613|“Mantiene una clip nello stesso posto della Timeline, cambiando l'intervallo di media che compare in quel punto.”
+1614|Il libro descrive “Fare slip di una clip in modo da spostare l'intervallo senza cambiare la durata o la posizione della clip nella timeline.”
+1615|<1>In parole semplici:</1> la clip è una finestra su una registrazione più lunga. Slip muove la registrazione dietro la finestra. Usalo quando il tempo è giusto ma vuoi il momento in cui gli occhi si muovono, o un inizio più pulito di un gesto.
+1616|Slide: stesso contenuto, posto diverso
+1617|Lo Slide “Mantiene invariato l'intervallo di media di una clip, ma sposta la clip a sinistra o a destra”.
+1618|Lo fa accorciando la clip da un lato mentre allunga la clip dall'altro.
+1619|<1>In parole semplici:</1> la clip si sposta tra le sue due vicine, che cedono e prendono lo spazio. Usalo per mettere una reazione un po' prima o un po' dopo lasciando intatta la reazione stessa.
+1620|A entrambi serve materiale di scorta
+1621|“Quando si crea una transizione, i frame delle due clip si sovrappongono.”
+1622|<1>In parole semplici:</1> come con le transizioni, puoi scoprire solo frame che sono stati registrati. Questi frame di scorta si chiamano handle (maniglie). Per questo registri alcuni secondi prima e dopo ogni battuta.
+1623|Slip con il mouse
+1624|In Trim mode, trascina la parte alta al centro della clip
+1625|Slide con il mouse
+1626|In Trim mode, trascina la barra del nome in basso sulla clip
+1627|Parte alta della clip: trascina per fare slip. Guarda i piccoli fotogrammi che mostrano il nuovo inizio e la nuova fine.
+1628|Barra del nome in basso: trascina per fare slide.
+1629|Il libro usato qui è per la versione #: se il tuo puntatore è diverso, mandami uno screenshot.
+1630|Quando giri, lascia # secondi di silenzio prima e dopo ogni battuta.
+1631|Prova con slip prima di rigirare.
+1632|Metti tre clip in fila. Fai slip di quella centrale finché un gesto inizia esattamente sul cut. Poi fai slide di # frame in entrambe le direzioni e guarda cosa fanno le vicine.
+1633|<1>Finito quando:</1> sai spiegare per entrambi cosa si muove e cosa resta.
+1634|Quale trim cambia ciò che vedi dentro lo stesso spazio?
+1635|Cosa fanno le vicine durante uno slide?
+1636|Perché registrare secondi in più?
+1637|Slip e Slide
+1638|Slip
+1639|Il posto resta
+1640|Il contenuto cambia
+1641|Slide
+1642|Il contenuto resta
+1643|Il posto cambia
+1644|Le vicine si adattano
+1645|Serve
+1646|Handle
+1647|Schema: cosa si muove
+1648|Slip cambia il contenuto restando al suo posto, slide sposta la clip tra le vicine
+1649|B #-#
+1650|Strumento: lab Slip e Slide
+1651|<1>Slip:</1> B mantiene posto e durata. Ora mostra i frame sorgente <2># - #</2> di una registrazione di # frame.<3/>Totale: # frame (# s a # fps).
+1652|Slip cambia…
+1653|<1>Slide:</1> B mantiene contenuto e durata e si sposta. A e C assorbono il cambiamento, il <2>totale resta</2>.<3/>Totale: # frame (# s a # fps).
+1654|quale parte della registrazione vedi.
+1655|Slide cambia…
+1656|dove si trova la clip.
+1657|Cambiano il totale?
+1658|Giorno #: Cut sull'azione
+1659|Gli strumenti li conosci. Oggi si tratta della decisione: quale frame, e tra quali due viste.
+1660|Taglia dentro il movimento
+1661|<1>In parole semplici:</1> una persona solleva una tazza. Taglia mentre la tazza sta salendo e continua la salita nell'inquadratura successiva. Se tagli quando tutto è fermo, l'occhio non ha niente da seguire e nota il cambio.
+1662|Cambia abbastanza l'angolo
+1663|“I jump cut sono usati in modo espressivo, per suggerire il rimuginare o le ambivalenze di un personaggio.”
+1664|<1>In parole semplici:</1> due viste quasi uguali sembrano un frame saltato. È un difetto quando lo volevi fluido, ed è uno strumento quando vuoi mostrare nervosismo. La differenza è se l'hai scelto tu.
+1665|Lo scopo della continuità
+1666|<1>In parole semplici:</1> l'azione deve restare una sola azione attraverso le due inquadrature: stessa mano, stessa posizione, stessa direzione.
+1667|Quando le regole si scontrano
+1668|Se qualcosa va sacrificato, rinuncia prima a quelli in fondo alla lista: lo spazio prima del piano, il piano prima dell'eye-trace, l'eye-trace prima del ritmo, il ritmo prima della storia, la storia prima dell'emozione.
+1669|<1>In parole semplici:</1> un take con l'emozione giusta e un piccolo errore di continuità spesso vince su uno perfetto ma morto.
+1670|Tagliare una clip sul playhead
+1671|Blade mode divide le clip in sezioni
+1672|Regolazione fine
+1673|Trim mode, T
+1674|Riprendi una stessa azione da due angoli distanti più di # gradi, eseguendola per intero entrambe le volte.
+1675|Nella prima inquadratura metti il punto Out a metà movimento.
+1676|Nella seconda trova la stessa posizione e metti lì il punto In.
+1677|Sposta il cut di uno o due frame e confronta.
+1678|Ripeti l'intera azione in ogni take.
+1679|Spesso la nuova inquadratura si legge meglio se l'azione si sovrappone di un paio di frame: prova e giudica.
+1680|Fai tre cut della stessa azione: prima, a metà e dopo. Mostrali a qualcuno e chiedi quale ha notato di meno.
+1681|<1>Finito quando:</1> hai un cut sull'azione che nessuno nota.
+1682|Perché il movimento nasconde un cut?
+1683|Cosa evita la regola dei # gradi?
+1684|Fai un caso in cui terresti un errore di continuità.
+1685|Dove
+1686|A metà movimento
+1687|Angolo
+1688|Oltre # gradi
+1689|Stesso lato
+1690|Match
+1691|Mano
+1692|Posizione
+1693|Direzione
+1694|Priorità
+1695|Emozione
+1696|Storia
+1697|Schema: un'azione, due inquadrature
+1698|Il movimento inizia nel campo largo e finisce nell'inquadratura ravvicinata
+1699|solleva la tazza
+1700|vicino
+1701|Strumento: giudica il cut
+1702|Tieni il cut o cambialo?
+1703|<1># / #:</1> Da largo a vicino, cut mentre la mano va verso la tazza, angolo cambiato di # gradi.
+1704|Cambia
+1705|Dove tagli per nasconderlo?
+1706|<1># / #:</1> Due viste a # gradi di distanza, la persona è ferma.
+1707|<1>No, è Tieni.</1> A metà azione e con un cambio netto.
+1708|<1># / #:</1> La tazza è nella mano destra, poi nella sinistra.
+1709|<1>No, è Cambia.</1> Sotto i # gradi: salta.
+1710|<1># / #:</1> Chi ascolta reagisce mentre si sentono ancora le ultime parole.
+1711|<1>No, è Cambia.</1> L'azione non è continua, a meno che il take conti di più.
+1712|<1>No, è Tieni.</1> Un L-cut che segue l'attenzione.
+1713|<1>Giusto.</1> A metà azione e con un cambio netto.
+1714|<1>Giusto.</1> L'azione non è continua, a meno che il take conti di più.
+1715|<1>Giusto.</1> Un L-cut che segue l'attenzione.
+1716|<1>Giusto.</1> Sotto i # gradi: salta.
+1717|Cambio d'angolo minimo?
+1718|# gradi.
+1719|Primo criterio di Murch?
+1720|L'emozione.
+1721|Giorno #: Un dialogo a due
+1722|Oggi giri. Due persone, una breve conversazione, # minuti di tempo camera, poi un rough cut.
+1723|Mostra lo spazio, poi i volti
+1724|Shot/reverse shot (campo/controcampo): “Due o più inquadrature montate insieme che alternano i personaggi, tipicamente in una situazione di conversazione.”
+1725|<1>In parole semplici:</1> prima una vista larga: chi sta dove. Poi un'inquadratura per ogni persona, di solito da sopra la spalla dell'altra o accanto a lei.
+1726|La regola dei # gradi
+1727|“La "regola dei #°", mostrata nello schema qui sotto, impone che la camera resti in una delle aree” dell'asse dell'azione.
+1728|Eyeline match: “Un cut che rispetta il principio dell'<1>asse dell'azione</1>, in cui la prima inquadratura mostra una persona che guarda fuori campo in una direzione” e la seconda mostra ciò che quella persona vede.
+1729|<1>In parole semplici:</1> traccia una linea immaginaria che passa per le due persone. Tieni la camera da un solo lato. Allora A guarda sempre verso destra e B sempre verso sinistra, e lo spettatore crede che si guardino. Se attraversi la linea, entrambi possono sembrare guardare dalla stessa parte.
+1730|Prima la voce
+1731|“Il compito principale dei fonici di presa diretta è isolare il dialogo ed escludere ogni altro suono.”
+1732|<1>In parole semplici:</1> metti il microfono il più vicino possibile alla bocca senza che entri nell'inquadratura. Spegni frigo, ventola e telefono. Un microfono economico vicino a chi parla batte uno buono lontano. Poi registra # secondi di silenzio nella stanza.
+1733|Appendere in ordine
+1734|Append at End aggiunge dopo l'ultima clip
+1735|Scrivi da # a # righe di dialogo.
+1736|Posiziona la camera: campo largo, poi A, poi B, tutte dallo stesso lato della linea.
+1737|Recita tutta la scena in ogni posizione di camera.
+1738|Registra il room tone, poi importa, tagga e monta in ordine.
+1739|Stessa altezza e distanza dell'obiettivo per le due inquadrature singole.
+1740|Di’ ad alta voce il numero del take prima di ogni take.
+1741|Non cambiare luce e white balance tra una posizione e l'altra.
+1742|Sincronizzare una voce registrata a parte con la camera: non si insegna finché non ho letto un passo in merito.
+1743|Gira campo largo, A e B. Come esercizio, gira un B in più dal <1>lato sbagliato</1> e provalo nel montaggio. Poi fai il rough cut solo con cut dritti.
+1744|<1>Finito quando:</1> il rough cut si riproduce dall'inizio alla fine e sai spiegare perché l'inquadratura dal lato sbagliato non funziona.
+1745|Che cos'è la linea d'azione?
+1746|Cosa dice allo spettatore l'establishing shot?
+1747|Perché registrare la stanza senza voci?
+1748|Ripresa del dialogo
+1749|Largo
+1750|A e B
+1751|Un solo lato della linea
+1752|Stanza silenziosa
+1753|Prima l'ordine
+1754|I trim dopo
+1755|Schema: posizioni di camera viste dall'alto
+1756|Due persone su una linea, tre camere dallo stesso lato
+1757|sopra B
+1758|sopra A
+1759|linea d'azione
+1760|Strumento: la linea dei # gradi
+1761|Camera #, dietro la spalla di B
+1762|Vista dall'alto di due persone e della linea tra loro
+1763|C#
+1764|Sullo schermo vedi <1>A</1> che guarda verso <2>destra</2>.
+1765|Inquadratura di A: guarda a destra. Usala con la camera #.
+1766|Quali inquadrature alternano i personaggi?
+1767|Camera #, dietro la spalla di A
+1768|Sullo schermo vedi <1>B</1> che guarda verso <2>sinistra</2>.
+1769|Inquadratura di B: guarda a sinistra. A guarda a destra e B a sinistra, quindi sembrano guardarsi.
+1770|Camera #, dall'altro lato della linea
+1771|Sullo schermo vedi <1>B</1> che guarda verso <2>destra</2>.
+1772|Lato sbagliato: ora B guarda a destra, come A nella camera #. Sembrano guardare nella stessa direzione, non l'uno verso l'altro.
+1773|Shot/reverse shot (campo/controcampo).
+1774|Dove resta la camera?
+1775|Da un solo lato della linea.
+1776|Primo compito della presa diretta?
+1777|Isolare il dialogo.
+1778|Giorno #: Una scena di un minuto
+1779|Fino a # riprese rifatte
+1780|Cut finale, look, export
+1781|Giorno # e fine del mese #. Un minuto, due persone, una scena finita: trim, split edit, suono e un look semplice.
+1782|Finisci il cut prima del look
+1783|<1>In parole semplici:</1> colora le inquadrature solo quando il montaggio è definitivo. Altrimenti fai il grade di clip che non saranno nel film.
+1784|Balance, match, poi stile
+1785|<1>In parole semplici:</1> fai il balance del campo largo, accorda i due volti a quello e solo allora aggiungi il tuo look: per esempio un po' più caldo, o un contrasto un po' più basso. Il look deve essere lo stesso su ogni inquadratura, altrimenti le due persone sembrano in stanze diverse.
+1786|Un unico mondo sonoro
+1787|<1>In parole semplici:</1> stendi il room tone sotto tutta la scena. Porta le due voci a un livello simile. La musica resta ben sotto le voci.
+1788|Esporta e conserva
+1789|<1>In parole semplici:</1> esporta con il tuo render preset, guarda il file e archivia il project: è la tua prima vera scena.
+1790|Meter nel Mixer
+1791|Uniformare il volume
+1792|Normalize Audio Levels, non distruttivo
+1793|Blocca il montaggio: trim, J-cut e L-cut.
+1794|Regola i livelli delle voci, aggiungi il room tone, poi la musica.
+1795|Color page: balance, match, poi il look.
+1796|Esporta, guarda, archivia.
+1797|Ascolta una volta a occhi chiusi, guarda una volta senza audio.
+1798|Controlla prima i volti: è lì che guarda lo spettatore.
+1799|Audio noise reduction disponibile nella versione Free: non verificato.
+1800|White balance con due soggetti sotto luci diverse: nessuna fonte letta.
+1801|Consegna la <1>scena di un minuto</1> con almeno un J-cut, un L-cut, un cut sull'azione, room tone e un look coerente. Mandami il video, il .drp e una motivazione di cinque righe. È il pezzo d'esame del mese #.
+1802|<1>Finito quando:</1> la scena dura circa un minuto, le voci sono chiare e uniformi, i volti si accordano tra le inquadrature e nessuno attraversa la linea per sbaglio.
+1803|Dove hai usato un J-cut e perché proprio lì?
+1804|Quale look hai scelto e quale sensazione deve sostenere?
+1805|Cosa gireresti in modo diverso?
+1806|La scena
+1807|Trim
+1808|J e L
+1809|Voce -#
+1810|Musica bassa
+1811|Colore
+1812|Look
+1813|Schema: ordine di finishing
+1814|Cut, suono, balance, look, export
+1815|# Blocca il montaggio
+1816|# Suono e room tone
+1817|# Balance e match
+1818|# Un solo look su ogni inquadratura
+1819|# Esporta, guarda, archivia
+1820|Strumento: check finale del mese #
+1821|Almeno un J-cut e un L-cut
+1822|Almeno un cut sull'azione
+1823|La camera è rimasta da un solo lato della linea
+1824|Room tone sotto tutta la scena
+1825|Voci intorno a -# sul meter
+1826|Campo largo bilanciato, volti accordati
+1827|Stesso look su ogni inquadratura
+1828|File esportato guardato
+1829|.drp e motivazione pronti
+1830|Cosa viene prima, il look o il cut?
+1831|Ogni angolo dallo stesso lato dell'azione
+1832|Entrambi i volti bilanciati
+1833|Look applicato dopo il balance
+1834|Il cut.
+1835|Obiettivo per il dialogo?
+1836|Circa -# dB sul meter.
+1837|Cosa riempie i vuoti tra le battute?
+1838|Room tone.

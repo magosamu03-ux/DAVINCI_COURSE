@@ -2,7 +2,7 @@
 1840|W01  import → cut → balance → mix → deliver⏎ └► W02  stessa catena, da solo + backup⏎     └► W03  organizzazione + template riutilizzabile⏎         └► W04  cut per dialogo e suono
 1841|Settimana
 1842|Genere
-1843|Di nuovo
+1843|Novità
 1844|Riusato
 1846|Montaggio del caffè, # s
 1847|tutta la catena

@@ -31,3 +31,11 @@ A six-month course for DaVinci Resolve (free version), 156 days, shot on a Sony 
 ## Install and offline use
 
 `manifest.webmanifest`, `sw.js` and `icons/` make the GitHub Pages site installable from the browser and usable offline. When a new script or style file is added, add it to the `FILES` list in `sw.js`.
+
+## English / Italian switch
+
+The button under the title switches between English and an Italian version that keeps the English technical terms. Month 1 and its menus and tools are translated; later months and the PDFs are in English only. Quotations stay in the original language with a translation underneath.
+
+- `js/i18n.js` swaps the text on the page; a piece without a translation stays in English.
+- The Italian text is in `i18n/it_*.txt` (`number|text`, numbers refer to `i18n/index.json`), plus `i18n/extra.json`.
+- After editing, run `python3 i18n/build.py` to rewrite `js/it.js`. When English text changes, the changed piece shows in English until it is translated again (`i18n/extract.py` lists all pieces).
