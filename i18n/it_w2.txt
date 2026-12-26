@@ -1,0 +1,439 @@
+624|Giorno #: Ripasso: organizzare project e media
+625|Panoramica della settimana #: genere, prerequisiti, limiti, esercizio
+626|Genere:
+627|Studio macro / SFX, # s
+628|(studio di dettagli e suoni)
+629|<1>Prerequisiti:</1> W# esportata.
+630|Teoria di base e logica causale
+631|Ripetere la catena senza aiuto mostra cosa sai davvero (scelta di progettazione del corso, non un'affermazione con fonte).
+632|Il suono aggiunge valore all'immagine.
+633|Il Foley riempie i suoni che mancano.
+634|Limite (ceiling) Rec.# a #-bit
+635|I primi piani scuri schiariti in post mostrano rumore, quindi aggiungi luce sul set.
+636|UNVERIFIED · domanda: comportamento del rumore della a#
+637|La image noise reduction richiede Studio [STUDIO-ONLY]. Alternativa Free: più luce ed esposizione corretta.
+638|I filtri close-up +# e +# danno un fuoco molto sottile.
+639|Esercizio diagnostico basato sull'errore
+640|Riproduci un versamento senza audio, poi con un suono sbagliato, poi con quello giusto. Di’ cosa cambia.
+641|Hai finito il tuo primo film di # secondi. Questa settimana ne fai un secondo con meno aiuto, uno studio di dettagli e suoni. Oggi prepari il terreno: file in ordine e otto primi piani.
+642|Un project punta ai tuoi file
+643|“I project rappresentano un singolo lavoro, e contengono le timeline e le clip collegate ai media sui tuoi hard disk.”
+644|<1>In parole semplici:</1> un project è un elenco di istruzioni: quale file, da quale frame a quale frame, con quale colore e volume. Il video resta nella sua cartella. Ne derivano due conseguenze. La prima: puoi tagliare e ricolorare quanto vuoi e il file della camera non viene mai danneggiato. La seconda: se sposti o rinomini un file dopo averlo importato, l'istruzione non punta più a niente. Quindi scegli prima la cartella definitiva e importa dopo.
+645|La prima finestra
+646|La prima finestra è il Project Manager: “Qui trovi tutti i project che hai creato.”
+647|<1>In parole semplici:</1> un project per film. Il film del caffè e lo studio di questa settimana restano separati, così una modifica in uno non può danneggiare l'altro.
+648|Cosa Resolve sa già di una clip
+649|“I metadata possono identificare formato, frame rate e risoluzione, tra gli altri dati.”
+650|“Puoi specificare i metadata della camera nel File Inspector.”
+651|<1>In parole semplici:</1> i metadata (metadati) sono informazioni sul file. La parte tecnica viene letta per te. Ciò che la clip <2>mostra</2> no: quello è compito tuo, e la settimana # si basa su questo. Oggi controlla le informazioni di una clip e conferma che è a # frame al secondo.
+652|Filtri close-up (diopter)
+653|“I diopter sono lenti supplementari positive.”
+654|Società professionale
+655|Di un diopter avvitato davanti si dice che “permette a quell'obiettivo di mettere a fuoco oggetti più vicini della sua normale distanza minima di messa a fuoco”.
+656|<1>In parole semplici:</1> un obiettivo non può mettere a fuoco più vicino di una certa distanza. Un diopter è come un paio di occhiali da lettura: gli permette di focheggiare più vicino, così un soggetto piccolo riempie di più il fotogramma. Il numero è la sua potenza. Con l'obiettivo a fuoco su infinito, +# mette il piano nitido a circa # cm e +# a circa # cm (# diviso la potenza, in metri).
+657|Perché il fuoco macro è così sottile
+658|“Inoltre, man mano che l'obiettivo si avvicina molto al soggetto, la profondità di campo si riduce molto rapidamente.”
+659|“Chiudere il diaframma migliora le prestazioni complessive dell'obiettivo e aiuta a ridurre le aberrazioni indotte dai diopter.”
+660|“Ogni diopter a lente singola introduce un po' di aberrazione cromatica nell'immagine,”
+661|<1>In parole semplici:</1> la profondità di campo (depth of field) è la fetta di spazio che appare nitida. Da molto vicino può essere di pochi millimetri. Chiudere il diaframma (numero f più alto) la rende più profonda e riduce anche i difetti del diopter, come le frange colorate sui bordi chiari (aberrazione cromatica). Il prezzo è meno luce, quindi avvicini la lampada.
+662|Imposta il frame rate
+663|Prima di importare: dopo non puoi cambiarlo
+664|Sul computer crea la cartella W#_macro con #_video, #_audio, #_export.
+665|Copia la scheda in #_video e controlla che la copia si apra prima di formattare la scheda.
+666|Nuovo project "W#_macro", imposta il timeline frame rate a #, poi importa.
+667|Crea i bin: macro_video, sfx, music.
+668|Per il macro tieni la camera ferma sul treppiede e muovi il soggetto o la luce.
+669|Usa il fuoco manuale con l'ingrandimento di messa a fuoco e controlla il fuoco a dimensione piena.
+670|Pulisci il soggetto: a questa distanza polvere e impronte sono enormi.
+671|Cercato, non verificato
+672|I passaggi esatti per ricollegare (relink) i media andati offline: non ho un passo che abbia letto, quindi non li insegno ancora.
+673|Gira <1># primi piani</1> di un unico tema (chicchi di caffè, un versamento, vapore, mani, una texture). Per ognuno inizia con l'oggetto che si muove o cambia e registra # secondi prima e dopo. Poi importa e metti ogni clip in un bin.
+674|<1>Finito quando:</1> nessuna clip resta sciolta nel bin Master e almeno # su # sono a fuoco dove volevi tu.
+675|Perché spostare un file rompe un project, mentre montarlo non lo danneggia?
+676|Cosa cambia un diopter +#?
+677|Perché nel macro chiudi il diaframma, e quanto ti costa?
+678|Studio macro
+679|File
+680|Prima la cartella
+681|Poi l'import
+682|Copia prima di formattare
+683|Collegamenti ai media
+684|Prima il frame rate
+685|Obiettivo
+686|Diopter: fuoco più vicino
+687|Profondità di campo sottile
+688|Rimedio
+689|Chiudi il diaframma
+690|Più luce
+691|Schema: dalla scheda alla timeline
+692|Scheda, cartella, project, bin, timeline
+693|Scheda di memoria
+694|Cartella sul disco (i file restano qui)
+695|Project (collegamenti ai file)
+696|Bin nel Media Pool
+697|Strumento: distanza con il diopter
+698|Potenza del diopter (+)
+699|+#: circa # cm
+700|Il soggetto più lontano che può essere nitido, con l'obiettivo a fuoco su infinito.
+701|Aritmetica dalla definizione: # diviso la potenza, in metri. Focheggiando più vicino, il piano nitido si avvicina ancora.
+702|Cosa contiene un project?
+703|<1>Sintomo:</1> un suono sembra staccato dall'azione.
+704|Timeline e clip collegate ai media.
+705|Che cos'è un diopter?
+706|Una lente supplementare positiva che ti fa focheggiare più vicino.
+707|Cosa succede alla profondità di campo quando ti avvicini molto?
+708|Si riduce molto rapidamente.
+709|Nomina un difetto che aggiunge un diopter a lente singola.
+710|Aberrazione cromatica.
+711|Il suono non corrisponde a ciò che lo spettatore vede.
+712|Sostituisci o aggiungi un suono adatto al movimento, poi confronta.
+713|<1>Sintomo:</1> un primo piano scuro è sgranato dopo averlo schiarito.
+714|Il rumore viene schiarito insieme all'immagine.
+715|Aggiungi luce sul set. La image noise reduction è [STUDIO-ONLY] (Colorist Guide #, Lesson #).
+716|<1>Sintomo:</1> il tuo .drp altrove si apre senza nessun video.
+717|Un .drp contiene solo i dati del project.
+718|Copia anche i media, oppure crea un archivio del project (.dra).
+719|Giorno #: J-K-L e montaggio veloce
+720|Le clip sono organizzate. Oggi impari a scegliere i momenti con una mano sulla tastiera. È lo stesso montaggio di prima, fatto più in fretta.
+721|Tre tasti guidano la riproduzione
+722|“Il tasto L riproduce in avanti, il tasto J riproduce all'indietro e il tasto K ferma la riproduzione.”
+723|Tenendo premuto K mentre premi J si riproduce all'indietro a metà velocità.
+724|<1>In parole semplici:</1> J, K e L stanno uno accanto all'altro sotto la mano destra. Guardi, fermi e torni indietro senza toccare il mouse, così gli occhi restano sull'immagine. La riproduzione lenta ti aiuta a trovare il frame esatto in cui cade una goccia.
+725|Segna mentre guardi
+726|“Premi il tasto I per segnare un punto In.”
+727|“premi O per segnare un punto Out.”
+728|<1>In parole semplici:</1> il punto In è il primo frame che vuoi, il punto Out l'ultimo. Premi L, guardi, premi I quando inizia la parte buona e O quando finisce. Scegli a occhio e a ritmo invece che trascinando.
+729|Poi mandala in timeline
+730|<1>In parole semplici:</1> Append costruisce un primo assembly. Insert apre uno spazio e spinge tutto ciò che segue. Overwrite sostituisce quello che c'è e mantiene la durata totale, il che conta quando la musica è già al suo posto.
+731|Snapping e ripple delete
+732|“Mentre trascini, il playhead dovrebbe agganciarsi (snap) al punto di cut, assicurandoti di essere nel posto giusto.”
+733|<1>In parole semplici:</1> lo snapping è una calamita: il playhead si attacca ai punti di cut, così non lasci un buco di un frame. Ripple delete toglie una clip e tira indietro quelle successive, così non resta un buco nero.
+734|Play, stop, indietro
+735|L avanti, K stop, J indietro
+736|Clicca una clip nel Media Pool per aprirla nel Source viewer.
+737|L per riprodurre, I all'inizio, O alla fine, poi premi il pulsante Append o trascina in timeline.
+738|Ripeti senza toccare il mouse più del necessario.
+739|Tieni la mano sinistra su I e O, la destra su J K L.
+740|Fai un primo passaggio solo per l'ordine e rifinisci dopo. Due passaggi brevi battono uno lento.
+741|Premere L o J più volte per andare più veloce: non è in un passo che ho letto.
+742|Crea la timeline <1>w#_v#</1> dai tuoi # primi piani usando solo I, O e i comandi di aggiunta. Cronometra. Cancellala, rifalla e cronometra di nuovo. Scrivi i due tempi nei tuoi appunti.
+743|<1>Finito quando:</1> il secondo tempo è più breve e non hai guardato i tasti per J, K, L.
+744|Cosa fanno J, K e L?
+745|Quando useresti Overwrite invece di Insert?
+746|Perché lo snapping è utile?
+747|Montaggio veloce
+748|Riprodurre
+749|J indietro
+750|K stop
+751|L avanti
+752|K+J metà velocità
+753|Segnare
+754|I in
+755|O out
+756|Insert F#
+757|Overwrite F#
+758|Pulizia
+759|Snapping N
+760|Ripple delete
+761|Schema: una clip, un passaggio
+762|Riproduci, segna In, segna Out, aggiungi
+763|L: riproduci la clip
+764|I: primo frame buono
+765|O: ultimo frame buono
+766|Append, Insert o Overwrite
+767|Strumento: shuttle J K L
+768|Frame # di #
+769|J
+770|K
+771|L
+772|K premuto + J
+773|Premi L per riprodurre in avanti.
+774|Quale tasto ferma la riproduzione?
+775|Fermo.
+776|Riproduce in avanti.
+777|Riproduce all'indietro.
+778|All'indietro a metà velocità.
+779|K.
+780|Quale tasto riproduce all'indietro?
+781|J.
+782|Quali tasti segnano In e Out?
+783|I e O.
+784|Cosa fa ripple delete alle clip che vengono dopo?
+785|Le sposta indietro a chiudere il buco.
+786|Giorno #: Secondo montaggio dalla tua checklist
+787|Secondo montaggio della settimana, e questa volta lavori dalla tua checklist. Lo scopo è vedere cosa ricordi davvero. Il tema è il suono: i primi piani sembrano veri quando li senti.
+788|Il suono aggiunge valore all'immagine
+789|<1>In parole semplici:</1> un versamento muto è solo un liquido. Con un suono denso e lento sembra sciroppo, con uno schizzo brillante sembra acqua. Lo spettatore crede che sia stata l'immagine a dirglielo. Per questo è sul suono che uno studio di dettagli riesce o fallisce.
+790|Foley: registrare i suoni che mancano
+791|“I Foley artist sono una razza speciale di tecnico, in parte fonico e in parte performer.”
+792|“Il loro compito è riempire i suoni mancanti in una data scena.”
+793|<1>In parole semplici:</1> raramente il microfono della camera cattura bene un suono piccolo. Quindi lo registri di nuovo, vicino alla sorgente, in una stanza silenziosa: chicchi che cadono, un cucchiaino su una tazza. Poi lo metti sotto l'immagine nel momento del contatto.
+794|Cut-in: avvicinarsi
+795|Cut-in: “Il passaggio istantaneo da un'inquadratura distante a una vista più ravvicinata di una porzione dello stesso spazio” (l'originale inglese contiene un refuso presente nella pagina).
+796|Establishing shot: “Un'inquadratura, di solito da lontano, che mostra le relazioni spaziali tra le figure importanti”.
+797|<1>In parole semplici:</1> un film fatto solo di primi piani può far perdere lo spettatore. Un'inquadratura più larga dice dove siamo, e ogni cut-in si legge poi come un dettaglio di quel luogo.
+798|Cut sul movimento
+799|<1>In parole semplici:</1> taglia mentre la mano si sta ancora muovendo e continua il movimento nell'inquadratura successiva. L'occhio segue il movimento e non nota il salto.
+800|Regolare il livello di un fade
+801|Leggere il livello
+802|Guida ai livelli
+803|Effetti sonori tra -# e -# dB
+804|Registra # suoni con il microfono vicino alla sorgente, con # secondi di silenzio prima.
+805|Importali nel bin sfx.
+806|Trascina ognuno su una traccia audio sotto la sua immagine e fallo scorrere finché il colpo coincide.
+807|Registra ogni suono tre volte con un'intensità diversa.
+808|Sincronizza sul frame del contatto: il suono inizia quando l'oggetto tocca.
+809|Scrivi la tua checklist di tutta la catena senza guardare indietro. Poi crea <1>w#_v#</1> seguendo solo quell'elenco, con un campo largo, i tuoi primi piani e almeno # suoni registrati da te. Alla fine confronta con il giorno # della settimana # e segna cosa hai dimenticato.
+810|<1>Finito quando:</1> il film ha un suono su ogni contatto visibile e hai una checklist corretta.
+811|Che cos'è il valore aggiunto (added value)?
+812|Perché registrare di nuovo un suono invece di usare l'audio della camera?
+813|Cosa dà un campo largo a un film fatto di primi piani?
+814|Suono e dettaglio
+815|Sembra naturale
+816|Riempie i suoni mancanti
+817|Microfono vicino
+818|Immagine
+819|Campo largo per stabilire
+820|Cut-in da vicino
+821|A metà azione
+822|Schema: strati di un'inquadratura di dettaglio
+823|Traccia video, effetto sul contatto, room tone sotto tutto
+824|Video
+825|largo
+826|chicchi
+827|versa
+828|Effetti
+829|colpo
+830|Stanza
+831|room tone
+832|Strumento: la tua checklist
+833|File copiati e nelle cartelle
+834|Frame rate impostato a # prima dell'import
+835|Ogni clip in un bin
+836|Assembly fatto, poi trim a # secondi
+837|Almeno due cut a metà azione
+838|Ogni clip bilanciata
+839|Un suono su ogni contatto visibile
+840|Guardato una volta dall'inizio alla fine
+841|<1># di #</1> · non ancora finito
+842|Che cos'è il Foley?
+843|Registrare i suoni che mancano in una scena.
+844|Ciò che un suono aggiunge a un'immagine, percepito come se venisse dall'immagine.
+845|Che cos'è un establishing shot?
+846|Un'inquadratura che mostra le relazioni spaziali tra le figure.
+847|Dove metti un cut per nasconderlo?
+848|Nel mezzo di un'azione.
+849|Giorno #: Ripasso: color correction
+850|Il tuo film è tagliato e ha il suono. Oggi ripeti la color correction su un materiale più difficile: primi piani con alte luci forti e sfondi scuri.
+851|<1>In parole semplici:</1> la luminanza è quanto è chiaro, la crominanza è il colore. Prima rendi corretta e coerente ogni inquadratura. Solo dopo dai al film un'atmosfera. Uno stile applicato a inquadrature disuguali rende le differenze più grandi.
+852|Leggi gli scope, non solo i tuoi occhi
+853|<1>In parole semplici:</1> i tuoi occhi si adattano: dopo un minuto un'immagine gialla sembra normale. Gli scope non si adattano. Waveform per la luminosità, Parade per vedere se rosso, verde e blu stanno alla stessa altezza su qualcosa che dovrebbe essere neutro.
+854|Tre strumenti e cosa muove ciascuno
+855|<1>In parole semplici:</1> Offset sposta tutto in alto o in basso insieme. Contrast allontana scuri e chiari attorno a un punto centrale, e Pivot sceglie quel punto. Temp e Tint correggono il colore della luce.
+856|Clipping e il limite degli #-bit
+857|<1>In parole semplici:</1> un riflesso su un chicco bagnato che arriva in cima è bianco piatto senza niente dentro. Abbassarlo dopo dà un grigio piatto, non dettaglio. La tua a# registra a # bit, # gradini per canale, quindi c'è meno margine di correzione rispetto a file più profondi. Esponi correttamente quando giri.
+858|La noise reduction non c'è nella versione Free
+859|L'esercizio di noise reduction richiede l'edizione Studio a pagamento (Lesson #, pp. #-#): “Per completare l'esercizio seguente è necessario DaVinci Resolve Studio”.
+860|<1>In parole semplici:</1> <2>[STUDIO-ONLY]</2> Quindi nella versione Free un primo piano rumoroso e sottoesposto resta rumoroso. Il rimedio si fa sul set: più luce sul soggetto, poi esposizione corretta.
+861|Accorda i primi piani
+862|<1>In parole semplici:</1> prendi il campo largo come riferimento e porta ogni primo piano vicino a lui. Soggetti diversi hanno colori diversi, quindi i loro grafici saranno diversi. Ciò che deve coincidere è la luce: il suo colore e il livello del nero.
+863|Apri la Color page e seleziona prima il campo largo.
+864|Mostra gli scope e alterna tra Waveform e Parade.
+865|Correggi l'esposizione con Offset, poi contrast e pivot, poi Temp e Tint.
+866|Non copiare niente alla cieca: correggi ogni primo piano rispetto al riferimento.
+867|Cambia un controllo alla volta e spegni e riaccendi il node per confrontare.
+868|Riposa gli occhi per un minuto prima del controllo finale.
+869|Quanta correzione tollera un file a #-bit della a# prima del banding: nessuna dichiarazione del produttore letta.
+870|Dominante di colore del tuo polarizzatore circolare: nessuna fonte letta.
+871|Fai il balance di tutte le inquadrature di w#_v# rispetto al campo largo. Poi spingi di proposito un'inquadratura troppo oltre finché si rompe, e scrivi cosa vedi nell'immagine e sullo scope.
+872|<1>Finito quando:</1> nessuna inquadratura salta di luminosità o colore quando riproduci il film.
+873|Perché il balance prima dello stile?
+874|Cosa mostra la Parade che la Waveform non mostra?
+875|Perché non puoi recuperare un'alta luce in clipping?
+876|Ripasso color
+877|Poi lo stile
+878|Scope
+879|Waveform: luce
+880|Parade: colore
+881|Limiti
+882|# bit
+883|La NR è Studio
+884|Schema: ordine di lavoro su un'inquadratura
+885|Esposizione, contrast, white balance, match, stile
+886|# Esposizione (Offset)
+887|# Contrast e Pivot
+888|# White balance (Temp, Tint)
+889|# Match sull'inquadratura di riferimento
+890|# Stile, solo adesso
+891|Strumento: quale controllo?
+892|Scegli il controllo che prenderesti.
+893|<1># / #:</1> tutta l'immagine è troppo scura.
+894|Contrast / Pivot
+895|Temp / Tint
+896|Che cos'è il balancing?
+897|Luce sul set o schiarire dopo?
+898|Luce sul soggetto (%)
+899|Noise floor (gradini a #-bit)
+900|Ben illuminato sul set
+901|Scuro, schiarito dopo
+902|Segnale/rumore sull'area grigia: <1># : #</1> ben illuminato, <2># : #</2> se girato scuro. Schiarendo moltiplichi l'immagine e il rumore per #.
+903|Modello semplificato: in ripresa si aggiunge un rumore casuale di ampiezza fissa, poi la versione scura viene moltiplicata fino a pareggiare. Non è una misura della tua camera.
+904|<1># / #:</1> un piatto bianco sembra arancione.
+905|<1>No, è Offset.</1> Offset sposta tutto insieme.
+906|<1># / #:</1> l'immagine sembra piatta, con ombre grigie e alte luci spente.
+907|<1>No, è Temp / Tint.</1> Il colore della luce: Temp.
+908|<1># / #:</1> pelle e tazza hanno una dominante rosa.
+909|<1>No, è Contrast / Pivot.</1> Il contrast li allontana.
+910|<1># / #:</1> il contrasto va bene ma il punto centrale è nel posto sbagliato.
+911|<1>No, è Temp / Tint.</1> Tint gestisce il verde contro il rosa.
+912|# su # giuste.
+913|<1>Giusto.</1> Il Pivot sceglie il punto.
+914|<1>Giusto.</1> Il contrast li allontana.
+915|<1>No, è Contrast / Pivot.</1> Il Pivot sceglie il punto.
+916|<1>Giusto.</1> Offset sposta tutto insieme.
+917|<1>Giusto.</1> Tint gestisce il verde contro il rosa.
+918|<1>Giusto.</1> Il colore della luce: Temp.
+919|Rendere ogni inquadratura corretta e coerente prima di dare uno stile.
+920|Cosa mostra la waveform?
+921|La gamma di luminanza, nero in basso, bianco in alto.
+922|Cosa distrugge il clipping?
+923|Il dettaglio.
+924|La noise reduction è gratuita?
+925|No, il node richiede Studio.
+926|Giorno #: Backup ed Export Project
+927|Hai un film finito e ore di lavoro alle spalle. Oggi fai in modo che un disco rotto o un clic sbagliato non possano cancellarlo.
+928|Dove stanno davvero i tuoi project
+929|“DaVinci Resolve usa un database standard del settore per conservare tutti i tuoi project, bin, clip e timeline”
+930|“A differenza della maggior parte delle applicazioni che conosci, i tuoi project non vengono salvati in una posizione scelta da te.”
+931|“Una Project Library (in passato project database) è un file di database che contiene uno o più project di DaVinci Resolve.”
+932|<1>In parole semplici:</1> mentre lavori non c'è nessun film.drp nella tua cartella. I project stanno dentro una library gestita da Resolve. Quindi copiare la cartella dei video <2>non</2> copia il tuo montaggio.
+933|La library contiene il lavoro, non il video
+934|“ogni project contiene tutte le timeline, i grade, i metadata delle clip, gli effetti visivi, il mix audio, ecc. del tuo film.”
+935|“Una project library non conserva i media originali, ma solo le istruzioni su come usarli”
+936|<1>In parole semplici:</1> hai due cose distinte da proteggere: i file della camera e le istruzioni. Se perdi una delle due, perdi il film.
+937|Export Project: un file .drp
+938|<1>In parole semplici:</1> un .drp è piccolo. È il tuo montaggio senza il video. Va bene come copia di sicurezza quotidiana, o per mandare il lavoro a un computer che ha già i file.
+939|Archive: tutto insieme
+940|“Archiviare un project raccoglie tutti i tuoi file (anche se sono su dischi diversi)”
+941|“Per archiviare un project devi usare la finestra del Project Manager.”
+942|“Quando copi la cartella archiviata su un altro computer, devi ripristinarla in DaVinci Resolve per cominciare a lavorarci.”
+943|<1>In parole semplici:</1> un archivio (cartella .dra) porta con sé il project e i suoi media. È grande, ed è ciò che usi per spostare un film finito o per conservarlo definitivamente. Lo apri con Restore, non facendo doppio clic sui file al suo interno.
+944|Il backup dell'intera library
+945|“Comodamente, puoi fare il backup del database dalla barra laterale Databases.”
+946|“Dopo aver salvato un backup, viene creato un file .diskdb.”
+947|“La prima regola dei database è non rinominare né modificare nessuna cartella o file di un database”
+948|<1>In parole semplici:</1> un file .diskdb salva in un colpo tutti i project di una library, sempre senza il video. E non riordinare mai a mano le cartelle della library: Resolve se le aspetta esattamente come le ha create.
+949|Salvare un project come file
+950|Export Project: .drp, senza media
+951|Project con i suoi media
+952|Archive dal Project Manager: cartella .dra
+953|Aprire un archivio
+954|Ripristinalo con Restore dentro Resolve
+955|Salvare un'intera library
+956|Seleziona la library, apri i suoi dettagli, Back Up
+957|Riportare indietro una library
+958|Pulsante Restore in cima alla barra laterale Project Libraries
+959|Vai al Project Manager.
+960|Clic destro su W#_macro, scegli Export Project e salvalo in #_export.
+961|Di nuovo clic destro, scegli Archive e, se ne hai uno, seleziona un disco diverso.
+962|Apri la barra laterale delle library e fai il backup della library.
+963|Tieni due copie dei file della camera su due dispositivi diversi.
+964|Alla fine di ogni sessione esporta il .drp con la data nel nome.
+965|Prova un ripristino almeno una volta. Un backup mai aperto è solo una speranza.
+966|Esporta <1>W#_macro.drp</1>, crea un archivio e confronta le due dimensioni. Scrivile negli appunti e spiega perché sono diverse.
+967|<1>Finito quando:</1> sai spiegare cosa salverebbero un .drp, un .dra e un .diskdb se il computer morisse stanotte.
+968|Perché copiare la cartella dei video non fa il backup del montaggio?
+969|Che differenza c'è tra .drp e .dra?
+970|Perché non devi rinominare le cartelle dentro una library?
+971|Library
+972|Contiene i project
+973|Senza media
+974|.drp
+975|Un solo project
+976|Piccolo
+977|.dra
+978|Project e media
+979|Si apre con Restore
+980|.diskdb
+981|Tutti i project
+982|Schema: cosa porta con sé ogni file
+983|drp porta il montaggio, dra il montaggio e i media, diskdb tutti i montaggi
+984|montaggio
+985|media
+986|tutti i montaggi
+987|Strumento: cosa si salva?
+988|Il computer muore. Hai salvato una cosa sola. Quale?
+989|cartella video
+990|Conservi il montaggio di un project. Il video è perso, a meno che tu non abbia copiato anche i file della camera.
+991|Cosa contiene un .drp?
+992|Conservi quel project e i suoi media. Lo ripristini in Resolve e lavori.
+993|Conservi i montaggi di tutti i project della library. Senza video.
+994|Conservi i file della camera. Ogni scelta di cut, colore e suono è persa.
+995|Solo i metadata del project, niente media.
+996|Dove puoi archiviare un project?
+997|Nel Project Manager.
+998|Quale file crea il backup di una library?
+999|Un file .diskdb.
+1000|Una library conserva i media?
+1001|No, solo le istruzioni per usarli.
+1002|Giorno #: video di # secondi fatto da solo, più file .drp
+1003|Ripresa macro e SFX (CPL, +#, PavoTube)
+1004|Monta, esporta, salva il .drp
+1005|Giorno #: lavori da solo. Un film macro di # secondi, girato oggi o completato con i pickup di oggi, esportato, più il .drp. Nessun aiuto passo passo. Manda entrambi quando hai finito e li valuterò.
+1006|Cosa viene messo alla prova
+1007|“La vera arte del montaggio si raggiunge nel ritmo (pacing) delle clip che hai assemblato in timeline.”
+1008|<1>In parole semplici:</1> la catena ormai la conosci. Ciò che si vede sono le tue scelte: quali dettagli, in che ordine, quanto dura ciascuno e cosa si sente.
+1009|Ogni stanza ha un suono
+1010|“Ogni spazio, interno o esterno, ha un proprio suono ambiente unico e caratteristico.”
+1011|“Le registrazioni di room tone si possono usare per riempire quei vuoti e adeguarsi al fondo sonoro del dialogo registrato.”
+1012|<1>In parole semplici:</1> registra # secondi della stanza vuota. Mettili sotto tutto il film. Senza, tra un effetto e l'altro il suono cade nel vuoto assoluto e lo spettatore nota ogni cut.
+1013|Il silenzio è una scelta
+1014|“Il silenzio può sottolineare un momento emotivo o portarci nello stato mentale di un personaggio”.
+1015|<1>In parole semplici:</1> togliere la musica un attimo prima del momento principale vi attira l'attenzione. Il silenzio scelto è diverso dal silenzio dimenticato.
+1016|Esporta e consegna
+1017|<1>In parole semplici:</1> un MP# con H.# e AAC si riproduce quasi ovunque, anche sul tuo telefono. Esporta, poi guarda dall'inizio alla fine proprio il file esportato, perché è quello che vedrò io.
+1018|Pulsante Start Render in fondo alla coda
+1019|Deliver page: scegli un preset, imposta format MP# e codec H.#.
+1020|Chiama il file w#_macro_v#, scegli #_export.
+1021|Add to Render Queue, poi avvia il render.
+1022|Esporta il .drp nella stessa cartella.
+1023|Finisci prima l'immagine, poi il suono, poi esporta una volta sola.
+1024|Scrivi una breve motivazione: tema, ordine delle inquadrature e una scelta che cambieresti.
+1025|Fai il film di # secondi dalla tua checklist. Mandami il video, il .drp e tre righe di motivazione.
+1026|<1>Finito quando:</1> il file esportato dura # secondi, si riproduce sul telefono, ha un suono a ogni contatto e nessun silenzio improvviso, e il .drp è salvato.
+1027|Perché hai ordinato le inquadrature in questo modo?
+1028|Quale suono aggiunge più valore e perché?
+1029|Qual è l'inquadratura più debole, e cosa faresti con più tempo?
+1030|Film
+1031|# secondi
+1032|Un solo tema
+1033|Room tone
+1034|Silenzio voluto
+1035|Export
+1036|MP# H.#
+1037|Delivery
+1038|Motivazione
+1039|Schema: cosa consegni
+1040|Film, file del project, motivazione
+1041|w#_macro_v#.mp#
+1042|W#_macro.drp
+1043|# righe: perché queste scelte
+1044|Strumento: prima di inviare
+1045|La durata è di # secondi
+1046|Un campo largo mostra dove siamo
+1047|Ogni contatto visibile ha un suono
+1048|Room tone sotto tutto il film
+1049|Nessuna alta luce in clipping
+1050|File esportato guardato dall'inizio alla fine
+1051|.drp esportato
+1052|Motivazione scritta
+1053|Perché registrare il room tone?
+1054|# primi piani girati, fuoco controllato a dimensione piena
+1055|Suoni aggiunti per ogni azione visibile
+1056|Esportato e guardato
+1057|.drp salvato
+1058|Per riempire i vuoti e adeguarsi al fondo sonoro.
+1059|Quale container e codec per l'upload?
+1060|MP# con H.#.
+1061|Il .drp porta con sé il video?
+1062|No.
