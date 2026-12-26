@@ -3,7 +3,7 @@ let S={done:{},task:{},notes:{},check:{}},view='today',open=null;
 const $=i=>document.getElementById(i);
 const clean=o=>({done:Object.assign({},o&&o.done),task:Object.assign({},o&&o.task),notes:Object.assign({},o&&o.notes),check:Object.assign({},o&&o.check)});
 try{const c=localStorage.getItem(KEY);if(c)S=clean(JSON.parse(c))}catch(e){}
-const status=x=>$('sync').textContent=x;
+let status=x=>$('sync').textContent=x;
 function local(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){status('This browser is not saving: download a backup')}}
 function change(fn){fn(S);local();render()}
 function boot(){status('Saved in this browser')}

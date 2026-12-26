@@ -1,0 +1,623 @@
+1|Corso di DaVinci Resolve
+2|# di # giorni
+3|Salvato in questo browser
+4|La tua prossima lezione
+5|Giro # · Video di # secondi
+6|Project, frame rate, import e bin
+7|Giorno # · settimana #
+8|Apri la lezione
+9|Questa settimana
+10|Giorno #
+11|Apri
+12|Edit page: il tuo primo cut
+13|Trimming e ritmo
+14|Color: node, waveform, esposizione, white balance
+15|Audio: meter, volume, fade, musica
+16|<1>Consegna:</1> consegna il video di # secondi
+17|Oggi
+18|Piano
+19|Lezioni
+20|Strumenti
+21|PDF
+22|Compiti
+23|Backup
+24|← Indietro
+25|Giorno #: Project, frame rate, import e bin
+26|Circa # ore: teoria, strumenti, pratica, autoverifica
+27|Come si legge una lezione.
+28|Ogni idea inizia con la
+29|fonte
+30|: un passo citato, oppure una riga marcata Sintesi.
+31|In parole semplici
+32|è la mia spiegazione, quindi non fa parte della fonte. Un riquadro tratteggiato
+33|Non verificato
+34|contiene la pratica per cui non ho trovato fonti. I libri consultati sono per Resolve # e # (un capitolo sul trimming è per Resolve # ed è segnalato), quindi la tua versione può differire in alcuni punti.
+35|Dove sei
+36|Stai per fare un video di # secondi sulla preparazione del caffè. Prima di qualsiasi scelta creativa prepari il terreno: cosa registra la camera, dove stanno i file e a quale ritmo lavora il project. Tutto ciò che farai nei prossimi cinque giorni poggia su queste tre cose.
+37|#. Teoria, e perché
+38|Un project è collegato ai tuoi file
+39|Un project contiene le timeline e le clip che “si collegano ai media sui tuoi hard disk”.
+40|Produttore
+41|“DaVinci Resolve è completamente non distruttivo; si limita a collegarsi ai file non modificati”
+42|<1>In parole semplici:</1> il video non si trasferisce dentro il project. Resolve conserva la posizione di ogni file e le tue decisioni su di esso. Da questa sola idea derivano tre cose che non dovrai mai imparare a memoria separatamente: metti i file nella cartella definitiva prima di importarli, dopo non spostarli né rinominarli, e conserva i media oltre al project.
+43|Il frame rate si fissa presto
+44|“Clicca Change perché le impostazioni di DaVinci Resolve corrispondano al frame rate delle clip in arrivo.”
+45|“Non puoi cambiare questa impostazione del project dopo aver importato i media.”
+46|Articolo di settore
+47|<1>In parole semplici:</1> il timeline frame rate è il numero di immagini al secondo del tuo video. Resolve te lo chiede quando arrivano i primi media, quindi decidi prima di quel momento. Lo stesso articolo aggiunge che dalla versione # si può dare a una singola timeline un frame rate diverso, ma l'abitudine pulita è scegliere bene fin dall'inizio.
+48|Cosa succede a una clip con un frame rate diverso
+49|“verranno riprodotte al frame rate del project saltando o duplicando frame, come impostazione predefinita.”
+50|<1>In parole semplici:</1> una timeline a # fps mostra # immagini ogni secondo. Una clip a # fps ne offre #, quindi # non hanno posto e vengono saltate. Per questo giri allo stesso frame rate della timeline. Provalo nel simulatore di frame rate della pagina Strumenti.
+51|Shutter speed e motion blur
+52|Sintesi:
+53|Uno shutter a # gradi, lo standard nel cinema, tiene l'otturatore aperto per metà della durata di ogni frame. Un'esposizione molto più lunga impasta il movimento; una molto più corta lo rende a scatti.
+54|<1>In parole semplici:</1> a # fps un frame dura #/# s, e la metà è #/# s. La piccola scia unisce ogni immagine alla successiva. Da qui viene "#/# a # fps": è aritmetica applicata a una convenzione, non un numero da imparare a memoria.
+55|Le lampade possono sfarfallare
+56|Con la rete elettrica a # Hz molte luci artificiali pulsano # volte al secondo. Un'esposizione senza flicker cattura un numero intero di queste pulsazioni.
+57|<1>In parole semplici:</1> #/# s dura esattamente due pulsazioni, quindi ogni frame raccoglie la stessa quantità di luce. In una cucina con le lampade questo è un secondo motivo per usare #/#. La fonte aggiunge che conviene sempre controllare con una registrazione di prova.
+58|White balance
+59|Il White Balance “Corregge l'effetto di tono della luce ambiente per registrare in bianco un soggetto bianco neutro.”
+60|Auto “rileva automaticamente la sorgente di luce e regola i toni di colore.” Custom “Memorizza il colore bianco di base nelle condizioni di luce dell'ambiente di ripresa.”
+61|<1>In parole semplici:</1> la luce ha un colore: una lampada calda fa sembrare arancione una tazza bianca. Il white balance dice alla camera cosa deve contare come bianco. Con Auto la decisione la prende la camera; con Custom lo misuri una volta sola dalla tua scena.
+62|Creative Style
+63|Contrast: valori più alti aumentano la differenza tra luce e ombra. Saturation: valori più alti rendono i colori più vividi, valori più bassi più smorzati. Sharpness: valori più alti accentuano i contorni, valori più bassi li ammorbidiscono.
+64|<1>In parole semplici:</1> questi tre agiscono sull'immagine dentro la camera, prima che il file venga scritto. Abbassarli ti dà un file dall'aspetto più delicato, così il look più deciso lo scegli dopo in Resolve. Sony non prescrive alcun valore.
+65|Formato di registrazione e scheda
+66|“#p #M/ #p #M Circa # Mbps Registra filmati in #×# (#p/#p).”
+67|Le modalità a # Mbps richiedono una “scheda SDHC/SDXC (U#).” “Formatta la scheda di memoria con questo prodotto.”
+68|<1>In parole semplici:</1> # Mbps significa # megabit al secondo. In un byte ci sono # bit, quindi sono # megabyte al secondo, cioè # MB al minuto. La formattazione cancella la scheda: prima copia i tuoi file.
+69|Calcolatore: spazio per il tuo footage
+70|Minuti registrati: <1>#</1>
+71|Bitrate
+72|# Mb/s
+73|# GB
+74|Con una copia di backup: # GB
+75|#. Comandi documentati
+76|Per fare questo
+77|Comando o effetto
+78|Fonte
+79|Iniziare un project
+80|Nel Project Manager clicca New Project, scrivi un nome, clicca Create
+81|Organizzare il Media Pool
+82|I bin funzionano come cartelle per le clip. Ogni project parte con un bin Master
+83|Timeline frame rate
+84|Imposta # prima di importare
+85|Non verificato: passo per passo
+86|Questi passaggi non sono stati controllati su un manuale. Se un pulsante non è dove descritto, mandami uno screenshot.
+87|Camera: NTSC/PAL Selector su PAL, così viene offerto #p. La camera può chiedere di formattare la scheda.
+88|Camera: XAVC S #K, #p #M, modo filmato manuale, #/#.
+89|Project Settings (icona a ingranaggio, in basso a destra), Master Settings: timeline resolution # x # oppure # x #, timeline frame rate #, Save.
+90|Media page: clic destro sul Media Pool, New Bin: VIDEO, AUDIO, MUSIC, TIMELINES.
+91|Seleziona VIDEO e trascinaci le clip dal Media Storage. Salva con Ctrl+S o Cmd+S.
+92|Non verificato: abitudini di mestiere
+93|Cartelle: YYYY-MM-DD_coffee con dentro #_video, #_audio, #_export.
+94|Copia la scheda sul computer e fai una seconda copia prima di montare.
+95|Il mio suggerimento per il Creative Style: Standard con contrast -#, saturation -#, sharpness -#. Questi valori sono miei, non di Sony.
+96|Usa un white balance Custom invece di Auto, così il colore non può cambiare mentre registri.
+97|#. Pratica
+98|Gira <1># clip di circa # secondi</1> mentre prepari il caffè: la stanza, le mani, la moka, la fiamma, il versare, la tazza, il primo sorso. Poi crea le cartelle, il project e i bin, e importa.
+99|<1>Finito quando:</1> tutte le # clip sono nel bin VIDEO, il project è a # fps e nessuna clip è offline.
+100|Spiegalo con parole tue
+101|Rispondi senza tornare indietro, poi manda le risposte in chat.
+102|Perché una clip a # fps crea un problema in una timeline a # fps?
+103|Perché il solo file del project non basta per riaprire il tuo lavoro su un altro computer?
+104|Da dove viene il numero #/#?
+105|Fonti di questo giorno
+106|Mappa mentale
+107|Impostazione del project
+108|Project
+109|Link ai tuoi file media
+110|Frame rate # prima dell'import
+111|I bin organizzano le clip
+112|Camera
+113|XAVC S #K #p #M
+114|Shutter #/#
+115|Luce
+116|Le lampade pulsano # volte al secondo a # Hz
+117|Disco
+118|Scheda U#
+119|Prima copia e fai il backup
+120|Schema: struttura delle cartelle
+121|Cartella del project con le sottocartelle video, audio ed export
+122|YYYY-MM-DD_coffee
+123|#_video
+124|#_audio
+125|#_export
+126|file della camera
+127|musica, voce
+128|video finiti
+129|Strumento: simulatore di frame rate
+130|Frame rate della clip (la timeline è a #)
+131|Un secondo di una clip a # fps: <1># frame saltati</1> (in rosso). I frame senza posto sono distribuiti in modo irregolare.
+132|Flashcard
+133|Scheda # di # · domanda (tocca per girare)
+134|Cosa conserva un project?
+135|Lab di questo giorno
+136|Compressione, dimensione del file e tempo di trasferimento
+137|# Mb/s (upload #p)
+138|Frame al secondo
+139|Campionamento usato per il dato non compresso
+140|#-bit #:#:#
+141|Durata (minuti)
+142|Velocità della connessione (Mb/s)
+143|Trasferimento: circa # min
+144|Non compresso sarebbe # Mb/s, quindi questo è circa
+145|di compressione.
+146|Modello semplificato: solo aritmetica #×#. I file veri variano attorno al bitrate nominale e le connessioni vere sono più lente di quanto dichiarato.
+147|Schede diagnostiche · settimana #
+148|# rimaste · settimana #
+149|<1>Sintomo:</1> l'immagine salta al cut.
+150|Prima di’ ad alta voce causa e rimedio.
+151|Mostra la risposta
+152|Segna come completato
+153|I miei appunti
+154|Salvato in questo browser e incluso nel backup.
+155|Un secondo di una clip a # fps: <1># frame saltati</1> (in rosso). Salta un frame sì e uno no, uno schema regolare.
+156|Un secondo di una clip a # fps: <1># frame saltati</1> (in rosso). Ogni frame ha il suo posto.
+157|Scheda # di # · risposta (tocca per la prossima)
+158|I link ai file media e le tue decisioni di montaggio.
+159|Quando imposti il timeline frame rate?
+160|Prima di importare i media.
+161|Perché #/# a # fps?
+162|È metà della durata del frame, e copre due pulsazioni di una lampada a # Hz.
+163|Trasferimento: circa # s
+164|Causa:
+165|Due inquadrature dello stesso soggetto da un angolo quasi uguale.
+166|Rimedio:
+167|Cambia l'angolo di #° o più, oppure stacca su un soggetto diverso.
+168|La sapevo
+169|Rimostramela più tardi
+170|<1>Sintomo:</1> il movimento va a scatti nella timeline.
+171|Il frame rate della clip e quello della timeline non coincidono.
+172|Decidi il timeline frame rate prima di importare i media.
+173|<1>Sintomo:</1> compare “Media Offline”.
+174|Il project contiene solo link ai file, e i file sono stati spostati o rinominati.
+175|Lascia i file dove erano quando li hai importati. Il comando di relink non è ancora verificato.
+176|<1>Sintomo:</1> la voce si sente a fatica.
+177|Livello del dialogo troppo basso.
+178|Punta a un dialogo intorno a -# dB sul meter.
+179|<1>Sintomo:</1> un muro bianco è bianco piatto e resta piatto anche scurendolo.
+180|Clipping in ripresa: il file non contiene dettaglio lì.
+181|Rifai l'esposizione sul set. Il grading non può recuperarlo.
+182|Tutte le # schede risolte.
+183|Ricomincia
+184|✓ Completato (tocca per annullare)
+185|Giorno #: Edit page: il tuo primo cut
+186|Ieri hai organizzato il materiale. Oggi scegli. Dieci clip grezze contengono attese, errori e ripetizioni. Il montaggio decide cosa vede lo spettatore e in che ordine.
+187|L'ordine crea il significato
+188|L'effetto Kuleshov: la stessa inquadratura di un attore viene letta come un'emozione diversa a seconda delle inquadrature che le stanno attorno.
+189|Manuale universitario
+190|<1>In parole semplici:</1> lo spettatore collega le inquadrature vicine. Quindi non stai solo raccogliendo belle immagini: l'ordine stesso racconta qualcosa. Un volto seguito da una tazza di caffè si legge diversamente da un volto seguito da una sveglia.
+191|Il montaggio non taglia mai il file
+192|<1>In parole semplici:</1> un cut in timeline è un'istruzione: riproduci questo file da qui a lì. Puoi provare qualsiasi cosa, perché la registrazione sul disco resta intera.
+193|Punti In e Out
+194|“Premi il tasto I per segnare un punto In.” “premi O per segnare un punto Out.”
+195|<1>In parole semplici:</1> una clip grezza ha un inizio in cui ti stai preparando, una parte centrale utile e una fine. Segnare prima la parte centrale fa sì che in timeline arrivi solo la parte utile.
+196|Tre modi di aggiungere una clip
+197|“Append at End aggiunge le nuove clip dopo l'ultima clip della timeline, ovunque si trovi il playhead”
+198|“Insert aggiunge la clip alla timeline nella posizione del playhead.”
+199|“Overwrite copre una clip (o parte di una clip) della timeline usando la nuova clip.”
+200|<1>In parole semplici:</1> fatti una sola domanda: le clip successive devono restare dove sono? Append aggiunge l'evento successivo della storia. Insert aggiunge qualcosa in mezzo e gli fa spazio. Overwrite sostituisce un tratto senza spostare quello che segue, utile quando la musica è già al suo posto.
+201|Chiudere i buchi
+202|“Questo tipo di cancellazione è spesso chiamato ripple delete perché la modifica si propaga (ripple) lungo il resto della timeline.”
+203|<1>In parole semplici:</1> un delete semplice lascia un buco dove c'era la clip. Un ripple delete toglie la clip e tira il materiale successivo a chiudere il buco. Il nome descrive proprio quell'onda che scorre lungo la timeline.
+204|Mark In / Out
+205|I / O
+206|Insert
+207|F#
+208|Overwrite
+209|Ripple Delete
+210|Shift+Backspace (Windows), Shift+Delete (Mac)
+211|Blade mode
+212|Divide le clip in sezioni
+213|Snapping attivo o no
+214|N
+215|Edit page. Seleziona il bin TIMELINES, crea una nuova timeline (Ctrl+N o Cmd+N) chiamata coffee_v#.
+216|Doppio clic su una clip per aprirla nel Source viewer, riproducila, segna In e Out, poi trascinala in timeline o usa Append.
+217|Torna al puntatore con A; B seleziona la Blade. Su Mac o su un portatile i tasti F possono richiedere Fn.
+218|Un ordine semplice per una prima storia: dove siamo (campo largo), cosa succede (medio), dettaglio (primo piano), risultato.
+219|Tieni un'inquadratura perché serve la storia, non perché è stato difficile girarla.
+220|Prima di esportare controlla che non ci siano buchi neri indesiderati.
+221|Costruisci un primo assembly delle clip del caffè, da # a # secondi, con un In e un Out su ogni clip.
+222|<1>Finito quando:</1> la storia si capisce con l'audio muto e non ci sono buchi indesiderati.
+223|La tua musica è già posizionata e vuoi sostituire un'inquadratura. Quale comando, e perché?
+224|Perché puoi tagliare una clip quante volte vuoi senza rischi?
+225|Fai un esempio di due inquadrature che cambiano significato quando ne inverti l'ordine.
+226|Primo montaggio
+227|Significato
+228|L'ordine cambia il significato
+229|Effetto Kuleshov
+230|Scegliere
+231|I = punto In
+232|O = punto Out
+233|Aggiungere
+234|Append: in fondo
+235|Insert F#: spinge
+236|Overwrite F#: copre
+237|Togliere
+238|Ripple delete chiude il buco
+239|Il file non viene mai tagliato
+240|Schema: tre modi di aggiungere la clip X ad A B
+241|Insert divide e spinge, overwrite sostituisce, append aggiunge in fondo
+242|A
+243|X
+244|B
+245|Append
+246|Strumento: simulatore di Edit
+247|Il playhead è a metà della clip B. Prova ogni comando.
+248|C
+249|Durata totale: # unità
+250|Delete
+251|Reset
+252|Che cos'è l'effetto Kuleshov?
+253|buco
+254|Durata totale: # unità · B non c'è più: premi Reset
+255|La stessa inquadratura si legge diversamente a seconda delle inquadrature che la circondano.
+256|Insert o Overwrite: quale sposta le clip successive?
+257|Insert.
+258|Cosa fa ripple delete?
+259|Toglie e tira il resto a chiudere il buco.
+260|Giorno #: Trimming e ritmo
+261|La storia è completa ma probabilmente lenta. Oggi lavori sul tempo: quanto resta ogni inquadratura e dove esattamente lascia il posto alla successiva.
+262|Ritmo e passo
+263|Ritmo: “La velocità e la regolarità percepite di suoni, serie di inquadrature e movimenti dentro le inquadrature.”
+264|Guida universitaria
+265|“Intendo il passo del film finito, come i cut accelerano o rallentano per servire la storia”
+266|<1>In parole semplici:</1> il ritmo è qualcosa che lo spettatore percepisce. Nasce dalla durata delle inquadrature, dai suoni e dal movimento dentro l'immagine, tutti insieme. Il manuale lo lega alla storia: più veloce o più lento si sceglie in base a ciò che stai raccontando.
+267|Quanto deve durare un'inquadratura?
+268|“c'è un termine scientifico per il tempo che ci serve a registrare un'informazione visiva: la content curve.”
+269|“Un'inquadratura relativamente semplice del sorriso di un bambino potrebbe avere una content curve molto breve.”
+270|<1>In parole semplici:</1> non esiste un numero giusto di secondi. Un'inquadratura con una sola cosa semplice si legge in fretta; un campo largo su una cucina piena richiede di più. Quindi chiediti: lo spettatore ha avuto il tempo di leggere questa immagine?
+271|Cut sull'azione
+272|“il trucco è chiudere un'inquadratura nel mezzo di un'azione”
+273|“I nostri occhi sono attirati dall'azione sullo schermo e non dal cut in sé.”
+274|<1>In parole semplici:</1> inizia un movimento in un'inquadratura e finiscilo nella successiva. L'attenzione segue la mano o la tazza, quindi il cambio d'immagine si nota meno. Fa parte del continuity editing.
+275|Continuità e regola dei # gradi
+276|Continuity editing: “Un sistema di montaggio per mantenere un'azione narrativa continua e chiara.”
+277|Se tra due inquadrature la camera si sposta di meno di # gradi, il cut salta bruscamente. Spostala di più di # gradi, restando dallo stesso lato dell'azione.
+278|Dispense universitarie
+279|<1>In parole semplici:</1> due viste quasi uguali dello stesso soggetto sembrano una sola immagine che ha fatto un salto. Un angolo chiaramente diverso si legge come un nuovo punto di vista. Lo applichi mentre riprendi: in montaggio non si può riparare del tutto.
+280|Giudicare un cut: la Rule of Six di Murch
+281|Criteri e pesi: emozione #%, storia #%, ritmo #%, eye-trace #%, piano bidimensionale dello schermo #%, spazio tridimensionale #%. Se qualcosa va sacrificato, rinuncia prima a quelli in fondo alla lista.
+282|Teoria (sintesi)
+283|<1>In parole semplici:</1> eye-trace significa dove sta guardando lo spettatore quando arriva il cut. Il punto di Murch è una priorità: un cut che mantiene l'emozione e la storia è preferibile a uno geometricamente perfetto che le perde. È la teoria di un montatore, molto nota, non una regola tecnica.
+284|Trim ripple e roll
+285|Un ripple trim cambia solo il lato selezionato di un cut e sposta le clip che seguono, quindi la durata totale cambia. Un roll trim sposta insieme la fine di una clip e l'inizio della successiva, quindi il totale resta uguale.
+286|“Nella toolbar clicca il pulsante Trim edit mode oppure premi T.”
+287|<1>In parole semplici:</1> il trimming sposta il punto in cui una clip inizia o finisce. Ripple sposta tutta la coda dietro. Roll sposta solo il confine tra due clip vicine. Quindi per accorciare un video ti serve il ripple; per cambiare il momento di un cut senza toccare la durata ti serve il roll.
+288|Trim edit mode
+289|T: i trim fanno ripple invece di lasciare buchi
+290|Tasti di riproduzione (elencati per la Cut page)
+291|J indietro, K stop, L avanti
+292|Duplica coffee_v# (clic destro nel Media Pool, Duplicate Timeline) e chiamala coffee_v#.
+293|In Trim mode trascina un lato del cut per un ripple trim, o il centro del cut per un roll. A torna al puntatore.
+294|Le frecce sinistra e destra si muovono di un frame; su e giù saltano tra i cut.
+295|Durate di partenza: campo largo da # a # s, primo piano da # a # s. Regola guardando.
+296|Guarda tutto il video senza fermarti dopo ogni giro di modifiche.
+297|Fai il trim di <1>coffee_v#</1> fino a # secondi con almeno due cut sull'azione.
+298|<1>Finito quando:</1> il video dura # secondi (# frame a # fps) e sai dire perché ogni inquadratura è lì.
+299|Il tuo video è di # s e deve essere di # s. Quale trim aiuta, e perché l'altro no?
+300|Perché l'inquadratura di una tavola piena richiede più tempo di quella di una tazza?
+301|Nomina i primi due criteri di Murch e spiega perché nella sua teoria vengono per primi.
+302|Passo (pacing)
+303|Ritmo
+304|Velocità e regolarità percepite
+305|Serve la storia
+306|Durata
+307|Content curve: tempo per leggere
+308|Cut
+309|Sull'azione
+310|Regola dei # gradi
+311|Murch: prima l'emozione, poi la storia
+312|Trim
+313|Ripple cambia la durata
+314|Roll mantiene la durata
+315|Schema: Ripple e Roll
+316|Ripple accorcia una clip e il totale; roll sposta il cut e mantiene il totale
+317|Partenza
+318|Ripple
+319|Roll
+320|Strumento: simulatore di trim
+321|Sposta la fine della clip A (frame)
+322|A #
+323|B #
+324|RIPPLE: totale <1># frame</1> (# s a # fps)
+325|Che cos'è la content curve?
+326|ROLL: totale <1># frame</1> (# s a # fps)
+327|Il tempo che serve allo spettatore per registrare l'informazione di un'inquadratura.
+328|Quale trim mantiene la durata totale?
+329|Il roll.
+330|Murch: cosa viene prima?
+331|L'emozione, poi la storia.
+332|Giorno #: Color: node, waveform, esposizione, white balance
+333|Il montaggio è fissato. Ora fai sembrare un unico momento inquadrature girate a minuti di distanza. Prima si fa il balance; un look creativo arriva più avanti nel corso.
+334|Cos'è un node
+335|“Puoi pensare a un node come a un livello trasparente appoggiato sopra la tua clip.”
+336|La Color page “offre semplicemente un modo di guardare la tua timeline più adatto alla color correction.”
+337|<1>In parole semplici:</1> un node contiene una modifica all'immagine. Poiché sta sopra, puoi spegnerlo e rivedere l'originale. Oggi basta un node.
+338|Prima il balance, poi lo stile
+339|“La prima fase del color grading di un project è fare il balance, o normalizzare, ogni inquadratura,”
+340|“Prima di poter fare un grading creativo, devi regolare luminanza e crominanza delle inquadrature.”
+341|<1>In parole semplici:</1> la luminanza è la luminosità, la crominanza è il colore. Uno stile applicato a inquadrature che non concordano le lascia discordi. La Colorist Guide nota anche che l'ordine è flessibile, perché spesso si torna indietro a correggere.
+342|Misurare con gli scope
+343|La waveform “rappresenta l'intera gamma potenziale di luminanza dell'immagine.” Il nero è in basso, il bianco in alto.
+344|La Parade si legge “dal basso verso l'alto, con il nero assoluto alla linea # e il bianco assoluto alla linea #.”
+345|<1>In parole semplici:</1> gli scope mostrano i numeri come un disegno. La waveform risponde a "quanto è luminoso?". La Parade disegna rosso, verde e blu separati, quindi risponde a "un colore è più forte?". Su un oggetto bianco neutro i tre dovrebbero essere vicini.
+346|Clipping
+347|“Altrimenti l'immagine andrà in clipping, cioè taglierà parti dei dati dell'immagine, e perderà dettaglio.”
+348|<1>In parole semplici:</1> il segnale ha un pavimento e un soffitto. Ciò che viene spinto oltre diventa nero piatto o bianco piatto, e le differenze dentro quell'area spariscono dal file esportato.
+349|Offset
+350|“L'Offset regola l'immagine nel suo insieme,”
+351|L'Offset “agisce in modo uniforme su tutta l'immagine.”
+352|<1>In parole semplici:</1> tutto si alza o si abbassa insieme, ombre e alte luci allo stesso modo. È quindi un primo strumento semplice per l'esposizione, ed è anche il motivo per cui dopo averlo usato controlli i neri.
+353|Contrast e pivot
+354|Il Pivot “stabilisce il punto di equilibrio del contrasto.” Spostarlo a sinistra alza la luminosità generale e riduce le ombre.
+355|<1>In parole semplici:</1> il contrast allontana i valori tra loro: lo scuro più scuro, il chiaro più chiaro. Il pivot è il valore da cui si allontanano, come la vite di un paio di forbici. Dove lo metti decide se l'immagine nel complesso diventa più chiara o più scura.
+356|Illustrazione semplificata: offset, contrast, pivot
+357|(ingresso e uscita, non la matematica esatta di Resolve)
+358|Contrast
+359|Pivot
+360|Offset # · Contrast # · Pivot #
+361|Temperature e tint
+362|Trascinare Temp a sinistra raffredda l'immagine. Trascinare Tint a sinistra riduce il tono rosa.
+363|<1>In parole semplici:</1> Temp lavora sull'asse caldo-freddo, Tint sull'asse rosa-verde. Sono due assi diversi, quindi una dominante verde non si toglie con il solo Temp.
+364|Accordare le inquadrature (shot matching)
+365|Un campo largo “è probabile che abbia la migliore rappresentazione complessiva delle sorgenti di luce e dei toni d'ombra.”
+366|Quando fai il match con gli scope, “l'obiettivo non è far coincidere del tutto le parade tra loro.”
+367|<1>In parole semplici:</1> scegli un'inquadratura come riferimento e porta le altre verso di lei. Il primo piano di una tazza rossa non disegnerà mai lo stesso grafico di tutta la cucina: confronta il rapporto tra i tre canali, non le forme.
+368|Leggere la luminosità
+369|Scope Waveform
+370|Leggere il color balance
+371|Scope Parade
+372|Spostare tutta l'immagine
+373|Color page. Apri Scopes e scegli Waveform. Seleziona Primaries, Color Wheels.
+374|Node #: clic destro, Node Label, BASE.
+375|Controlli: anello Offset sotto la quarta ruota; Contrast e Pivot sopra o sotto le ruote; Temp e Tint nella striscia delle primaries.
+376|Ctrl+D o Cmd+D spegne e riaccende il node. Per copiare un grade, seleziona la clip di destinazione e clicca col tasto centrale sulla miniatura della clip sorgente.
+377|Un ordine di lavoro facile da seguire: esposizione, poi contrast, poi white balance, poi ricontrolla.
+378|Lascia calda la luce calda se fa parte dell'atmosfera.
+379|Giudica in una stanza senza luci fortemente colorate intorno allo schermo.
+380|Correggi con delicatezza: il file della camera è a #-bit e uno stretching forte può far comparire bande nelle zone uniformi.
+381|Correggi ogni clip del montaggio di # secondi, usando un campo largo come riferimento.
+382|<1>Finito quando:</1> nessuna inquadratura salta di luminosità o colore e hai controllato gli scope per ognuna.
+383|Perché fare il balance delle inquadrature prima di dare loro uno stile?
+384|Cosa ti dice la Parade che la waveform non dice?
+385|Cosa cambia se aggiungi contrast con un pivot diverso?
+386|Balance
+387|Ordine
+388|Prima il balance
+389|Lo stile dopo
+390|Misurare
+391|Waveform: luminosità
+392|Parade: R, G, B
+393|Offset: tutto
+394|Contrast e Pivot
+395|Temp e Tint
+396|Controllare
+397|Inquadratura larga di riferimento
+398|Evitare il clipping
+399|Schema: flusso del segnale (un possibile ordine di lavoro)
+400|Il file della camera entra nel node #: esposizione, contrast, white balance, poi viewer e scope
+401|File della camera
+402|# BASE
+403|Viewer
+404|# Offset
+405|# Contrast/Pivot
+406|# Temp/Tint
+407|Strumento: simulatore di waveform
+408|Contrast %
+409|Nessun clipping: tutto il dettaglio è conservato.
+410|Cosa viene prima del grading creativo?
+411|Scope: cosa conserva il file (#-bit)
+412|Prima regola la “camera”, che scrive il file a #-bit. Poi fai il grade di quel file.
+413|Camera: esposizione (stop)
+414|Camera: white balance caldo (+) o freddo (-)
+415|Grade: offset
+416|Grade: contrast %
+417|Grade: pivot %
+418|Grade: temperature
+419|Waveform
+420|RGB parade
+421|Pixel a # o # <1>nel file: #%</1> · dopo il grading: #%<2/>Livelli diversi nella sfumatura: <3># nel file</3>, # dopo il grading.
+422|Il grading sposta e allunga i livelli che il file ha. Non può crearne di nuovi.
+423|Modello semplificato: mostra il clipping e i livelli mancanti. Non riproduce l'elaborazione della a# né la matematica di Resolve.
+424|Mappa dei node: balance, match, look
+425|Tocca un node per leggerlo e spegnerlo o accenderlo. La clip A e la clip B partono diverse.
+426|File della camera →
+427|# MATCH
+428|# LOOK
+429|→ Viewer e scope
+430|(acceso)
+431|Porta ogni clip a un'esposizione corretta e a un bianco neutro. Lo giudichi sugli scope.
+432|Mappa del segnale audio
+433|Clip
+434|Track
+435|Main output
+436|Meter
+437|UNVERIFIED · domanda: signal flow di Fairlight, guida v#
+438|<1>Clipping:</1> alte luci (rosso). Quel dettaglio si perde nell'export.
+439|<1>Clipping:</1> alte luci e ombre (rosso). Quel dettaglio si perde nell'export.
+440|<1>Clipping:</1> ombre (rosso). Quel dettaglio si perde nell'export.
+441|Balance e accordo tra inquadrature.
+442|Cosa mostra la Parade?
+443|Rosso, verde e blu separati.
+444|Su cosa agisce l'Offset?
+445|Su tutta l'immagine in modo uniforme.
+446|Lo stile creativo, applicato dopo il balance così che cada allo stesso modo su ogni clip.
+447|UNVERIFIED
+448|(spento)
+449|Fa concordare la clip B con la clip A, così il cut non mostra un cambio di colore.
+450|Giorno #: Audio: meter, volume, fade, musica
+451|L'immagine è finita. Oggi lavori sull'altra metà del video: il versare, la fiamma, la tazza e la musica.
+452|Il suono cambia ciò che vediamo
+453|Il valore aggiunto (added value) è “il valore espressivo e informativo con cui un suono arricchisce una data immagine”.
+454|Teoria (estratto)
+455|Chion osserva che questo valore sembra venire naturalmente dall'immagine, per cui il suono appare superfluo.
+456|<1>In parole semplici:</1> un cucchiaino in una tazza, sentito chiaramente, fa sembrare l'immagine più ricca, e lo spettatore crede che fosse tutto nell'immagine. Per questo un suono curato vale il tempo che richiede anche quando nessuno lo nota.
+457|Modi di ascoltare
+458|L'ascolto causale collega un suono alla sua sorgente.
+459|Pagina universitaria
+460|Nell'ascolto ridotto l'attenzione va al suono in sé: “le texture, le qualità del suono prodotto.”
+461|Chion nomina un terzo modo, l'ascolto semantico. Non ne ho letto una definizione in una fonte.
+462|<1>In parole semplici:</1> fai due domande a ognuno dei tuoi suoni: lo spettatore capisce cosa lo produce, e com'è come suono, secco, morbido, pieno?
+463|Diegetico e non diegetico
+464|La musica diegetica è sentita dai personaggi sullo schermo. La musica non diegetica è quella che “solo il pubblico può sentire”.
+465|<1>In parole semplici:</1> la moka che borbotta appartiene al mondo del video. La musica che aggiungi no: parla allo spettatore dell'atmosfera.
+466|Mix e Foley
+467|I mixer “li bilanciano alla perfezione perché il pubblico senta esattamente ciò che i filmmaker vogliono fargli sentire.”
+468|I Foley artist “riempiono i suoni mancanti in una data scena,”
+469|<1>In parole semplici:</1> fare il mix significa scegliere cosa si deve sentire in ogni momento. Se un suono è registrato male, puoi registrarlo di nuovo a parte e metterlo sotto l'immagine: è l'idea alla base del Foley.
+470|I meter e gli # dB
+471|“I meter del mixer usano una scala in decibel (dB) per misurare il volume delle clip audio.” “Questi meter vanno da un massimo di # dB fino a -# dB.”
+472|“Il livello di # dBFS è assegnato al massimo livello digitale possibile.”
+473|Enciclopedia
+474|Un segnale al #% del massimo è a -# dBFS.
+475|<1>In parole semplici:</1> # è il tetto, quindi ogni altro livello è negativo. È un soffitto, non un centro. Sei decibel in meno significa metà dell'ampiezza.
+476|Livelli di riferimento
+477|“Il dialogo parlato normale dovrebbe stare in media intorno a -# dB sul meter.”
+478|“cerca di far stare gli effetti sonori tra -# e -# dB.”
+479|“Le tracce musicali richiedono un'ampia gamma dinamica ma dovrebbero stare tra -# e -# dB.”
+480|<1>In parole semplici:</1> i numeri formano una gerarchia: ciò che porta l'informazione è il più forte, la musica resta sotto. Il tuo video non ha dialoghi, quindi i suoni delle azioni fanno da protagonisti, dentro l'intervallo degli effetti. Sono gli obiettivi di mix della guida, non una legge.
+481|La loudness televisiva è un'altra cosa
+482|La EBU R # raccomanda di normalizzare i programmi a -# LUFS.
+483|Standard
+484|<1>In parole semplici:</1> è una raccomandazione europea per il broadcasting e usa un'unità diversa (LUFS, loudness media percepita nel tempo). Non è l'obiettivo di questo esercizio. La incontrerai nella settimana #.
+485|Fade
+486|“La maggior parte dei fade audio si aggiunge come intervento correttivo per ammorbidire l'attacco o la coda di una clip audio.”
+487|“Le maniglie del fade audio compaiono negli angoli in alto a sinistra e in alto a destra della clip.”
+488|<1>In parole semplici:</1> una clip che inizia o finisce di colpo si sente come un colpetto. Un fade breve la fa entrare e uscire con delicatezza.
+489|Suono e immagine possono tagliare in momenti diversi
+490|In un J-cut il suono della scena successiva inizia prima che cambi l'immagine. In un L-cut il suono precedente continua sopra la nuova immagine.
+491|<1>In parole semplici:</1> immagine e suono sono due strati, ognuno con i propri punti di cut. Lo praticherai nella settimana #; per ora limitati a notarlo nei film.
+492|Vedere i livelli
+493|Meter nel Mixer, da # a -# dB
+494|Fade
+495|Trascina la maniglia in un angolo in alto della clip
+496|Normalize Audio Levels
+497|Non distruttivo: il file sul disco non cambia
+498|Edit page: apri il Mixer e ingrandisci le tracce audio per vedere le waveform.
+499|Cambia il volume di una clip con la linea sulla clip o nell'Inspector.
+500|Importa la musica nel bin MUSIC e trascinala sulla traccia A#.
+501|Disposizione delle tracce: A# audio della camera, A# musica, A# effetti extra.
+502|Prima bilancia i suoni delle azioni e solo dopo aggiungi la musica.
+503|Fai entrare la musica con un fade di circa # s e falla uscire in circa # s.
+504|Usa solo musica che hai il diritto di usare.
+505|Bilancia l'audio della camera, aggiungi una traccia musicale e metti un fade su ogni bordo brusco. Poi ascolta una volta a occhi chiusi.
+506|<1>Finito quando:</1> i meter non arrivano mai a #, il versare e la tazza si sentono chiaramente e non ci sono colpetti.
+507|Cosa intende Chion per valore aggiunto? Usa come esempio il tuo video del caffè.
+508|Perché la musica si tiene più bassa dei suoni che portano informazione?
+509|Perché i livelli audio si scrivono con numeri negativi?
+510|Suono
+511|Valore aggiunto
+512|Diegetico o no
+513|Livelli
+514|# è il massimo
+515|Dialogo circa -#
+516|Effetti da -# a -#
+517|Musica da -# a -#
+518|Mestiere
+519|Mix
+520|Foley
+521|Cut
+522|J-cut
+523|L-cut
+524|Schema: obiettivi di mix sul meter (dB)
+525|Massimo #, dialogo intorno a meno #, effetti da meno # a meno #, musica da meno # a meno #
+526|livello massimo
+527|dialogo, in media
+528|effetti sonori
+529|musica
+530|Strumento: level meter
+531|Livello di picco (dBFS)
+532|<1>-# dB</1> · #% dell'ampiezza massima<2/>Nell'intervallo della guida per: dialogo, effetti sonori.
+533|Intorno a quale livello va il dialogo?
+534|<1># dB</1> · #% dell'ampiezza massima<2/>Sopra il livello massimo.
+535|<1>-# dB</1> · #% dell'ampiezza massima<2/>Più basso degli obiettivi della guida.
+536|<1>-# dB</1> · #% dell'ampiezza massima<2/>Nell'intervallo della guida per: effetti sonori.
+537|In media -# dB sul meter.
+538|Dove si colloca la musica?
+539|Tra -# e -# dB.
+540|Che cos'è il valore aggiunto (Chion)?
+541|Il valore espressivo e informativo che un suono dà a un'immagine.
+542|Giorno #: Esporta il video di # secondi
+543|Brief di ripresa del giorno # (# min)
+544|Tempo
+545|Cosa
+546|# min
+547|Fino a # inquadrature pickup che il montaggio ha mostrato mancare
+548|Correzioni: cut, colore, suono
+549|Esporta coffee_v# e guardalo dall'inizio alla fine
+550|Finora il video esiste solo come istruzioni dentro Resolve. Il delivery trasforma quelle istruzioni in un file che altri possono riprodurre.
+551|La Deliver page e la render queue
+552|“la Deliver page è progettata per darti opzioni flessibili nel creare l'output”
+553|“Il job viene aggiunto alla Render Queue sul lato destro della finestra.”
+554|<1>In parole semplici:</1> descrivi il file che vuoi, aggiungi la descrizione a una coda e avvii il render. Resolve allora calcola ogni immagine e scrive un nuovo file.
+555|Container e codec
+556|YouTube raccomanda un container MP#, video H.# e audio AAC-LC a # kHz (sono accettati anche Opus e altri).
+557|Specifiche della piattaforma
+558|Il libro definisce H.# uno dei “formati di compressione che usano la compressione temporale, interframe”.
+559|<1>In parole semplici:</1> il container è la scatola, il codec è il modo in cui il contenuto è impacchettato dentro. La compressione temporale risparmia spazio sfruttando ciò che i frame vicini hanno in comune, per questo le scene con molto movimento sono più difficili da comprimere.
+560|Bitrate di upload SDR raccomandati da # a # fps: da # a # Mbps per #p e # Mbps per #p.
+561|<1>In parole semplici:</1> il bitrate è la quantità di dati per ogni secondo. Sono raccomandazioni per l'upload, non limiti. Dimensione approssimativa: # Mbps per # secondi fa # x # / # = # MB.
+562|File del project, archivio e media
+563|“L'esportazione crea solo un file DRP (formato project di DaVinci Resolve), che contiene soltanto i metadata del project.”
+564|L'archiviazione crea “una cartella con estensione DRA che include un file DRP del project,”
+565|<1>In parole semplici:</1> un .drp contiene le tue decisioni e nessun video. È di nuovo il giorno #: il project è collegato ai file. Per spostare un intero project altrove servono anche i media, ed è a questo che serve l'archivio.
+566|Aggiungere il job di render
+567|Add to Render Queue
+568|Pulsante Start Render in fondo alla coda (libro versione #)
+569|Salvare il project come file
+570|Export Project, produce un .drp senza media
+571|Deliver page, Custom Export. File name coffee_v#, location #_export, Single clip.
+572|Format MP#, codec H.#, resolution e frame rate come la timeline. In Quality scegli Restrict to e inserisci il bitrate. Audio codec AAC.
+573|Nelle versioni recenti il pulsante di avvio può chiamarsi Render All.
+574|Export Project: Project Manager, clic destro sul project.
+575|Guarda tutto il file esportato fuori da Resolve: inizio, fine, frame neri, salti di colore, click, volume.
+576|Scrivi tre cose da migliorare.
+577|<1>Consegna.</1> Fai il render del video, controlla il file, correggi ciò che non va ed esporta coffee_v# se serve. Poi manda in chat gli screenshot della timeline, della Color page con gli scope e delle impostazioni di Deliver.
+578|<1>Finito quando:</1> il file si riproduce dall'inizio alla fine, dura # secondi e hai i tuoi tre appunti.
+579|Perché un .drp non è un backup del tuo video?
+580|Che differenza c'è tra un container e un codec?
+581|Perché vapore e fiamme possono richiedere più bitrate di un muro fermo?
+582|Delivery
+583|File
+584|MP#
+585|H.#
+586|AAC # kHz
+587|#p: #-# Mbps
+588|#p: # Mbps
+589|Render
+590|Deliver page
+591|Render Queue
+592|Conservare
+593|.drp non ha media
+594|archivio .dra
+595|Guarda il file
+596|Schema: catena di export
+597|Dalla timeline alla render queue al file al controllo
+598|Timeline
+599|Impostazioni di Deliver
+600|File MP#
+601|Guarda e controlla
+602|Strumento: dimensione del file e tempo di upload
+603|Durata del video (secondi)
+604|Bitrate (Mb/s)
+605|La tua velocità di upload (Mb/s)
+606|Durata # s · # Mb/s · upload # Mb/s
+607|circa # MB
+608|Upload: circa # s
+609|Un .drp contiene il video?
+610|Check del giorno # · settimana #
+611|Frame rate impostato prima dell'import
+612|Fino a # pickup girati
+613|Due cut sull'azione
+614|Ogni clip bilanciata rispetto al campo largo
+615|Dialogo circa -# dB
+616|coffee_v# guardato dall'inizio alla fine
+617|# di #
+618|No, solo i metadata del project.
+619|Bitrate YouTube per #p, #-# fps?
+620|# Mbps.
+621|Container e codec video?
+622|MP# e H.#.
+623|<1># di #</1> · Pronto da inviare per la correzione.

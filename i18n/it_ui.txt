@@ -1,0 +1,166 @@
+1839|Mappa del mese #
+1840|W01  import → cut → balance → mix → deliver⏎ └► W02  stessa catena, da solo + backup⏎     └► W03  organizzazione + template riutilizzabile⏎         └► W04  cut per dialogo e suono
+1841|Settimana
+1842|Genere
+1843|Di nuovo
+1844|Riusato
+1846|Montaggio del caffè, # s
+1847|tutta la catena
+1848|ancora niente
+1849|velocità e backup
+1850|tutta la catena di W#
+1851|catalogazione e template
+1852|catena e backup
+1853|trim avanzati
+1854|cut, balance, template
+1855|Settimana # · Montaggio del caffè, # s
+1857|<1>Prerequisiti:</1> Resolve Free installato, Sony a#, scheda formattata.
+1858|Il project è collegato ai tuoi media (un link, non una copia), quindi le cartelle vengono prima dell'import.
+1859|Il frame rate della timeline si blocca dopo l'import, quindi impostalo per primo.
+1860|L'ordine delle inquadrature crea il significato (effetto Kuleshov).
+1861|Prima il balance, poi lo stile.
+1862|Il dettaglio in clipping è perso, quindi esponi bene sul set.
+1863|Quanta correzione regge un file a # bit prima del banding.
+1864|UNVERIFIED · domanda: dichiarazione di Sony o Blackmagic sul margine di grading a # bit
+1865|Fai un jump cut da due angoli quasi identici, poi correggilo con un cambio di # gradi o più.
+1866|Giorni #-#
+1867|Gira # clip, crea i bin, importa.
+1868|Porta a # s con due cut sull'azione.
+1869|Bilancia ogni clip rispetto a un'inquadratura larga.
+1870|Pulisci l'audio, aggiungi musica e fade (dialogo circa -# dB).
+1871|Settimana # · Studio macro / SFX, # s
+1872|Riorganizza project e media; gira # primi piani.
+1873|Montaggio con J-K-L.
+1874|Secondo montaggio seguendo la tua checklist.
+1875|Ripasso del color.
+1876|Backup ed Export Project: un .drp contiene i dati del project, non i media.
+1877|Settimana # · Spot di prodotto, # s
+1878|Project Manager e Project Libraries.
+1879|Project preset.
+1880|Metadata e keyword sulle clip di W#-W#.
+1881|Smart Bin e Power Bin.
+1882|Cataloga # clip (quelle vecchie più i test sul prodotto).
+1883|Settimana # · Dialogo a due + look, # min
+1884|J-cut e L-cut.
+1885|Ripple e Roll.
+1886|Slip e Slide.
+1887|Cut sull'azione.
+1888|Gira il dialogo a due (# min) e fai un rough cut.
+1889|Dopo il mese #
+1890|Mese
+1891|Argomenti
+1893|B-roll, scope, voce, delivery
+1894|pianificazione della produzione, multicam, color management, node tree
+1895|qualifier, look, mix audio, storia di due minuti
+1896|pre-produzione, riprese, montaggio narrativo (W#), lavori di utilità in Fusion, keying
+1897|finishing, sound design, delivery, capstone
+1898|Settimana #
+1899|· giorni #–# · #/#
+1900|<1>Obiettivo della settimana:</1> ripetere tutta la catena senza aiuto passo passo<2/><3>Strumenti:</3> Project Manager, Edit, Color, meter di Fairlight, Deliver, Export Project<4/><5>Pratica:</5> un secondo video di # secondi su un soggetto diverso<6/><7>Consegna:</7> video di # secondi fatto da solo, più il file .drp
+1901|Ripasso: organizzare project e media
+1902|J-K-L e montaggio veloce
+1903|Secondo montaggio dalla tua checklist
+1904|Ripasso: color correction
+1905|Backup ed Export Project
+1906|<1>Consegna:</1> video di # secondi fatto da solo, più il file .drp
+1907|Giro # · Video di un minuto
+1908|<1>Obiettivo della settimana:</1> trovare qualsiasi file e iniziare ogni project allo stesso modo<2/><3>Strumenti:</3> Project Libraries, preset, Clip Metadata, keyword, Smart Bin, Power Bin<4/><5>Pratica:</5> catalogare # clip e salvare un project template<6/><7>Consegna:</7> un project template riutilizzabile
+1909|Project Manager e Project Libraries
+1910|Project preset
+1911|Metadata e keyword
+1912|Smart Bin e Power Bin
+1913|Catalogare # clip
+1914|<1>Consegna:</1> un project template riutilizzabile
+1915|<1>Obiettivo della settimana:</1> fare cut che servano la storia e il suono<2/><3>Strumenti:</3> Trim Edit Mode, Ripple, Roll, Slip, Slide, linked selection<4/><5>Pratica:</5> girare e montare una conversazione a due<6/><7>Consegna:</7> una scena di un minuto
+1916|J-cut e L-cut
+1917|Un dialogo a due
+1918|<1>Consegna:</1> una scena di un minuto
+1919|Giro # · Storia di due minuti
+1920|<1>Nota:</1> come seconda camera va bene il telefono.
+1922|<1>Nota:</1> aggiunto a questa settimana: color management ACES. I titoli dei giorni restano invariati.
+1924|Giro # · Cortometraggio completo
+1925|<1>Nota:</1> da adattare: hai un telo nero, non un green screen. Da decidere nel mese #.
+1927|Esporta il video di # secondi
+1928|Video di # secondi fatto da solo, più il file .drp
+1929|Un project template riutilizzabile
+1930|Una scena di un minuto
+1931|Tutte le lezioni
+1932|Riapri qualsiasi lezione, spuntata o no: spiegazione completa, motivi, schemi, strumenti e flashcard. Le nuove settimane compariranno qui man mano che vengono scritte.
+1933|Cerca dentro le lezioni (per esempio: ripple, pivot, bitrate)
+1934|Settimana # · non ancora completata
+1935|Nessuna lezione contiene questa parola.
+1936|PDF
+1937|Salvati nella memoria del telefono, non dentro l'app. Cerca questi nomi nella cartella File o Download.
+1939|Giorni #-#: dall'import all'export
+1940|Giorni #-#: studio macro, montaggio veloce, backup
+1941|Giorni #-#: catalogazione e template
+1942|Giorni #-#: trim e dialogo
+1944|Shortcut, valori di partenza, problemi e soluzioni
+1946|Settimana #, giorno per giorno, con le caselle da spuntare
+1947|Consegne
+1948|Manda in chat screenshot di timeline, node, scope o mixer. Dopo la correzione, cambia qui lo stato.
+1949|Stato della consegna della settimana #
+1950|Da fare
+1951|In correzione
+1952|Superata
+1953|Copia la richiesta di correzione
+1954|Il backup contiene spunte, stato delle consegne, appunti e checklist. I progressi stanno solo in questo browser: scarica ogni tanto un backup e usalo per passare a un altro dispositivo.
+1955|Scarica il backup
+1956|Ripristina
+1957|Backup scaricato.
+1958|Questo file non è un backup del corso. Scegli il file .json scaricato da questa pagina.
+1959|Progressi ripristinati.
+1960|Strumenti di studio
+1961|Lab del mese #
+1962|Noise floor (rumore di fondo)
+1963|Compressione e tempo di trasferimento
+1964|Mappa di node e segnale
+1965|Schede diagnostiche
+1966|Check del giorno #
+1967|Mappa mentale del corso
+1968|Il corso
+1969|Video di # secondi
+1970|Settimane #–#
+1971|Ripetere tutta la catena senza aiuto passo passo
+1972|Video di un minuto
+1973|Trovare qualsiasi file e iniziare ogni project allo stesso modo
+1974|Fare cut che servano la storia e il suono
+1975|Lavorare veloce e coprire i cut con il B-roll
+1976|Giudicare un'immagine con gli scope, non solo a occhio
+1977|Storia di due minuti
+1978|Pianificare prima di girare
+1979|Montare una scena coperta da due camere
+1980|Controllare il tempo e organizzare timeline complesse
+1981|Capire il color management e costruire il tuo node tree
+1982|Cortometraggio completo
+1983|Preparare un corto e il suo green screen
+1984|Girare e mettere al sicuro tutto il materiale
+1985|Trasformare il footage in una storia
+1986|Sistemare inquadrature mosse o sporche con strumenti gratuiti
+1987|Giorno # · Project, frame rate, import e bin
+1988|Giorno # · Edit page: il tuo primo cut
+1989|Giorno # · Trimming e ritmo
+1990|Giorno # · Color: node, waveform, esposizione, white balance
+1991|Giorno # · Audio: meter, volume, fade, musica
+1992|Giorno # · Esporta il video di # secondi
+1993|Strumenti delle settimane #-#
+1994|Giorno #: distanza con il diopter
+1995|Giorno #: shuttle J K L
+1996|Giorno #: la tua checklist
+1997|Giorno #: quale controllo?
+1998|Giorno #: cosa si salva?
+1999|Giorno #: prima di inviare
+2000|Giorno #: dove si trova?
+2001|Giorno #: quale preset lo contiene?
+2002|Giorno #: dai un nome all'inquadratura
+2003|Giorno #: simulatore Smart Bin
+2004|Giorno #: checklist di catalogazione
+2005|Giorno #: checklist di template e spot
+2006|Giorno #: simulatore J-cut e L-cut
+2007|Giorno #: lab Ripple e Roll
+2008|Giorno #: lab Slip e Slide
+2009|Giorno #: giudica il cut
+2010|Giorno #: la linea dei # gradi
+2011|Giorno #: check finale del mese #
+2012|<1># di #</1> · invia
+2013|<1># di #</1> · invia per la correzione
