@@ -47,13 +47,13 @@ size:()=>labCard('size','Compression, file size and transfer time',
 nodes:()=>labCard('nodes','Node map: balance, match, look',
  '<p class="mute">Tap a node to read it and switch it off or on. Clip A and clip B start different.</p><div class="nodes"><span>Camera file →</span><button data-n="0">01 BASE</button>→<button data-n="1">02 MATCH</button>→<button data-n="2">03 LOOK</button><span>→ Viewer and scopes</span></div>'
  +cv('sw',240,80,'Clip A and clip B side by side')+'<div data-o aria-live="polite"></div><h3>Audio signal map</h3>'+flow(['Clip','Track','Main output','Meter'])+'<p><span class="st u">UNVERIFIED · query: Fairlight signal flow, v20 guide</span></p>'),
-diag:w=>labCard('diag','Diagnostic cards'+(w?' · week '+w:''),'<div data-o aria-live="polite"></div>',' data-week="'+(w||0)+'"'),
+diag:w=>labCard('diag','Diagnostic cards'+(w>0?' · week '+w:''),'<div data-o aria-live="polite"></div>',' data-week="'+(w||0)+'"'),
 check:w=>labCard('check','Day 6 check · week '+w,CHECKS[w].map((x,i)=>'<label class="chk"><input type="checkbox" data-i="'+i+'"> '+x+'</label>').join('')+'<div data-o aria-live="polite"></div>',' data-week="'+w+'"')
 };
 
 const WIRE={'1-1':['size'],'1-4':['scope','nodes'],'1-6':['check1'],'2-4':['scope','noise'],'2-5':['size'],'2-6':['check2','noise'],'3-5':['size'],'3-6':['check3'],'4-6':['check4','scope']};
 function labFor(w,d){
- if(w>4)return '';
+ if(!CHECKS[w])return '';
  const list=(WIRE[w+'-'+d]||[]).map(k=>k.startsWith('check')?LAB.check(w):LAB[k]());
  return '<h3>Lab for this day</h3>'+list.join('')+LAB.diag(w);
 }
@@ -121,7 +121,7 @@ function initLab(root){
    run();return;
   }
   if(kind==='diag'){
-   const w=+box.dataset.week,all=DIAG.filter(c=>!w||c[0]===w);let queue=all.slice(),shown=false;
+   const w=+box.dataset.week,all=DIAG.filter(c=>w>0?c[0]===w:w<0?c[0]>4:c[0]<=4);let queue=all.slice(),shown=false;
    const draw=()=>{
     if(!queue.length){o.innerHTML='<p>All '+all.length+' cards solved.</p><button data-a="again">Start again</button>';return}
     const c=queue[0];

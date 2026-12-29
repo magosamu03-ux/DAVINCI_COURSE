@@ -1,4 +1,4 @@
-// Full lessons for weeks 2-4: sources, renderer, diagrams and tools.
+// Full lessons from week 2 on: sources, renderer, diagrams and tools.
 Object.assign(SR,{
 cg20:['Blackmagic Design, The Colorist Guide to DaVinci Resolve 20','https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Colorist-Guide.pdf','Manufacturer'],
 yl:['Yale Film Analysis guide, editing','https://filmanalysis.yale.edu/editing/','University guide'],
@@ -73,5 +73,5 @@ function fullWeek(w,days){
  const inner=initTools;
  initTools=root=>{inner(root);initX(root)};
  const page=toolsPage;
- toolsPage=()=>page()+'<h2>Tools of weeks 2-4</h2>'+FULL.map(([w,d,tl])=>'<details class="wk"><summary>Day '+num(w,d)+': '+tl[0]+'</summary><div style="padding:0 12px 12px">'+tl[1]+'</div></details>').join('');
+ toolsPage=()=>page()+'<h2>Tools of weeks 2-4</h2>'+FULL.filter(f=>f[0]<=4).map(([w,d,tl])=>'<details class="wk"><summary>Day '+num(w,d)+': '+tl[0]+'</summary><div style="padding:0 12px 12px">'+tl[1]+'</div></details>').join('');
 }
