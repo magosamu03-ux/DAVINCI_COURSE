@@ -3,7 +3,7 @@
 A six-month course for DaVinci Resolve (free version), 156 days, shot on a Sony a6100. A static web app with no build step and no server.
 
 ## What is inside
-- Full lessons: month 1 (weeks 1-4, days 1-24), weeks 5-6 (days 25-36) and week 20
+- Full lessons: months 1 and 2 (weeks 1-8, days 1-48) and week 20
 - Locked plan for month 1 (weeks 1-4) and titles for all 26 weeks
 - Interactive study tools: scopes, noise floor, compression and transfer time, node map, diagnostic cards, checklists
 - Progress and notes saved in your browser, with backup and restore
@@ -18,7 +18,7 @@ A six-month course for DaVinci Resolve (free version), 156 days, shot on a Sony 
 | `js/engine.js`, `js/week02.js`, `js/week03.js`, `js/week04.js` | lesson renderer and tools, lessons of weeks 2-4 |
 | `js/month1.js` | month 1 map and weekly briefs |
 | `js/lab.js` | month 1 tools |
-| `js/week05.js`, `js/week06.js`, `js/month2.js` | month 2 lessons and map (weeks 5-6 so far) |
+| `js/week05.js` to `js/week08.js`, `js/month2.js` | month 2 lessons, map, diagnostic cards and day 6 checks |
 | `js/pdfs.js` | names of the PDFs, which are kept outside the repository |
 | `js/app.js`, `js/review.js`, `js/boot.js` | app logic |
 
