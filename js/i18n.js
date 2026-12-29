@@ -57,6 +57,9 @@ const i18n=(()=>{
  // keep a longer Italian label inside its box in a diagram
  function fit(el){
   const r=el.previousElementSibling;if(!r||r.nodeName!=='rect')return;
+  const at=(o,a)=>+o.getAttribute(a)||0;
+  // only when the label really sits inside that box (a person's body in a frame drawing is also a rect)
+  if(at(el,'x')<at(r,'x')||at(el,'x')>at(r,'x')+at(r,'width')||at(el,'y')<at(r,'y')||at(el,'y')>at(r,'y')+at(r,'height')+4)return;
   const w=+r.getAttribute('width')-8,len=el.getComputedTextLength()||el.textContent.length*6.4;
   if(len>w){el.setAttribute('textLength',w);el.setAttribute('lengthAdjust','spacingAndGlyphs')}
  }

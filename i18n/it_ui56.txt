@@ -1,0 +1,30 @@
+2843|W05  monta veloce → copri gli stacchi → aggiungi le parole⏎ └► W06  misura → bilancia → uniforma⏎     └► W07  pulisci e livella la voce⏎         └► W08  gestisci i file → esporta → confronta
+2844|Cut page, audio sincronizzato, testo a schermo
+2845|taglio, bilanciamento, livello della voce
+2846|scope e controlli primari
+2847|bilanciare prima dello stile
+2848|Settimana # · Auto-intervista con B-roll, circa # min
+2849|Cut page e Source Tape con le clip della settimana #.
+2850|B-roll sopra un breve parlato.
+2851|Registra la voce a parte e sincronizzala.
+2852|Titolo di apertura e riga con il nome.
+2853|Sottotitola # secondi a mano.
+2854|Settimana # · Cinque clip uniformate tra loro
+2855|Waveform e histogram su tre clip.
+2856|Parade e vectorscope con un foglio bianco.
+2857|Bilancia con Lift, Gamma, Gain e Offset.
+2858|Contrasto e pivot su tre immagini.
+2859|Log wheel sulle alte luci.
+2860|<1>Obiettivo della settimana:</1> Lavorare veloce e coprire gli stacchi con il B-roll<2/><3>Strumenti:</3> Cut page, Source Tape, Auto Sync Audio, titoli Text, traccia sottotitoli<4/><5>Pratica:</5> Intervistati e aggiungi B-roll<6/><7>Consegna:</7> Auto-intervista con B-roll
+2861|Cut page e Source Tape
+2862|Sincronizzare l'audio separato
+2863|Sottotitoli manuali
+2864|<1>Consegna:</1> Auto-intervista con B-roll
+2865|<1>Obiettivo della settimana:</1> Giudicare un'immagine con gli scope, non solo con gli occhi<2/><3>Strumenti:</3> Waveform, Parade, Vectorscope, Histogram, Primaries, Log Wheels<4/><5>Pratica:</5> Gira # clip con luci diverse e uniformale<6/><7>Consegna:</7> Uniforma # clip
+2866|Waveform e histogram
+2867|Parade e vectorscope
+2868|Primarie: Lift, Gamma, Gain, Offset
+2869|Log Wheels
+2870|<1>Consegna:</1> Uniforma # clip
+2871|Auto-intervista con B-roll
+2872|Uniforma # clip

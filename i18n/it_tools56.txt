@@ -1,0 +1,16 @@
+2873|Laboratorio e strumenti del mese #
+2874|Giorno #: quale pulsante di montaggio?
+2875|Giorno #: l'immagine sostiene le parole?
+2876|Giorno #: allinea le due waveform
+2877|Giorno #: quale titolo si legge?
+2878|Giorno #: controllo sottotitoli
+2879|Giorno #: verifica finale della settimana #
+2880|Giorno #: leggi la traccia
+2881|Giorno #: laboratorio del vectorscope
+2882|Giorno #: Lift, Gamma, Gain, Offset
+2883|Giorno #: curva di contrasto e pivot
+2884|Giorno #: quali toni tocca ogni wheel?
+2885|Giorno #: uniforma la clip alla hero
+2886|<1>-# dB</1> · #% dell'ampiezza massima<2/>Dentro l'intervallo della guida per: effetti sonori, musica.
+2887|<1>-# dB</1> · #% dell'ampiezza massima<2/>Più alto degli obiettivi della guida.
+2888|<1># dB</1> · #% dell'ampiezza massima<2/>Più alto degli obiettivi della guida.

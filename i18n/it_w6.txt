@@ -1,0 +1,392 @@
+2451|Giorno #: waveform e histogram
+2452|Cinque clip uniformate tra loro
+2453|(uniformare # clip)
+2454|<1>Prerequisiti:</1> settimana # finita. Cinque situazioni di luce diverse e un foglio bianco.
+2455|Gli scope mostrano i livelli memorizzati nei dati.
+2456|Lift, Gamma, Gain e Offset spostano toni diversi.
+2457|Il contrasto lavora attorno al pivot.
+2458|Il matching può partire da un'unica hero shot.
+2459|Il dettaglio finito in clipping sul set non torna.
+2460|Due clip illuminate con luci di colore diverso possono non uniformarsi del tutto in un file #-bit.
+2461|UNVERIFIED · domanda: fonte sui limiti della correzione del white balance per file #-bit
+2462|Rendi un'inquadratura più scura e più calda con i controlli, riposa gli occhi per un minuto, poi riportala indietro usando solo gli scope.
+2463|Hai già bilanciato inquadrature a occhio e con un primo sguardo alla waveform. Questa settimana gli scope diventano i tuoi strumenti di misura.
+2464|Misura, non limitarti a guardare
+2465|“DaVinci Resolve ha un set di cinque video scope in tempo reale che puoi usare per controllare i livelli interni dei dati”
+2466|“gli scope mostrano i grafici standard Waveform, Parade, Vectorscope e Histogram”
+2467|<1>In parole semplici:</1> L'occhio si adatta a ciò che vede, e ogni schermo mostra i colori in modo un po' diverso. Uno scope disegna i numeri contenuti nel file, quindi si legge allo stesso modo su qualsiasi schermo e a qualsiasi ora.
+2468|La waveform: la luminosità da sinistra a destra
+2469|“La waveform video ti mostra sull'asse verticale i valori di luminanza (luminosità) di un'immagine”
+2470|Libro di testo aperto
+2471|Nella waveform il nero sta in basso e il bianco in alto. Dove i tre canali colore si sovrappongono la traccia appare bianca, segno di valori neutri.
+2472|<1>In parole semplici:</1> Pensa a ogni colonna del grafico come alla stessa colonna della tua immagine. Una finestra luminosa a destra del frame compare come una traccia alta a destra del grafico. L'altezza è la luminosità.
+2473|L'histogram: quanti pixel per ogni tono
+2474|“Mostra un'analisi statistica di quanti pixel di ciascun canale colore si trovano a ogni percentuale di tonalità”
+2475|La larghezza dei grafici mostra il contrasto dell'immagine.
+2476|<1>In parole semplici:</1> Qui da sinistra a destra non è più un punto dell'immagine: va dal nero al bianco. Una collina alta a sinistra significa molti pixel scuri. Ti dice quanto, non dove.
+2477|Dove sono i limiti
+2478|Trascinando la master wheel del Gain verso destra, i valori più luminosi si schiariscono fino al clipping.
+2479|<1>In parole semplici:</1> Toccare il bordo superiore o inferiore significa che i valori sono finiti: due luminosità diverse diventano lo stesso numero. <2>Limite Rec.# #-bit</2>: se la camera ha già registrato un bianco piatto, nessun controllo restituisce il dettaglio.
+2480|Apri i grafici
+2481|Scope: Waveform, Parade, Vectorscope, Histogram
+2482|Apri la Color page.
+2483|Clicca il pulsante Scopes nella barra sotto il viewer.
+2484|Scegli Waveform, poi Histogram, dal menu della finestra degli scope.
+2485|Scorri le tue clip e guarda come cambiano i grafici.
+2486|Prima di guardare, indovina dove sarà la traccia. Allena l'occhio.
+2487|Guarda prima l'immagine, poi il grafico, poi di nuovo l'immagine.
+2488|Prendi una clip chiara, una scura e una normale. Per ognuna, di' dove sarà la traccia prima di aprire lo scope, poi controlla con waveform e histogram.
+2489|<1>Finito quando:</1> sai indicare un punto della waveform e dire a quale parte dell'immagine corrisponde.
+2490|Che cosa indica l'altezza nella waveform?
+2491|Che cosa indica la direzione da sinistra a destra nell'histogram?
+2492|Perché il dettaglio in clipping non può tornare?
+2493|Posizione da sinistra a destra
+2494|Luminosità verso l'alto
+2495|Histogram
+2496|Dal nero al bianco
+2497|Quanti pixel
+2498|In alto: clipping
+2499|In basso: neri schiacciati
+2500|Schema: un'immagine, due grafici
+2501|La waveform conserva la posizione, l'histogram conta i pixel
+2502|muro scuro
+2503|finestra
+2504|traccia bassa
+2505|traccia alta
+2506|molti scuri
+2507|medi
+2508|molti chiari
+2509|Strumento: leggi la traccia
+2510|Dai un nome al problema di questa waveform.
+2511|La traccia di una waveform
+2512|Troppo scura
+2513|In clipping
+2514|Poco contrasto
+2515|Usa tutta la gamma
+2516|Asse verticale della waveform?
+2517|<1>Sintomo:</1> un muro bianco risulta caldo: nella parade il rosso sta sopra il blu.
+2518|<1>No, è «Troppo scura».</1> Tutta la traccia resta vicino al fondo.
+2519|<1>No, è «In clipping».</1> A destra forma una linea piatta proprio in cima: il dettaglio è finito.
+2520|<1>Giusto.</1> Tutto è compresso al centro: nessun nero profondo, nessun bianco.
+2521|<1>No, è «Usa tutta la gamma».</1> Arriva in basso e in alto senza formare linee piatte a nessuna estremità.
+2522|<1>No, è «Poco contrasto».</1> Tutto è compresso al centro: nessun nero profondo, nessun bianco.
+2523|<1>Giusto.</1> Tutta la traccia resta vicino al fondo.
+2524|<1>Giusto.</1> A destra forma una linea piatta proprio in cima: il dettaglio è finito.
+2525|<1>Giusto.</1> Arriva in basso e in alto senza formare linee piatte a nessuna estremità.
+2526|La luminosità.
+2527|L'histogram conta…
+2528|i pixel a ogni tono.
+2529|Una linea piatta in cima significa…
+2530|alte luci in clipping.
+2531|Una dominante di colore.
+2532|Porta i livelli dei tre canali alla stessa altezza.
+2533|<1>Sintomo:</1> l'immagine è grigia e piatta.
+2534|La traccia non arriva né in basso né in alto.
+2535|Imposta il nero con Lift e il bianco con Gain.
+2536|<1>Sintomo:</1> le ombre perdono dettaglio quando aggiungi contrasto.
+2537|Il pivot è troppo alto per un'immagine scura.
+2538|Abbassa il pivot o il contrasto.
+2539|<1>Sintomo:</1> clip della stessa scena cambiano colore di colpo durante la riproduzione.
+2540|Ognuna è stata bilanciata per conto proprio.
+2541|Uniformale tutte a un'unica hero shot.
+2542|<1>Sintomo:</1> una log wheel cambia a malapena qualcosa.
+2543|I toni che vuoi sono fuori dal suo range.
+2544|Sposta Low Range o High Range.
+2545|Giorno #: parade e vectorscope
+2546|La waveform ti ha parlato di luminosità. Oggi due grafici ti parlano di colore.
+2547|La parade: tre waveform affiancate
+2548|“Lo scope Parade mostra affiancate waveform separate che analizzano l'intensità dei singoli componenti del segnale video.”
+2549|“Lo scope Parade rappresenta ogni canale colore separatamente.”
+2550|<1>In parole semplici:</1> Rosso, verde e blu hanno ciascuno la propria waveform della stessa immagine. Dove nella realtà qualcosa è bianco o grigio, le tre dovrebbero arrivare circa alla stessa altezza.
+2551|Punti di nero e di bianco
+2552|Confrontando il fondo e la cima dei tre grafici si vede come differiscono i punti di nero e di bianco dei canali.
+2553|<1>In parole semplici:</1> Se su un foglio bianco la cima del rosso sta più in alto di quella del blu, l'immagine è calda. Se il fondo del blu galleggia sopra gli altri, le ombre sono bluastre. Bilanciare significa allineare cime con cime e fondi con fondi.
+2554|Il vectorscope: hue e saturazione
+2555|“Misura la gamma complessiva di hue e saturazione all'interno di un'immagine.”
+2556|La distanza dal centro è la saturazione e l'angolo è lo hue. Un grafico spinto da un lato rivela una dominante di colore.
+2557|<1>In parole semplici:</1> È una ruota dei colori vista come una mappa. Grigio, nero e bianco stanno al centro. Più un colore è forte, più sta lontano. Ignora la luminosità: quello è il compito della waveform.
+2558|Una guida per i volti
+2559|Sul vectorscope, la skin tone line è “la linea in grassetto ben evidente a "ore #" sul grafico.”
+2560|<1>In parole semplici:</1> Quando un volto occupa parte del frame, la sua nuvola di punti dovrebbe stare lungo questa linea. Usala come guida, poi fidati dei tuoi occhi sul volto: le persone non sono identiche.
+2561|Vedi i canali separati
+2562|Vedi hue e saturazione
+2563|Vectorscope
+2564|Nella finestra degli scope scegli Parade e leggi un oggetto bianco.
+2565|Scegli Vectorscope.
+2566|Nelle impostazioni dello scope, attiva lo skin tone indicator.
+2567|Riprendi un foglio bianco per un secondo all'inizio di ogni setup di luce.
+2568|Giudica la parade su cose che sai essere neutre, non sull'immagine intera.
+2569|Il nome esatto dell'impostazione che mostra la skin line: non letto.
+2570|Riprendi un foglio bianco e la tua mano sotto una lampada calda e poi alla finestra, con lo stesso white balance. Confronta parade e vectorscope.
+2571|<1>Finito quando:</1> sai dire solo dai grafici quale delle due clip è più calda.
+2572|Che cosa deve coincidere per un oggetto grigio?
+2573|Che cosa sta al centro del vectorscope?
+2574|A che cosa serve la linea a ore #?
+2575|Grafici del colore
+2576|Parade
+2577|R, G, B separati
+2578|Cime
+2579|Fondi
+2580|L'angolo è lo hue
+2581|La distanza è la saturazione
+2582|Pelle
+2583|ore #
+2584|Schema: una dominante calda sulla parade
+2585|Canale rosso alto, canale blu basso su un oggetto bianco
+2586|Rosso
+2587|Verde
+2588|Blu
+2589|Strumento: laboratorio del vectorscope
+2590|White balance: da freddo a caldo
+2591|Saturazione
+2592|Vectorscope con cinque campioni di colore
+2593|skin line
+2594|pelle
+2595|rosso
+2596|verde
+2597|blu
+2598|foglio bianco
+2599|Il foglio bianco sta al centro: nessuna dominante.
+2600|Posizioni calcolate con le formule della differenza colore Rec.# per cinque campioni piatti. Un'immagine reale forma una nuvola, non dei punti.
+2601|La parade mostra…
+2602|Il foglio bianco si è spostato dal centro: l'immagine ha una dominante calda.
+2603|Il foglio bianco sta al centro: nessuna dominante. A saturazione # ogni campione cade nel centro.
+2604|Il foglio bianco si è spostato dal centro: l'immagine ha una dominante fredda.
+2605|una waveform per ogni canale colore.
+2606|La distanza dal centro indica…
+2607|la saturazione.
+2608|Dov'è la skin line?
+2609|Circa a ore #.
+2610|Giorno #: primarie: Lift, Gamma, Gain, Offset
+2611|Ora agisci su ciò che misuri. Quattro controlli fanno la maggior parte del lavoro di bilanciamento.
+2612|Lift: il punto di nero
+2613|“Ti permette di regolare la densità percepita delle ombre modificando il punto di nero dell'immagine.”
+2614|Lift lavora sulle ombre, Gamma sui mezzitoni, Gain sulle alte luci e Offset su tutta l'immagine.
+2615|<1>In parole semplici:</1> Lift sposta soprattutto i valori più scuri e tocca appena il bianco. Nella waveform il fondo della traccia si muove mentre la cima resta quasi ferma.
+2616|Gamma e Gain
+2617|Gamma: “Ti permette di regolare la luminosità complessiva percepita dell'immagine.”
+2618|Gain: “Ti permette di regolare la luminosità delle alte luci modificando il punto di bianco dell'immagine.”
+2619|<1>In parole semplici:</1> Gain è lo specchio di Lift: muove la cima e quasi per niente il fondo. Gamma muove il centro, dove di solito stanno i volti, e lascia quasi ferme le due estremità.
+2620|Offset: tutto insieme
+2621|“Agisce come una regolazione globale della luminosità dell'immagine, un'operazione a volte chiamata setup.”
+2622|<1>In parole semplici:</1> Offset fa scorrere tutta la traccia in su o in giù senza cambiarne la forma. È il primo strumento quando l'intera immagine è semplicemente troppo scura o troppo chiara.
+2623|Sotto la luminosità, dentro il colore
+2624|“Le Master Wheel situate sotto i controlli Color Balance ti permettono di modificare con precisione il contrasto dell'immagine.”
+2625|<1>In parole semplici:</1> Ogni wheel ha due parti. Il cerchio, con il suo punto, spinge il colore. La rotella sotto cambia solo la luminosità. Il nero con Lift, il bianco con Gain, poi il centro con Gamma.
+2626|Muovi i valori più scuri
+2627|Master wheel del Lift
+2628|Muovi i mezzitoni
+2629|Master wheel del Gamma
+2630|Muovi i valori più chiari
+2631|Master wheel del Gain
+2632|Muovi tutta l'immagine
+2633|Aggiungi un node per il bilanciamento e tieni aperta la waveform.
+2634|Abbassa il Lift finché il fondo della traccia sta poco sopra la linea in basso.
+2635|Alza il Gain finché la cima sta poco sotto la linea in alto.
+2636|Regola il Gamma finché i volti hanno l'aspetto giusto.
+2637|Controlla la parade e correggi il colore con i cerchi delle wheel.
+2638|Piccoli movimenti, poi confronta con il node disattivato.
+2639|Torna sul Lift dopo il Gain: i due si influenzano un po' a vicenda.
+2640|Bilancia una clip piatta o scura solo con questi quattro controlli. Annota quale hai toccato per primo e perché. Disattiva e riattiva il node.
+2641|<1>Finito quando:</1> i neri sono profondi ma non incollati alla linea in basso, i bianchi chiari ma non piatti.
+2642|Quale controllo muove tutta la traccia?
+2643|Quale per i volti?
+2644|Che cosa c'è sotto ogni color wheel?
+2645|Primarie
+2646|Lift
+2647|Punto di nero
+2648|Gamma
+2649|Mezzitoni
+2650|Gain
+2651|Punto di bianco
+2652|Tutto
+2653|Schema: che cosa muove ciascuno
+2654|Lift muove gli scuri, gamma il centro, gain i chiari, offset tutto
+2655|scuri
+2656|medi
+2657|chiari
+2658|Strumento: Lift, Gamma, Gain, Offset
+2659|Curva input/output con gradiente prima e dopo
+2660|Il nero va a <1>#%</1>, il grigio medio a <2>#%</2>, il bianco a <3>#%</3>.
+2661|Disegno semplificato dell'idea, non la matematica usata da Resolve. Striscia grigia sopra: prima. Striscia sotto: dopo.
+2662|Lift imposta il…
+2663|Il nero va a <1>#%</1>, il grigio medio a <2>#%</2>, il bianco a <3>#%</3>. <4>Le ombre sono schiacciate.</4>
+2664|Il nero va a <1>#%</1>, il grigio medio a <2>#%</2>, il bianco a <3>#%</3>. <4>Le alte luci sono in clipping.</4>
+2665|punto di nero.
+2666|Gain imposta il…
+2667|punto di bianco.
+2668|Offset cambia…
+2669|tutta l'immagine insieme.
+2670|Giorno #: Contrast e Pivot
+2671|Un'immagine bilanciata può ancora sembrare piatta. Oggi controlli quanto sono distanti scuri e chiari, e attorno a quale valore.
+2672|Il contrasto è una distanza
+2673|“Questo unico parametro ti permette di aumentare o ridurre la distanza tra i valori più scuri e quelli più chiari.”
+2674|“La regolazione del contrasto funziona aumentando in egual misura ombre e alte luci.”
+2675|<1>In parole semplici:</1> Aumentare il contrasto spinge giù i valori scuri e su quelli chiari. Dà separazione e, nello stesso tempo, spinge entrambe le estremità verso il clipping.
+2676|Il pivot è il punto che resta fermo
+2677|“Cambia il centro di tonalità attorno al quale le parti scure e chiare dell'immagine vengono stirate o compresse.”
+2678|<1>In parole semplici:</1> Immagina un righello tenuto in un punto e stirato. Quel punto resta fermo e tutto il resto se ne allontana. I valori sotto il pivot si scuriscono, quelli sopra si schiariscono.
+2679|Sceglilo in base all'immagine
+2680|Valori di pivot bassi si adattano a immagini scure, valori alti a immagini chiare.
+2681|Con Contrast a # il pivot non ha effetto.
+2682|<1>In parole semplici:</1> In una scena scura un pivot alto spingerebbe quasi tutto nel nero. Lì sposta il pivot in basso. Guarda il volto mentre trascini il pivot: tieni il valore in cui cambia poco.
+2683|Un controllo o due
+2684|Le master wheel di Lift e Gain impostano separatamente il punto di nero e il punto di bianco.
+2685|<1>In parole semplici:</1> Contrast muove entrambe le estremità con un solo gesto attorno al pivot. Lift e Gain ti lasciano muovere ogni estremità da sola. Usa il contrasto quando entrambe hanno bisogno dello stesso aiuto.
+2686|Stira o comprimi i toni
+2687|Contrast, nella palette Primaries
+2688|Scegli il punto fermo
+2689|Dopo il bilanciamento, tieni aperta la waveform.
+2690|Alza un po' il Contrast.
+2691|Trascina il Pivot a sinistra e a destra e guarda la zona centrale dell'immagine.
+2692|Fermati prima che la traccia si appiattisca in alto o in basso.
+2693|Meno di quanto pensi: dopo una breve pausa confronta con il node disattivato.
+2694|Prendi una clip scura, una normale e una chiara. Dai a ciascuna contrasto # e trova il pivot che lascia il volto com'era.
+2695|<1>Finito quando:</1> sai spiegare perché i tre valori di pivot sono diversi.
+2696|Che cosa resta fermo quando cambi il contrasto?
+2697|In che direzione sposti il pivot per un'inquadratura scura?
+2698|Che cosa succede a contrasto #?
+2699|Distanza tra le estremità
+2700|Punto fermo
+2701|Basso per scuri
+2702|Alto per chiari
+2703|Rischio
+2704|Clipping alle due estremità
+2705|Schema: stirare attorno al pivot
+2706|Frecce che si allontanano dal pivot
+2707|P
+2708|più scuri
+2709|più chiari
+2710|Strumento: curva di contrasto e pivot
+2711|Curva di contrasto attorno al pivot
+2712|Il valore al pivot (<1>#%</1>) non si muove. I valori più scuri scendono, quelli più chiari salgono.
+2713|Semplificazione: uno stiramento rettilineo attorno a un punto. La linea verticale segna il pivot.
+2714|Contrast cambia…
+2715|Il valore al pivot (<1>#%</1>) non si muove. I valori scuri e chiari si avvicinano al pivot.
+2716|Il valore al pivot (<1>#%</1>) non si muove. A contrasto # il pivot non cambia nulla.
+2717|la distanza tra scuri e chiari.
+2718|Il pivot è…
+2719|il valore che resta fermo.
+2720|Pivot per un'immagine scura?
+2721|Più basso.
+2722|Giorno #: Log Wheels
+2723|Lift, Gamma e Gain si sovrappongono molto. A volte vuoi toccare solo le ombre più profonde o solo le parti più luminose.
+2724|Una seconda serie di wheel
+2725|Le wheel Shadow, Midtone e Highlight dei controlli log lavorano indipendentemente da Lift, Gamma e Gain e si comportano in modo molto diverso.
+2726|Le log wheel agiscono su range più stretti e influenzano gli altri toni molto meno delle color wheel.
+2727|<1>In parole semplici:</1> Con Gain muovi le alte luci e trascini con te parte dei mezzitoni. Con la log wheel Highlight resti per lo più dentro la zona chiara.
+2728|Dove finisce un range
+2729|Low Range: “Sposta il confine dove si incontrano Shadows e Midtones.”
+2730|High Range: “Sposta il confine dove si incontrano Midtones e Highlights.”
+2731|<1>In parole semplici:</1> Decidi tu che cosa conta come ombra o alta luce. Abbassa Low Range e la wheel delle ombre tocca solo le parti più scure; la zona dei mezzitoni si allarga.
+2732|Prima il bilanciamento, poi questo
+2733|<1>In parole semplici:</1> Le log wheel sono un pennello fine. Usale dopo aver bilanciato l'immagine, per una modifica mirata: raffreddare le ombre più profonde, scaldare un cielo luminoso.
+2734|Cambia dove finiscono le ombre
+2735|Low Range
+2736|Cambia dove iniziano le alte luci
+2737|High Range
+2738|Nella palette Primaries, passa dalle color wheel alle log wheel (menu della palette).
+2739|Spingi delicatamente la wheel Shadow verso il blu.
+2740|Cambia Low Range e osserva quali parti seguono.
+2741|Zooma sulle zone uniformi e cerca scalini.
+2742|Muoviti più del necessario per vedere che cosa viene toccato, poi torna indietro.
+2743|<1>Limite Rec.# #-bit</1>: una spinta forte su un range stretto può mostrare scalini o macchie di colore nelle zone uniformi. Questa è la mia spiegazione, non una regola citata: controlla a grandezza piena.
+2744|Un'indicazione del produttore su quanto si possa spingere il girato #-bit: non letta.
+2745|Scalda solo le alte luci di un'inquadratura, prima con Gain e poi con la log wheel Highlight. Confronta volti e ombre.
+2746|<1>Finito quando:</1> sai mostrare una zona che Gain ha cambiato e che la log wheel ha lasciato stare.
+2747|In che cosa le log wheel differiscono da Gain?
+2748|Che cosa sposta High Range?
+2749|Perché controllare le zone uniformi?
+2750|Log wheel
+2751|Wheel
+2752|Shadow
+2753|Midtone
+2754|Highlight
+2755|Confini
+2756|Uso
+2757|Dopo il bilanciamento
+2758|Mirato
+2759|Schema: tre range e due confini
+2760|Low Range separa ombre e mezzitoni, High Range separa mezzitoni e alte luci
+2761|Toni
+2762|Ombre
+2763|Alte luci
+2764|Low
+2765|High
+2766|Strumento: quali toni tocca ogni wheel?
+2767|Quanto fortemente ogni log wheel agisce sui toni da scuro a chiaro
+2768|nero
+2769|bianco
+2770|Shadows e Midtones si incontrano a <1>#%</1>, Midtones e Highlights a <2>#%</2>.
+2771|Illustrazione dell'idea di range tonali separati. La forma reale dei range in Resolve può essere diversa.
+2772|Le tre log wheel?
+2773|Shadow, Midtone, Highlight.
+2774|Low Range sposta…
+2775|il confine tra ombre e mezzitoni.
+2776|Quando le usi?
+2777|Dopo il bilanciamento, per modifiche mirate.
+2778|Giorno #: uniformare # clip
+2779|Gira # clip con luce diversa, foglio bianco in ogni setup
+2780|Bilancia la hero shot, uniforma le altre quattro
+2781|Esporta, guarda, fai gli screenshot della parade
+2782|Giorno # della settimana #. Cinque clip girate con luci diverse devono sembrare un solo giorno in un solo posto.
+2783|Che cos'è il matching
+2784|“Questo processo di fondere il look e l'atmosfera di due o più inquadrature si chiama shot matching.”
+2785|<1>In parole semplici:</1> Lo spettatore non deve accorgersi che le inquadrature sono state registrate in momenti diversi. Uniformare non significa renderle identiche: significa togliere le differenze che attirano l'attenzione.
+2786|Parti da un'unica hero shot
+2787|Un approccio: bilanciare tutte le inquadrature e poi correggere quelle che differiscono, oppure uniformare ciascuna a un'unica hero shot.
+2788|<1>In parole semplici:</1> Scegli l'inquadratura che mostra più luogo e che ha l'aspetto migliore. Finisci il suo bilanciamento. Tutte le altre hanno così un solo bersaglio, e gli errori non si accumulano da una all'altra.
+2789|Confronta con gli scope
+2790|Il manuale dice che questi strumenti rendono più facile uniformare colore ed esposizione di ogni clip di una scena.
+2791|<1>In parole semplici:</1> Prima la luminosità, sulla waveform: neri con neri, bianchi con bianchi. Poi il colore, sulla parade. Per ultima la saturazione, sul vectorscope. I volti sono il controllo finale, a occhio.
+2792|Una partenza automatica
+2793|Il comando Auto Color “offre un modo rapido per bilanciare automaticamente neri e bianchi di una clip.”
+2794|<1>In parole semplici:</1> Può darti un punto di partenza, anche dal pulsante A nella palette Primaries. Non sa quale inquadratura è la tua hero, quindi confronta sempre dopo.
+2795|Primo bilanciamento automatico
+2796|Auto Color, oppure il pulsante A nella palette Primaries
+2797|Confronta i canali
+2798|Scegli la hero shot e bilanciala.
+2799|Clicca ogni altra clip e confronta la sua parade con la hero.
+2800|Correggi la luminosità con Offset, Gain e Lift, poi il colore con le wheel.
+2801|Riproduci le cinque clip in fila senza fermarti.
+2802|Salta più volte avanti e indietro tra hero e clip.
+2803|Giudica la sequenza mentre scorre, non solo sui fermi immagine.
+2804|Tenere un still della hero accanto alla clip attuale: si studia nella settimana #, dopo aver letto il passo.
+2805|Gira # clip dello stesso oggetto o della stessa persona con luci diverse: finestra, ombra, lampada, sera, mista. Includi il foglio bianco una volta per setup. Uniformale tutte alla migliore e mandami gli screenshot della parade prima e dopo, e il video.
+2806|<1>Finito quando:</1> riprodotte in fila, nessuna clip stacca per luminosità o colore.
+2807|Perché un'unica hero shot?
+2808|In che ordine confronti?
+2809|Che cosa non sa Auto Color?
+2810|Shot matching
+2811|Hero
+2812|La migliore e più larga
+2813|Bilanciala per prima
+2814|Luminosità
+2815|Volti
+2816|Riproduci in fila
+2817|Schema: tutto punta alla hero
+2818|Scegli, bilancia, uniforma, riproduci
+2819|# Scegli la hero shot
+2820|# Bilanciala
+2821|# Uniforma la luminosità
+2822|# Uniforma il colore, poi la saturazione
+2823|# Riproduci tutte e cinque in fila
+2824|Strumento: uniforma la clip alla hero
+2825|Clip #
+2826|Da freddo a caldo
+2827|Hero shot e la tua clip come campioni di colore e barre RGB
+2828|<1>Differenza maggiore: #%</1><2/>Non ancora. Confronta le tre barre una per una.
+2829|Semplificazione: ogni clip è un campione piatto.
+2830|Che cos'è lo shot matching?
+2831|Foglio bianco ripreso in ogni setup di luce
+2832|Hero shot scelta e bilanciata per prima
+2833|Neri e bianchi uniformati sulla waveform
+2834|Nessuna dominante sulle cose neutre nella parade
+2835|Volti controllati a occhio
+2836|Cinque clip riprodotte in fila
+2837|Screenshot della parade prima e dopo
+2838|<1>Differenza maggiore: #%</1><2/>Uniformata. In un'inquadratura reale ora controlleresti i volti a occhio.
+2839|Fondere il look di due o più inquadrature.
+2840|Quale inquadratura è una buona hero?
+2841|Spesso il campo largo.
+2842|Prima cosa da uniformare?

@@ -1,0 +1,437 @@
+2014|Giorno #: Cut page e Source Tape
+2015|Auto-intervista con B-roll, circa # min
+2016|(auto-intervista con B-roll)
+2017|<1>Prerequisiti:</1> Mese # finito. Camera, treppiede, telefono come registratore, una stanza silenziosa.
+2018|Source Tape mostra tutte le clip di un bin come un unico nastro.
+2019|Il B-roll aggiunge significato a ciò che viene detto.
+2020|Una registrazione separata si allinea tramite timecode o waveform.
+2021|Sottotitoli: due righe brevi, a schermo abbastanza a lungo da poterle leggere.
+2022|Un volto davanti a una finestra luminosa costringe a scegliere tra uno sfondo in clipping e un volto scuro: cambia posizione prima di registrare.
+2023|UNVERIFIED · domanda: fonte sui soggetti in controluce
+2024|Ingrandire un'inquadratura (Close Up) fa perdere dettaglio.
+2025|UNVERIFIED · domanda: quanto ingrandimento consente un file #K in questo corso
+2026|Sposta apposta il suono del telefono di qualche frame fuori sync, ascolta, poi ripara.
+2027|Da quattro settimane monti nella Edit page. Oggi conosci la Cut page, progettata per la velocità. È lo stesso progetto visto da una seconda porta.
+2028|Una pagina fatta per andare veloce
+2029|“La Cut page è un ambiente concentrato per un montaggio rapido.”
+2030|“La Cut page è perfetta per progetti con scadenze strette che devi consegnare in fretta.”
+2031|<1>In parole semplici:</1> La Edit page ti dà tutti gli strumenti. La Cut page te ne dà di meno, disposti in modo che le mosse più comuni (trovare un pezzo, marcarlo, aggiungerlo) richiedano meno clic. Scegli la pagina in base al lavoro: qui l'assemblaggio veloce, il lavoro fine dove ti trovi meglio.
+2032|Due timeline insieme
+2033|“la Timeline è divisa in una Upper Timeline in alto e in una Timeline Editor più grande e dettagliata”
+2034|<1>In parole semplici:</1> La striscia superiore mostra sempre l'intero video. Quella inferiore mostra ingrandita la zona attorno al playhead. Non devi mai zoomare avanti e indietro: guardi su per sapere dove sei, e giù per lavorare.
+2035|Source Tape: tutto il tuo girato in un'unica striscia
+2036|Source Tape: “Con questa opzione, ogni singola clip del bin aperto, e delle sue eventuali sottocartelle” viene mostrata insieme.
+2037|“Il media pool passa subito a una vista appiattita, per mostrarti tutto il girato presente nel progetto.”
+2038|<1>In parole semplici:</1> Di solito apri una clip, guardi, chiudi, apri la successiva. Con Source Tape tutte le clip sono incollate una dopo l'altra e le attraversi tutte con un unico movimento. Conta perché scegliere è la parte lenta del montaggio: vedere tutto in fila ti permette di confrontare.
+2039|Marca un pezzo e fai append
+2040|“Invece di aggiungere una clip per intero, puoi aggiungerne una parte precisa usando i punti In e Out.”
+2041|Append: “La posizione del playhead è ignorata; le clip in arrivo vengono sempre messe dopo l'ultima clip”
+2042|<1>In parole semplici:</1> In (I) è dove il pezzo inizia, Out (O) è dove finisce. Append mette quel pezzo in fondo alla timeline. Quindi l'ordine in cui fai append è l'ordine della storia, e non devi posizionare il playhead da nessuna parte.
+2043|Marca inizio e fine di un pezzo
+2044|I e O
+2045|Aggiungi il pezzo in fondo
+2046|Append edit
+2047|Aggiungilo al cut più vicino
+2048|Smart Insert
+2049|Mettilo sopra, nel punto del playhead
+2050|Place On Top
+2051|Apri il progetto del caffè. Clicca l'icona Cut page in basso.
+2052|Sopra il Media Pool, scegli Source Tape.
+2053|Trascina lungo il nastro. Premi I all'inizio di un buon pezzo e O alla fine.
+2054|Clicca il pulsante Append.
+2055|Guarda tutto il girato una volta in Source Tape prima di aggiungere qualcosa.
+2056|Mio consiglio: costruisci l'ordine grezzo nella Cut page, poi rifinisci dove ti trovi meglio.
+2057|Tasti di scelta rapida dei pulsanti di editing della Cut page: non letti.
+2058|Crea una nuova timeline con le dieci clip del caffè della settimana #, usando solo Source Tape, I, O e Append. Prendi almeno otto pezzi. Cronometrati e confronta con il giorno #.
+2059|<1>Finito quando:</1> hai un rough cut e non hai mai fatto doppio clic su una clip per aprirla.
+2060|Che cosa mostra Source Tape?
+2061|Dove mette un pezzo Append?
+2062|A che cosa serve ciascuna delle due timeline?
+2063|Cut page
+2064|Due timeline
+2065|Video intero
+2066|Dettaglio
+2067|Source Tape
+2068|Tutte le clip in fila
+2069|Confronta
+2070|Edit
+2071|Schema: dal girato alla timeline
+2072|Source Tape, marca, append
+2073|Source Tape: tutte le clip in fila
+2074|Premi I e O attorno a un pezzo
+2075|Il pezzo arriva in fondo
+2076|Strumento: quale pulsante di edit?
+2077|Scegli un edit e guarda che cosa fa alla timeline.
+2078|Ripple Overwrite
+2079|Close Up
+2080|Source Overwrite
+2081|Append aggiunge il nuovo pezzo dopo la clip C
+2082|Prima
+2083|Dopo
+2084|NUOVA
+2085|Il playhead è dentro la clip B, vicino alla sua fine.
+2086|Il nuovo pezzo va dopo l'ultima clip, ovunque sia il playhead.
+2087|Che cos'è Source Tape?
+2088|<1>Sintomo:</1> il volto fa un salto dopo che hai tagliato un inciampo.
+2089|Smart Insert mette il nuovo pezzo tra B e C
+2090|Il manuale: “Inserisce automaticamente una clip in arrivo nel punto di edit più vicino al playhead”. C scorre a destra e nulla viene coperto.
+2091|Ripple Overwrite sostituisce la clip B, poi C si sposta
+2092|Il manuale: “Ripple Overwrite sostituisce una clip della Timeline con una clip in arrivo.” Se il nuovo pezzo è più corto, ciò che segue si richiude.
+2093|Il manuale: “Ti permette di inserire una clip nella Timeline come primo piano ingrandito”. Un modo rapido per avere un'inquadratura più stretta da un'unica ripresa. È un ingrandimento, quindi parte del dettaglio si perde.
+2094|Place On Top mette il nuovo pezzo su una track superiore
+2095|Track #
+2096|Il manuale: ti permette di montare la clip “in sovrimpressione sopra qualunque altra clip presente nella Timeline”. Nulla si sposta; le clip sotto vengono coperte.
+2097|Il manuale: “Questo edit richiede timecode sovrapposti in più clip per funzionare correttamente”, e senza di essi “questo edit non fa nulla.” Serve per più camere; lo incontrerai nella settimana #.
+2098|Tutte le clip del bin mostrate come un unico nastro.
+2099|Dove mette una clip Append?
+2100|Dopo l'ultima clip.
+2101|Quale punto usa Smart Insert?
+2102|Il punto di edit più vicino al playhead.
+2103|A che cosa serve Place On Top?
+2104|A stendere una clip sopra le altre, per esempio un cutaway.
+2105|Sono unite due metà con la stessa inquadratura.
+2106|Copri la giunta con un B-roll, oppure cambia l'inquadratura di #° o più.
+2107|<1>Sintomo:</1> labbra e voce non coincidono.
+2108|La registrazione separata non è allineata.
+2109|Sincronizza tramite waveform e controlla sul battito di mani.
+2110|<1>Sintomo:</1> senti la voce due volte, come un'eco.
+2111|Suono della camera e del telefono suonano insieme, leggermente sfasati.
+2112|Muta la track della camera, oppure rifai il sync.
+2113|<1>Sintomo:</1> un sottotitolo scompare prima che tu riesca a leggerlo.
+2114|Troppe parole per il tempo disponibile.
+2115|Resta entro circa # parole al minuto.
+2116|<1>Sintomo:</1> non riesci a creare i sottotitoli dall'audio.
+2117|I sottotitoli automatici richiedono la versione Studio.
+2118|[STUDIO-ONLY] Scrivili a mano o importa un file .srt.
+2119|Giorno #: B-roll
+2120|Ieri hai assemblato in fretta. Oggi impari che cosa mettere sopra una persona che parla, e perché.
+2121|Che cos'è il B-roll
+2122|“Il termine “B-roll” oggi è limitato al girato secondario che aggiunge significato a una sequenza.”
+2123|Corso aperto
+2124|“B-roll, cioè girato secondario che illustra ciò di cui lui o lei sta parlando.”
+2125|<1>In parole semplici:</1> Il girato principale (A-roll) è la persona che parla. Il B-roll è tutto ciò che mostri mentre parla: mani, oggetti, il luogo, l'azione che descrive. Le parole chiave sono “aggiunge significato”: una bella inquadratura senza legame con le parole è decorazione.
+2126|Nasconde gli inciampi
+2127|Passare al B-roll con un cutaway “può anche servire a nascondere tic verbali o fisici”
+2128|Se la camera si sposta di meno di # gradi tra due inquadrature, il cut fa un salto brusco.
+2129|<1>In parole semplici:</1> Quando togli un inciampo da un'intervista, le due metà mostrano lo stesso volto dallo stesso punto, quindi la testa salta. Metti un B-roll esattamente sopra quel cut: la voce continua e lo spettatore non vede mai il salto.
+2130|Va su una track superiore
+2131|“Le track dalla # in su sono destinate al “B-roll”, cioè girato aggiuntivo che impili sopra le altre clip”
+2132|“Un altro uso dell'edit Place on Top è aggiungere cutaway a ciò che Chris sta dicendo.”
+2133|<1>In parole semplici:</1> La track # porta la persona e la sua voce. Una clip sulla track # copre l'immagine solo finché dura, mentre la voce sotto continua. Quando finisce, il volto ritorna da solo.
+2134|L'accostamento cambia il significato
+2135|<1>In parole semplici:</1> La stessa frase, “Ero nervoso”, si sente in modo diverso su dita che tamburellano o su una finestra tranquilla. Non stai solo coprendo un cut: stai dicendo allo spettatore come ascoltare le parole.
+2136|Aggiungi un cutaway sopra la voce
+2137|Inserisci un'inquadratura tra due frasi
+2138|Metti prima la clip parlata sulla timeline e togli gli inciampi.
+2139|Nel Media Pool o in Source Tape, marca con I e O qualche secondo di una clip di B-roll.
+2140|Metti il playhead poco prima di un salto, poi usa Place On Top.
+2141|Fai il trim della clip superiore in modo che copra il cut; abbassa o togli il suo suono se distrae.
+2142|Tieni un B-roll a schermo da # a # secondi circa, poi giudica a occhio.
+2143|Gira ogni oggetto in tre modi: largo, medio, stretto.
+2144|Registra ogni B-roll per # secondi, così c'è margine per il trim.
+2145|Lascia vedere il volto nelle frasi più personali.
+2146|Registrati mentre parli per # secondi di qualcosa che hai fatto, inciampi compresi. Taglia gli inciampi. Poi copri ogni salto con un B-roll coerente con le parole.
+2147|<1>Finito quando:</1> riproducendo dall'inizio alla fine non riesci a indicare dove hai tagliato il parlato.
+2148|Che cosa rende un'inquadratura B-roll e non decorazione?
+2149|Perché togliere un inciampo crea un salto?
+2150|Su quale track va il B-roll?
+2151|B-roll
+2152|A-roll
+2153|Chi parla
+2154|La voce
+2155|Mostra ciò che si dice
+2156|Copre i salti
+2157|Track # e superiori
+2158|Riprese
+2159|Medio
+2160|Stretto
+2161|Schema: un cutaway sopra un cut
+2162|Il B-roll sulla track # copre la giunta tra due parti dell'intervista sulla track #
+2163|V# B-roll
+2164|mani
+2165|V# volto
+2166|parte #
+2167|Voce
+2168|una sola frase continua
+2169|Strumento: l'immagine sostiene le parole?
+2170|La frase viene detta; a schermo c'è questa immagine.
+2171|<1># / #:</1> “Macino i chicchi freschi.” Immagine: mani che girano il macinino.
+2172|Sostiene
+2173|Solo decora
+2174|Il B-roll è…
+2175|<1># / #:</1> “Macino i chicchi freschi.” Immagine: nuvole fuori dalla finestra.
+2176|<1>No, è «Sostiene».</1> Le parole indicano il macinino, e noi lo vediamo.
+2177|<1># / #:</1> “Il focus è stata la parte più difficile.” Immagine: un dito che muove la ghiera del focus.
+2178|<1>No, è «Solo decora».</1> Carina, ma la frase non la richiama.
+2179|<1># / #:</1> “Il focus è stata la parte più difficile.” Immagine: una lenta inquadratura delle tue scarpe.
+2180|<1>Giusto.</1> Vediamo la difficoltà di cui si parla.
+2181|<1># / #:</1> “La stanza è molto piccola.” Immagine: un campo largo di tutta la stanza.
+2182|<1>Giusto.</1> Nessun legame tra le due.
+2183|<1>No, è «Sostiene».</1> Il campo largo dimostra la frase.
+2184|<1>Giusto.</1> Le parole indicano il macinino, e noi lo vediamo.
+2185|<1>Giusto.</1> Carina, ma la frase non la richiama.
+2186|<1>No, è «Solo decora».</1> Nessun legame tra le due.
+2187|<1>No, è «Sostiene».</1> Vediamo la difficoltà di cui si parla.
+2188|<1>Giusto.</1> Il campo largo dimostra la frase.
+2189|girato secondario che aggiunge significato.
+2190|L'A-roll è…
+2191|il girato principale, qui chi parla.
+2192|Che cosa può nascondere il B-roll?
+2193|I salti lasciati togliendo gli inciampi.
+2194|Giorno #: sincronizzare l'audio separato
+2195|Un microfono lontano dalla bocca registra la stanza quanto la tua voce. Oggi registri la voce a parte e la unisci all'immagine.
+2196|Perché registrare il suono a parte
+2197|<1>In parole semplici:</1> La camera sta a un metro o due da te, quindi il suo microfono sente la stanza, il frigorifero e l'eco. Un telefono vicino alla bocca, fuori dall'inquadratura, sente soprattutto te. Poi le due registrazioni dello stesso momento vanno allineate.
+2198|Timecode o waveform
+2199|Di default le clip vengono abbinate tramite timecode; in alternativa puoi basare l'abbinamento sull'analisi della waveform audio.
+2200|“Se nelle clip audio e video da sincronizzare non hai un timecode corrispondente”, il manuale passa alle waveform.
+2201|<1>In parole semplici:</1> Il timecode è un orologio stampato su ogni file. Serve solo se i due apparecchi condividono lo stesso orologio, e telefono e camera non lo fanno. Quindi usi le waveform: il disegno dei momenti forti e deboli.
+2202|Continua a registrare il suono anche sulla camera
+2203|“DaVinci Resolve può usare il waveform syncing per confrontare le waveform audio dei file audio e video di origine”
+2204|<1>In parole semplici:</1> Un confronto ha bisogno di due lati. Il suono della camera può essere scarso, ma è il riferimento che dice dove va il suono del telefono. Se spegni il microfono della camera, non c'è nulla con cui confrontare.
+2205|Sostituire o aggiungere
+2206|“Based on Waveform” sostituisce l'audio della camera nella clip con l'audio sincronizzato. “Based on Waveform and Append Tracks” mantiene l'audio della camera e aggiunge il nuovo suono su una track separata.
+2207|<1>In parole semplici:</1> Finché impari scegli “and Append Tracks”: tieni entrambi, puoi ascoltare la differenza e muti la track della camera quando sei sicuro.
+2208|Sincronizza clip video con una registrazione separata
+2209|Selezionale, clic destro, Auto Sync Audio, Based on Waveform and Append Tracks
+2210|Sincronizza più camere nella Cut page
+2211|Seleziona le clip, clicca Sync Clips
+2212|Avvia la camera, poi il registratore del telefono. Batti le mani una volta davanti alla camera.
+2213|Copia il file del telefono nella cartella del progetto e importalo.
+2214|Nel Media Pool seleziona insieme la clip video e il file audio.
+2215|Clic destro, Auto Sync Audio, Based on Waveform and Append Tracks.
+2216|Riproduci: il battito delle mani e il suo suono devono avvenire insieme.
+2217|Un battito di mani dà un picco netto, facile da vedere e controllare.
+2218|Lascia il telefono nello stesso posto per tutto il take.
+2219|Metti il telefono in modalità aereo così nulla interrompe la registrazione.
+2220|Se il tuo telefono registra in un formato che Resolve Free legge: prova prima con una registrazione breve.
+2221|Registra # secondi con camera e telefono insieme, con un battito di mani. Sincronizzali. Poi ascolta solo la track della camera e solo quella del telefono.
+2222|<1>Finito quando:</1> labbra e parole coincidono e sai dire quale track hai tenuto e perché.
+2223|Perché per te la scelta giusta è la waveform?
+2224|Perché tenere acceso il microfono della camera?
+2225|Che cosa conserva “Append Tracks”?
+2226|Audio separato
+2227|Registra
+2228|Telefono vicino alla bocca
+2229|Audio camera attivo
+2230|Battito di mani
+2231|Non il timecode
+2232|Append Tracks
+2233|Labbra e parole
+2234|Schema: il percorso del suono
+2235|Due registrazioni diventano una clip sincronizzata
+2236|Camera: immagine e audio debole
+2237|Telefono: audio vicino e chiaro
+2238|Auto Sync Audio tramite waveform
+2239|Immagine con il suono chiaro
+2240|Strumento: allinea le due waveform
+2241|Sposta la registrazione del telefono (passi)
+2242|Due waveform, una sopra l'altra
+2243|Suono della camera
+2244|Suono del telefono
+2245|<1>Somiglianza: #%</1><2/>Il suono del telefono è in ritardo di # passi: sentiresti un'eco.
+2246|Abbina tramite waveform
+2247|Il timecode è…
+2248|<1>Somiglianza: #%</1><2/>Allineati: battito di mani e parole cadono negli stessi punti.
+2249|<1>Somiglianza: #%</1><2/>Il suono del telefono è in anticipo di # passi: sentiresti un'eco.
+2250|un orologio stampato sul file.
+2251|Il waveform sync confronta…
+2252|i momenti forti e deboli di due registrazioni.
+2253|Perché battere le mani?
+2254|Crea un punto netto da controllare.
+2255|Giorno #: i titoli
+2256|Il tuo video ha immagini e una voce pulita. Oggi aggiungi parole a schermo: chi parla e di che cosa si tratta.
+2257|Dove sono i titoli
+2258|“Il browser dei titoli contiene diversi titoli di base e template di titoli Fusion più avanzati”
+2259|“La categoria Titles include sei template di titoli di base in cima alla Effects Library”
+2260|<1>In parole semplici:</1> Un titolo è una clip che Resolve disegna per te. Qui bastano quelli di base. I titoli Fusion sono template animati; in questo corso Fusion si usa solo per lavori di riparazione, quindi resta su quelli di base.
+2261|Un titolo è una clip sulla timeline
+2262|“Puoi aggiungere un titolo alla Timeline aprendo il Titles Browser e trascinando i titoli nella Timeline”
+2263|<1>In parole semplici:</1> Essendo una clip, vale tutto ciò che sai: la sposti, ne fai il trim e la metti su una track sopra l'immagine, così l'immagine si vede dietro.
+2264|Leggibile prima che bello
+2265|Scritto a proposito dei sottotitoli: “Deve restare a schermo abbastanza a lungo da essere letto.”
+2266|Dispensa universitaria
+2267|<1>In parole semplici:</1> Un titolo che nessuno riesce a finire di leggere è peggio di niente. Lo stesso test vale per ogni testo a schermo: leggilo ad alta voce due volte, lentamente, e tienilo almeno per quel tempo. Mettilo dove l'immagine dietro è calma e abbastanza scura.
+2268|Aggiungi un titolo
+2269|Apri il browser dei Titles e trascina un titolo sulla timeline
+2270|Apri il browser dei Titles e trascina “Text” sulla track sopra la prima inquadratura.
+2271|Seleziona il titolo; nell'Inspector scrivi le parole, scegli font, dimensione e posizione.
+2272|Trascinane il bordo per decidere quanto resta.
+2273|Un solo font per tutto il video.
+2274|Tieni il testo ben dentro i bordi del frame.
+2275|Il nome nella parte bassa del frame, lontano dal volto.
+2276|Una regola del produttore sui margini di sicurezza del testo: non letta.
+2277|Aggiungi un titolo di apertura di al massimo cinque parole e una riga con il nome quando compari la prima volta. Mostra il video a qualcuno una volta e chiedi di ripetere entrambi.
+2278|<1>Finito quando:</1> sanno ripetere entrambi i testi dopo una sola visione.
+2279|Perché un titolo si tratta come una clip?
+2280|Come verifichi la durata?
+2281|Perché tenere il testo lontano dai bordi?
+2282|Titoli
+2283|Trovare
+2284|Titles browser
+2285|Titoli di base
+2286|Posizionare
+2287|Trascina su una track superiore
+2288|Leggere
+2289|Abbastanza a lungo
+2290|Sfondo calmo
+2291|Stile
+2292|Un solo font
+2293|Schema: un titolo sopra un'inquadratura
+2294|Un frame con la riga del nome nel terzo inferiore
+2295|Il tuo nome
+2296|che cosa fai
+2297|Strumento: quale titolo si legge?
+2298|Quattro posizioni della stessa riga con il nome. Il mio giudizio come abitudine di mestiere, non una regola con fonte.
+2299|In basso a sinistra
+2300|Sopra il volto
+2301|Sul bordo
+2302|Minuscolo
+2303|Un frame con il testo in posizioni diverse
+2304|Zona calma, lontana dal volto e dai bordi. Facile da leggere.
+2305|Dove si trovano i titoli?
+2306|Litiga con il volto: lo spettatore deve scegliere che cosa guardare.
+2307|Schermi e player possono tagliare o coprire i bordi.
+2308|Sullo schermo di un telefono non si legge affatto.
+2309|Nel Titles browser, o nella Effects Library.
+2310|Un titolo è una clip?
+2311|Sì: si sposta e si fa il trim come per una clip.
+2312|Prima qualità di un titolo?
+2313|Si riesce a leggerlo in tempo.
+2314|Giorno #: sottotitoli manuali
+2315|Molte persone guardano senza audio, e alcune non possono sentirlo. Oggi scrivi i sottotitoli a mano, l'unico modo nella versione gratuita.
+2316|Una track per i sottotitoli
+2317|“DaVinci Resolve supporta sottotitoli e closed captioning in modi sofisticati”
+2318|Creare automaticamente i sottotitoli dall'audio richiede DaVinci Resolve Studio.
+2319|<1>In parole semplici:</1> I sottotitoli stanno su un tipo di track tutto loro, separato dalle track video, così puoi cambiarne l'aspetto tutti insieme o esportarli. I sottotitoli automatici sono <2>[STUDIO-ONLY]</2>. Alternativa gratuita: scrivili a mano o importa un file di testo .srt.
+2320|Quanto velocemente si legge
+2321|La velocità “non dovrebbe normalmente superare # parole al minuto” per i programmi preparati in anticipo.
+2322|Linee guida di un broadcaster, #
+2323|<1>In parole semplici:</1> Sono poco più di due parole al secondo. Tu potresti parlare più in fretta. Allora il sottotitolo deve restare un po' di più, oppure dire la stessa cosa con meno parole.
+2324|Righe brevi, al massimo due
+2325|“Evita # o più righe di testo alla volta. Si raccomanda una lunghezza massima del sottotitolo di # righe.”
+2326|Una riga contiene “circa # o # caratteri per riga.” La stessa guida consente fino a tre righe.
+2327|<1>In parole semplici:</1> L'occhio deve leggere e intanto guardare l'immagine. <2>[CONFLICT]</2>: la guida BBC (#, datata) ammette tre righe, la dispensa UCL due. In questo corso: due righe, al massimo # caratteri ciascuna.
+2328|Tempi e a capo
+2329|“la comparsa del sottotitolo dovrebbe coincidere con l'inizio del parlato.”
+2330|“L'a capo ideale è in corrispondenza di un segno di punteggiatura come punto, virgola o trattino.”
+2331|<1>In parole semplici:</1> Mostra le parole quando la voce le inizia. Vai a capo dove una persona prenderebbe fiato, così ogni riga ha senso da sola.
+2332|Usa un file di sottotitoli già pronto
+2333|Importa il file .srt nel Media Pool, poi aggiungilo alla timeline
+2334|Cambia l'aspetto di tutti i sottotitoli
+2335|Seleziona l'intestazione della subtitle track, Inspector, pannello Track
+2336|Modifica un sottotitolo
+2337|Spostalo e ridimensionalo come le altre clip
+2338|Nella Edit page, clic destro sull'intestazione di una track e aggiungi una subtitle track.
+2339|Clic destro sulla subtitle track e aggiungi un sottotitolo; scrivi le parole nell'Inspector.
+2340|Trascinane inizio e fine per adattarlo alla voce.
+2341|Riproduci, ascolta e leggi insieme.
+2342|Scrivi ciò che è stato detto; togli solo gli inciampi.
+2343|Controlla una volta con l'audio spento.
+2344|Il percorso esatto del menu per aggiungere a mano una subtitle track: non trovato in un passo che ho letto.
+2345|Sottotitola # secondi del tuo parlato. Controlla ogni sottotitolo con lo strumento qui sotto. Poi guarda senza audio.
+2346|<1>Finito quando:</1> nessun sottotitolo supera un limite e il video si capisce senza audio.
+2347|Che cosa qui è solo Studio?
+2348|Quante righe e quanti caratteri?
+2349|Che cosa fai se parli troppo in fretta?
+2350|Sottotitoli
+2351|Creare
+2352|A mano
+2353|File .srt
+2354|# righe
+2355|# caratteri
+2356|# parole al minuto
+2357|Inizia con la voce
+2358|Audio spento
+2359|Schema: dalla voce al sottotitolo
+2360|Ascolta, scrivi, vai a capo, temporizza, controlla
+2361|Ascolta una frase
+2362|Scrivila
+2363|Vai a capo in una pausa naturale
+2364|Imposta inizio e fine
+2365|Rileggilo con l'audio spento
+2366|Strumento: controllo sottotitoli
+2367|Testo di un sottotitolo
+2368|Secondi a schermo
+2369|# parole, # secondi, # parole al minuto
+2370|✓ Due righe o meno.
+2371|✓ Riga più lunga: # caratteri.
+2372|✓ Velocità di lettura entro # parole al minuto.
+2373|Numero massimo di righe qui?
+2374|✗ Troppo veloce da leggere: tienilo più a lungo o togli parole.
+2375|✗ Troppe righe: dividilo in due sottotitoli.
+2376|✗ Riga più lunga: # caratteri. Il limite usato qui è #.
+2377|Due.
+2378|Caratteri per riga?
+2379|Da # a # circa.
+2380|Limite di velocità di lettura?
+2381|# parole al minuto.
+2382|Sottotitoli automatici in Free?
+2383|No: solo Studio.
+2384|Giorno #: auto-intervista con B-roll
+2385|Prepara camera e telefono, prova l'audio, scrivi gli appunti
+2386|Registra le risposte e almeno sei inquadrature di B-roll
+2387|Sync, cut, B-roll, titolo, sottotitoli, export
+2388|Giorno # della settimana #. Ti intervisti, copri il parlato con il B-roll e consegni circa un minuto.
+2389|Decidi dove guardare
+2390|“Ricorda all'intervistato dove deve stare la sua eye line (verso di te o in camera).”
+2391|<1>In parole semplici:</1> Guardare nell'obiettivo parla direttamente allo spettatore. Guardare appena di lato, come se qualcuno ti avesse fatto una domanda, dà l'idea di una conversazione osservata. Funzionano entrambi: scegli prima di registrare e mantienilo.
+2392|Lascia spazio nella direzione dello sguardo
+2393|Parlare da un lato del frame, seguendo la regola dei terzi, dà “uno spazio di respiro adeguato per il parlato”.
+2394|<1>In parole semplici:</1> Se guardi a destra della camera, mettiti nel terzo sinistro del frame, così lo spazio vuoto è dove stai guardando.
+2395|Pianifica il B-roll prima di registrare
+2396|Le clip dell'intervista “possono essere montate insieme a B-roll e altro girato nella produzione finale.”
+2397|<1>In parole semplici:</1> Scrivi le risposte come appunti brevi e accanto a ciascuna l'immagine che la coprirà. Così giri esattamente ciò che serve, invece di cercarlo in montaggio.
+2398|Proteggi il suono
+2399|<1>In parole semplici:</1> Registra # secondi di silenzio nella stessa stanza. Dopo aver tagliato gli inciampi, quel silenzio riempie i buchi. Poi controlla che la voce stia intorno a -# dB.
+2400|Sincronizza la voce
+2401|Auto Sync Audio, Based on Waveform and Append Tracks
+2402|Aggiungi il B-roll
+2403|Metti la camera su treppiede, #p, #/#, white balance fisso.
+2404|Telefono vicino alla bocca, fuori inquadratura; registra; batti le mani; rispondi.
+2405|Gira almeno sei inquadrature di B-roll.
+2406|Importa, sincronizza, taglia gli inciampi, aggiungi B-roll, titolo e sottotitoli, regola il livello, esporta.
+2407|Rispondi due volte a ogni domanda e tieni il take migliore.
+2408|Inizia ogni risposta ripetendo l'argomento, così ha senso anche senza la domanda.
+2409|Usa l'autofocus con riconoscimento di volto o occhi e controlla prima il focus con una breve prova.
+2410|Domande: perché hai iniziato a studiare questo? Che cosa è stato più difficile? Che cosa farai dopo? Tieni circa un minuto di risposte, almeno quattro inquadrature di B-roll, un titolo e i sottotitoli. Mandami il video e cinque righe sulle tue scelte.
+2411|<1>Finito quando:</1> voce sincronizzata e chiara, ogni salto coperto, testi leggibili, circa un minuto.
+2412|Dove hai guardato e perché?
+2413|Quale inquadratura di B-roll aggiunge più significato?
+2414|Che cosa hai dovuto tagliare?
+2415|Auto-intervista
+2416|Appunti
+2417|Piano B-roll
+2418|Eye line
+2419|Telefono
+2420|Montaggio
+2421|Sync
+2422|Rifinitura
+2423|Titolo
+2424|Livello
+2425|Schema: ordine di lavoro
+2426|Riprendi, sincronizza, taglia, copri, testo, consegna
+2427|# Registra risposte e B-roll
+2428|# Sincronizza la voce
+2429|# Taglia il parlato
+2430|# Copri con il B-roll
+2431|# Titolo, sottotitoli, livello
+2432|# Esporta e guarda
+2433|Strumento: controllo finale settimana #
+2434|Voce registrata vicino alla bocca e sincronizzata
+2435|Inciampi rimossi
+2436|Ogni salto coperto o scelto di proposito
+2437|Almeno quattro inquadrature di B-roll coerenti con le parole
+2438|Un titolo che si riesce a leggere
+2439|Sottotitoli entro due righe e a tempo con la voce
+2440|Esportato e guardato dall'inizio alla fine
+2441|Scelte per la eye line?
+2442|Audio della camera lasciato attivo
+2443|Battito di mani registrato
+2444|Suono sincronizzato e controllato sulle labbra
+2445|Salti coperti con il B-roll
+2446|Titolo e sottotitoli leggibili
+2447|Nell'obiettivo o appena di lato.
+2448|Perché il room tone?
+2449|Per riempire i buchi lasciati dai cut.
+2450|Livello della voce?
