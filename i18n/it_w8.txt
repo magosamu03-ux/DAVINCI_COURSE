@@ -1,0 +1,383 @@
+3276|Giorno #: proxy e cache
+3277|Video completo di un minuto
+3278|(video completo di un minuto)
+3279|<1>Prerequisiti:</1> settimane #-# finite. Un secondo disco o abbastanza spazio libero per un archivio.
+3280|I proxy sono copie più leggere dei file sorgente.
+3281|Un archivio .dra contiene progetto e media.
+3282|Un container contiene gli stream; i codec li comprimono.
+3283|Bitrate più alto: qualità migliore, file più grande.
+3284|Esportare girato #-bit con una bit depth superiore non aggiunge dettaglio.
+3285|UNVERIFIED · domanda: una fonte sulla conversione verso l'alto dei file #-bit
+3286|Ogni export lossy perde qualcosa.
+3287|Sposta un file sorgente in un'altra cartella, guarda la clip andare offline, poi rimettilo a posto.
+3288|Hai video finiti con audio e colore. Questa settimana riguarda i file: mantenere fluida la riproduzione, tenere al sicuro il progetto e consegnare una buona copia. Oggi, la riproduzione fluida.
+3289|Proxy: copie leggere per montare
+3290|“I Proxy Media sono in sostanza versioni più compresse (e potenzialmente a risoluzione più bassa) dei tuoi media sorgente.”
+3291|Il manuale li collega agli originali “per rendere facile passare avanti e indietro tra media originali e proxy secondo le tue necessità.”
+3292|<1>In parole semplici:</1> Il computer fatica a decodificare pesanti file #K molte volte al secondo. Un proxy è una piccola controfigura di ogni clip. Monti con quella e torni all'originale prima di giudicare nitidezza o colore e prima dell'export finale.
+3293|Render cache: calcola una volta
+3294|“DaVinci Resolve può renderizzare automaticamente questi effetti e metterli in cache sul tuo disco.”
+3295|“Scegli Playback > Render Cache > Smart per impostare DaVinci Resolve in modo che metta automaticamente in cache gli effetti che richiedono molto calcolo”
+3296|<1>In parole semplici:</1> Alcuni effetti sono troppo lenti da calcolare durante la riproduzione. Resolve può calcolarli una volta, salvare il risultato e riprodurre il file salvato. Se cambi l'effetto, viene ricalcolato.
+3297|Smart o User
+3298|“Scegli Playback > Render Cache > User per impostare DaVinci Resolve in modo che metta in cache le clip e gli effetti che scegli manualmente”
+3299|<1>In parole semplici:</1> Smart decide da solo. User aspetta che sia tu a segnare le clip. Inizia con Smart. I proxy aiutano quando sono pesanti i file; la cache aiuta quando sono pesanti gli effetti.
+3300|Dove vengono scritti
+3301|“Proxy media format: specifica il formato in cui verranno scritti i file proxy.”
+3302|Per impostazione predefinita i proxy finiscono in una cartella Proxy accanto ai media originali. La cache ha una posizione propria, impostata nei Project Settings.
+3303|<1>In parole semplici:</1> Entrambi occupano spazio su disco. Si possono cancellare e rifare, quindi non serve che stiano nel tuo backup.
+3304|Crea i proxy
+3305|Seleziona le clip, clic destro, Generate Proxy Media
+3306|Metti in cache gli effetti in automatico
+3307|Playback > Render Cache > Smart
+3308|Metti in cache clip scelte
+3309|Playback > Render Cache > User
+3310|Project Settings, Master Settings: scegli una risoluzione proxy più piccola.
+3311|Nel Media Pool seleziona le clip, clic destro, Generate Proxy Media.
+3312|Passa la riproduzione ai proxy, poi torna agli originali.
+3313|Attiva Playback > Render Cache > Smart e osserva la linea colorata sopra la timeline.
+3314|Controlla fuoco e colore solo sugli originali.
+3315|Cancella i file di cache dei progetti finiti per liberare spazio.
+3316|Crea i proxy di cinque clip #K. Riproducile con e senza proxy e annota la differenza di fluidità e di nitidezza. Aggiungi noise o blur a una clip e guarda la cache al lavoro.
+3317|<1>Finito quando:</1> sai dire quale dei due strumenti risolve quale problema.
+3318|Quando aiutano i proxy?
+3319|Quando aiuta la cache?
+3320|Su quali file giudichi la nitidezza?
+3321|Riproduzione fluida
+3322|Proxy
+3323|Copia piccola
+3324|File pesanti
+3325|Cache
+3326|Render salvato
+3327|Effetti pesanti
+3328|Prima dell'export
+3329|Usa gli originali
+3330|Schema: due aiuti diversi
+3331|I proxy sostituiscono i file sorgente, la cache conserva gli effetti calcolati
+3332|originale
+3333|proxy
+3334|calcolato dal vivo
+3335|in cache
+3336|Strumento: proxy, cache o nessuno dei due?
+3337|Che cosa proveresti per primo?
+3338|<1># / #:</1> le clip #K vanno a scatti anche senza effetti.
+3339|Render cache
+3340|Nessuno dei due
+3341|Un proxy è…
+3342|<1>Sintomo:</1> la riproduzione va a scatti con file #K.
+3343|<1># / #:</1> la riproduzione è fluida finché non aggiungi un effetto pesante a una clip.
+3344|<1>No, è «Proxy».</1> Sono i file stessi a essere pesanti da decodificare.
+3345|<1># / #:</1> il file esportato è più scuro di quanto ti aspettavi.
+3346|<1>No, è «Render cache».</1> La parte lenta è l'effetto.
+3347|<1># / #:</1> un vecchio portatile non riesce a riprodurre i file della tua camera.
+3348|<1>Giusto.</1> Questo non è un problema di velocità di riproduzione.
+3349|<1>No, è «Proxy».</1> Una copia più piccola è più facile da decodificare.
+3350|<1>No, è «Nessuno dei due».</1> Questo non è un problema di velocità di riproduzione.
+3351|<1>Giusto.</1> Sono i file stessi a essere pesanti da decodificare.
+3352|<1>Giusto.</1> Una copia più piccola è più facile da decodificare.
+3353|<1>Giusto.</1> La parte lenta è l'effetto.
+3354|una copia più leggera usata per montare.
+3355|La render cache conserva…
+3356|gli effetti calcolati.
+3357|Smart cache significa…
+3358|Resolve sceglie che cosa mettere in cache.
+3359|Il computer non riesce a decodificarli abbastanza in fretta.
+3360|Genera i proxy media.
+3361|<1>Sintomo:</1> il progetto si apre su un altro computer con i media offline.
+3362|È stato copiato solo il .drp.
+3363|Usa un project archive (.dra).
+3364|<1>Sintomo:</1> l'export mostra blocchi nel cielo scuro.
+3365|Troppo poco bitrate per un'immagine difficile.
+3366|Alza il bitrate e confronta di nuovo.
+3367|<1>Sintomo:</1> il file si riproduce in un programma e non in un altro.
+3368|Il container è supportato ma un codec al suo interno no, o viceversa.
+3369|Usa MP# con H.# e AAC.
+3370|Giorno #: Project Archive
+3371|Un file di progetto non contiene i tuoi video. Oggi impari i due modi di salvarlo fuori da Resolve, e quale dei due sopravvive allo spostamento su un altro computer.
+3372|Il solo file di progetto
+3373|L'esportazione di un progetto scrive “un file autonomo con suffisso .drp”.
+3374|“Export Project” lascia fuori LUT e still. “Export Project With Stills and LUTs” li include.
+3375|<1>In parole semplici:</1> Un .drp contiene le tue decisioni: tagli, colore, impostazioni audio. È piccolo perché i file video restano dov'erano. Aperto su un altro computer senza quei file, le clip sono offline.
+3376|L'archivio porta con sé i media
+3377|“Un archivio è un progetto autonomo che include tutti i suoi media.”
+3378|“L'archivio che ne risulta è una directory con estensione .dra.”
+3379|<1>In parole semplici:</1> Un .dra è una cartella che contiene il progetto e una copia di ogni file che usa, anche se provengono da dischi diversi. È grande, ed è la cosa da conservare quando un progetto è finito.
+3380|Prima controlla lo spazio
+3381|“scegli un volume abbastanza grande da contenere tutti i media del progetto.”
+3382|<1>In parole semplici:</1> L'archivio è grande quanto tutto il materiale messo insieme. Guarda la dimensione della tua cartella dei media prima di iniziare.
+3383|Un backup che non hai ripristinato è solo una speranza
+3384|Per ripristinare, fai clic destro nel Project Manager e scegli Restore, poi seleziona la cartella .dra, oppure trascina la cartella nel Project Manager.
+3385|<1>In parole semplici:</1> Ripristinalo una volta, in una cartella diversa, e riproducilo. Così sai che funziona.
+3386|Esporta solo il progetto
+3387|Project Manager, clic destro, Export Project
+3388|Archivia con i media
+3389|Project Manager, clic destro sul progetto, Archive
+3390|Riporta indietro un archivio
+3391|Project Manager, clic destro, Restore
+3392|Chiudi il progetto e apri il Project Manager.
+3393|Clic destro sul progetto, Archive, scegli un disco con abbastanza spazio.
+3394|Nella finestra lascia fuori proxy e cache, poi conferma.
+3395|Ripristinalo con un nome nuovo e riproduci la timeline.
+3396|Archivia su un disco diverso da quello degli originali.
+3397|Dagli un nome con la data e la versione.
+3398|Esporta un .drp e crea un .dra del progetto della settimana #. Confronta le dimensioni. Ripristina l'archivio e controlla che nessuna clip sia offline.
+3399|<1>Finito quando:</1> il progetto ripristinato si riproduce con tutte le clip presenti.
+3400|Quale dei due contiene i media?
+3401|Perché l'archivio è grande?
+3402|Come dimostri che un backup funziona?
+3403|Salvare un progetto
+3404|Solo decisioni
+3405|Servono i media
+3406|Grande
+3407|Trasportabile
+3408|Provalo
+3409|Schema: che cosa viaggia con ciascuno
+3410|Il drp contiene solo il progetto, il dra contiene progetto e media
+3411|progetto
+3412|tutti i media
+3413|Strumento: .drp o .dra?
+3414|Quale ti serve?
+3415|<1># / #:</1> mandare il tuo montaggio a qualcuno che ha già gli stessi file video.
+3416|Il .drp contiene…
+3417|<1># / #:</1> spostare un progetto finito su un altro computer che non ha nulla.
+3418|<1>No, è «.drp».</1> Gli servono solo le decisioni.
+3419|<1># / #:</1> una rapida copia di sicurezza del montaggio di oggi.
+3420|<1>No, è «.dra».</1> Devono viaggiare anche i media.
+3421|<1># / #:</1> conservazione a lungo termine di un progetto consegnato.
+3422|<1>Giusto.</1> Piccolo e veloce.
+3423|<1>Giusto.</1> Tutto in un unico posto.
+3424|<1>Giusto.</1> Gli servono solo le decisioni.
+3425|<1>No, è «.drp».</1> Piccolo e veloce.
+3426|<1>No, è «.dra».</1> Tutto in un unico posto.
+3427|<1>Giusto.</1> Devono viaggiare anche i media.
+3428|il progetto, non i media.
+3429|Il .dra contiene…
+3430|progetto e media.
+3431|Come si prova un backup?
+3432|Ripristinalo e riproducilo.
+3433|Giorno #: codec e container
+3434|“Esporta un MP#” mescola due cose diverse. Oggi separi la scatola dalla compressione che c'è dentro.
+3435|Il container è la scatola
+3436|“Un media container è un formato di file che racchiude uno o più stream multimediali (come audio o video) insieme ai metadati, permettendo di conservarli e riprodurli insieme.”
+3437|Documentazione tecnica
+3438|<1>In parole semplici:</1> MP# e MOV sono container. Contengono uno stream video, uno stream audio e informazioni su di essi. L'estensione del file ti dice la scatola, non che cosa c'è dentro.
+3439|Il codec è il modo in cui il contenuto è impacchettato
+3440|“Il formato dei file audio e video è definito da più componenti, tra cui i codec audio e/o video usati, il formato del media container (o tipo di file) e, facoltativamente, altri elementi come i codec dei sottotitoli o i metadati.”
+3441|<1>In parole semplici:</1> Un codec codifica l'immagine o il suono per renderli più piccoli, e li decodifica per mostrarli. H.# è un codec video, AAC un codec audio. La stessa scatola può contenere codec diversi, ed è per questo che due file MP# possono comportarsi in modo diverso.
+3442|La maggior parte dei codec video perde informazioni
+3443|“La maggior parte dei codec video è lossy, nel senso che il video decodificato non corrisponde esattamente alla sorgente.”
+3444|“Quindi è sempre un compromesso tra dimensione e qualità.”
+3445|<1>In parole semplici:</1> Ogni export con un codec lossy butta via un po'. Quindi conserva gli originali della camera e il tuo archivio, ed esporta il file piccolo da quelli, mai da un export precedente. <2>Limite Rec.# #-bit</2>: esportare con una bit depth superiore non aggiunge dettaglio che la camera non ha mai registrato.
+3446|Quale scatola usare
+3447|“MP# oggi è un container diffuso, perché supporta diversi dei codec più usati ed è ampiamente supportato.”
+3448|QuickTime (MOV) è stato creato da Apple e sul web non è più molto usato.
+3449|<1>In parole semplici:</1> Per condividere: MP# con H.# e AAC. Tieni il MOV per quando lo chiede un programma o una persona.
+3450|Scegli scatola e codec
+3451|Deliver page, Render Settings: Format e Codec
+3452|Apri la Deliver page.
+3453|Guarda Format (il container) e Codec (video), poi la scheda audio.
+3454|Cambia il formato e guarda quali codec vengono offerti.
+3455|Annota container, codec e bitrate di ogni file che consegni.
+3456|Il codec usato nei file della tua camera: controlla le proprietà del file, qui non è stato letto in una fonte.
+3457|Quali codec offre la versione gratuita sul tuo computer: controlla l'elenco nella Deliver page.
+3458|Guarda le proprietà di un file della camera e di un file esportato. Scrivi per ciascuno: container, codec video, codec audio, dimensione.
+3459|<1>Finito quando:</1> sai spiegare perché “MP#” da solo non descrive un file.
+3460|Che cos'è un container?
+3461|Che cos'è un codec?
+3462|Perché non esportare da un export?
+3463|Un file video
+3464|Container
+3465|MOV
+3466|Codec video
+3467|Lossy
+3468|Codec audio
+3469|AAC
+3470|Informazioni
+3471|Schema: gli stream dentro una scatola
+3472|Un container con video, audio e metadati
+3473|Container: MP#
+3474|Stream video, impacchettato da H.#
+3475|Stream audio, impacchettato da AAC
+3476|Metadati e sottotitoli
+3477|Strumento: scatola o codec?
+3478|Che cos'è?
+3479|<1># / #:</1> MP#
+3480|MP# è…
+3481|<1># / #:</1> H.#
+3482|<1>No, è «Container».</1> Una scatola che contiene stream.
+3483|<1># / #:</1> AAC
+3484|<1>No, è «Codec video».</1> Un modo di comprimere l'immagine.
+3485|<1># / #:</1> MOV
+3486|<1>Giusto.</1> Un modo di comprimere il suono.
+3487|<1>No, è «Container».</1> La scatola di Apple.
+3488|<1>No, è «Codec audio».</1> Un modo di comprimere il suono.
+3489|<1>Giusto.</1> Una scatola che contiene stream.
+3490|<1>Giusto.</1> La scatola di Apple.
+3491|<1>Giusto.</1> Un modo di comprimere l'immagine.
+3492|un container.
+3493|H.# è…
+3494|un codec video.
+3495|Lossy significa…
+3496|che alcune informazioni vengono buttate via.
+3497|Giorno #: preset di export
+3498|Sai che cosa entra nel file. Oggi salvi le tue scelte come preset, così ogni consegna parte corretta.
+3499|Che cos'è un preset
+3500|“DaVinci Resolve configura i Render Settings per produrre un file conforme ai requisiti della destinazione”
+3501|La Deliver page gestisce tutto, “dai proxy a bassa risoluzione per il montaggio ai file master di massima qualità”.
+3502|<1>In parole semplici:</1> Un preset è un insieme salvato di impostazioni di export. Ne esistono di pronti per le destinazioni più comuni. Il tuo preset fa risparmiare tempo ed evita di dimenticare un'impostazione a mezzanotte.
+3503|Che cosa chiede una piattaforma
+3504|Per i caricamenti YouTube consiglia MP# con H.#, audio AAC-LC o Opus a # kHz, e il frame rate con cui hai registrato.
+3505|Per il #p in gamma standard a #, # o # frame al secondo suggerisce circa # Mbps; a #, # o # circa # Mbps.
+3506|<1>In parole semplici:</1> Queste sono cifre per il caricamento: la piattaforma comprime di nuovo. Per il tuo master usa di più. Mantieni i # frame al secondo: cambiare il frame rate in export rende il movimento irregolare.
+3507|Master e copia
+3508|“Bitrate più alti portano inevitabilmente a file di output più grandi”
+3509|<1>In parole semplici:</1> Consegna due file: un master di alta qualità da conservare e una copia più leggera da inviare. Vengono dalla stessa timeline con due preset.
+3510|Parti da un preset pronto
+3511|Deliver page, scegli un preset in cima ai Render Settings
+3512|Conserva il tuo
+3513|Creare un Custom Preset (Beginner's Guide, lezione #)
+3514|Deliver page: scegli un preset pronto o Custom.
+3515|Imposta MP#, H.#, risoluzione, # frame al secondo, bitrate; audio AAC.
+3516|Salva le impostazioni come nuovo preset dal menu dei Render Settings.
+3517|Add to Render Queue, poi renderizza.
+3518|Metti la data e la versione nel nome del file.
+3519|Guarda il file esportato dall'inizio alla fine.
+3520|La voce di menu esatta che salva un preset: non letta.
+3521|Crea due preset, “master” e “send”. Esporta il video della settimana # con entrambi e confronta le dimensioni.
+3522|<1>Finito quando:</1> sai esportare l'uno o l'altro in due clic.
+3523|Perché due preset?
+3524|Quale bitrate per un caricamento #p#?
+3525|Perché mantenere il frame rate?
+3526|Master
+3527|Bitrate alto
+3528|Invio
+3529|Circa # Mb/s a #p#
+3530|Entrambi
+3531|Schema: una timeline, due file
+3532|La stessa timeline dà un master e una copia da inviare
+3533|Timeline finita
+3534|Preset “master”: file grande da conservare
+3535|Preset “send”: file piccolo da condividere
+3536|Guardali entrambi dall'inizio alla fine
+3537|Strumento: controllo di dimensione e bitrate
+3538|# x #
+3539|Bitrate video (Mb/s)
+3540|Durata (secondi)
+3541|Circa # MB
+3542|Solo video: bitrate per durata, diviso #.
+3543|Cifra di YouTube per il caricamento in questo formato: <1>circa # Mb/s</1>. Ci sei vicino.
+3544|Un preset è…
+3545|Cifra di YouTube per il caricamento in questo formato: <1>circa # Mb/s</1>. Sei molto sopra: un file più grande per un guadagno poco visibile in caricamento.
+3546|Circa # GB
+3547|Cifra di YouTube per il caricamento in questo formato: <1>circa # Mb/s</1>. Sei molto sotto: aspettati una perdita visibile.
+3548|impostazioni di export salvate.
+3549|Dimensione del file dal bitrate?
+3550|Bitrate × secondi ÷ #, in MB.
+3551|Cifra per il caricamento #p#?
+3552|Circa # Mbps.
+3553|Giorno #: confrontare due export
+3554|Il file piccolo è abbastanza buono? Oggi rispondi guardando bene invece di tirare a indovinare.
+3555|Dimensione contro qualità
+3556|“La qualità in genere migliora con bitrate più alti”
+3557|<1>In parole semplici:</1> Il bitrate è quanti dati può usare ogni secondo. Più dati, meno approssimazioni. Oltre un certo punto non vedi più la differenza e continua a crescere solo la dimensione.
+3558|Alcune immagini sono più difficili
+3559|“più movimento c'è in un video, più grande sarà in genere il file di output.”
+3560|“Più variabilità, come il noise, c'è nell'immagine, più complesso è il processo di compressione”
+3561|<1>In parole semplici:</1> Un volto fermo su un muro liscio si comprime bene. Foglie al vento, acqua, grana di una scena buia no. Giudica il momento più difficile del tuo video, non il più facile.
+3562|Dove guardare
+3563|La compressione lossy produce artefatti e altre forme di degrado, a seconda del codec e di quanta compressione viene applicata.
+3564|<1>In parole semplici:</1> Guarda le sfumature morbide (cielo, muri), le zone scure, le texture fini e il movimento veloce. Guarda al #%, un pixel del file su un pixel dello schermo, e metti in pausa sullo stesso frame nei due file.
+3565|Imposta il bitrate video
+3566|Deliver page, impostazioni video, limite di qualità o bitrate
+3567|Esporta gli stessi # secondi a circa # Mb/s e a circa # Mb/s.
+3568|Importali entrambi in una nuova timeline, uno sopra l'altro.
+3569|Imposta il viewer al #%.
+3570|Spegni e riaccendi la traccia superiore sullo stesso frame.
+3571|Scegli un pezzo di prova che contenga movimento e una zona scura.
+3572|Confronta anche sul telefono, dove guarderà la maggior parte delle persone.
+3573|Il nome esatto del controllo del bitrate nella tua versione: non letto.
+3574|Fai i due export, confrontali al #% e fai uno screenshot dello stesso frame da ciascuno. Scrivi quali differenze vedi e quale bitrate useresti.
+3575|<1>Finito quando:</1> sai indicare un punto concreto dell'immagine in cui i due differiscono, oppure dichiarare che non lo vedi.
+3576|Che tipo di immagine richiede più bitrate?
+3577|Perché confrontare lo stesso frame?
+3578|Quando è inutile più bitrate?
+3579|Confrontare gli export
+3580|Stesso pezzo
+3581|Due bitrate
+3582|Stesso frame
+3583|Sfumature
+3584|Scuri
+3585|Movimento
+3586|Decidi
+3587|Schema: la prova
+3588|Esporta due volte, sovrapponi, zooma, alterna
+3589|Esporta basso e alto
+3590|Sovrapponili su due tracce
+3591|Guarda al #%
+3592|Accendi e spegni la traccia superiore
+3593|Strumento: illustrazione della compressione
+3594|Bitrate (illustrativo, da # basso a # alto)
+3595|Compresso
+3596|Blocchi marcati: dettaglio e sfumature morbide sono spariti.
+3597|Solo illustrativo: si fa la media a blocchi e si arrotondano i livelli. I codec reali sono molto più raffinati.
+3598|Un bitrate più alto dà…
+3599|Nessuna differenza visibile in questa immagine.
+3600|Nelle zone uniformi compaiono blocchi e scalini.
+3601|La grana fine comincia a sparire.
+3602|qualità migliore e un file più grande.
+3603|Difficili da comprimere…
+3604|movimento e noise.
+3605|Si confronta a…
+3606|#%, stesso frame.
+3607|Giorno #: video completo di un minuto
+3608|Finisci il video di un minuto
+3609|Loudness, due export, guardali entrambi
+3610|Archivia, ripristina, scrivi le dieci righe
+3611|Giorno # della settimana # e fine del mese #. Un minuto completo: montaggio, B-roll, voce pulita, colore uniformato, titoli, sottotitoli e un archivio sicuro.
+3612|Tutto in un unico posto
+3613|<1>In parole semplici:</1> La consegna non è solo il video. È il video, l'archivio che permette di ricostruirlo e una nota che dice come è stato fatto.
+3614|Ordine di finitura
+3615|<1>In parole semplici:</1> Blocca il montaggio, pulisci l'audio, bilancia e uniforma il colore, aggiungi i testi, misura la loudness, esporta, guarda, archivia. Ogni passo presuppone che i precedenti siano finiti.
+3616|Guardalo come un estraneo
+3617|<1>In parole semplici:</1> L'export è un file nuovo e può avere difetti che la timeline non aveva. Guardalo una volta al computer e una volta al telefono, senza fermarti.
+3618|Deliver page con il tuo preset
+3619|Project Manager, clic destro, Archive
+3620|Monta circa un minuto su un solo argomento, con B-roll.
+3621|Pulisci e livella la voce; misura la loudness.
+3622|Bilancia e uniforma ogni inquadratura.
+3623|Titolo e sottotitoli.
+3624|Esporta master e copia da inviare, guardali entrambi, archivia.
+3625|Lascia riposare il montaggio finito una notte prima dell'ultima visione.
+3626|Consegna la copia da inviare, gli screenshot di parade e loudness, l'elenco dei file nel tuo archivio e dieci righe: che cosa hai scelto e perché. Darò il voto come concordato: montaggio, audio, colore, testo e file.
+3627|<1>Finito quando:</1> un minuto che si riproduce senza difetti e un archivio che hai ripristinato una volta.
+3628|Che cosa hai fatto per primo e perché?
+3629|Di quale scelta sei meno sicuro?
+3630|Che cosa si romperebbe se perdessi gli originali?
+3631|Un minuto
+3632|Colore uniformato
+3633|Voce pulita
+3634|Testo
+3635|Copia
+3636|Montaggio, audio, colore, testo, export, archivio
+3637|# Pulisci e livella la voce
+3638|# Titolo e sottotitoli
+3639|# Loudness, export, visione
+3640|# Archivia e ripristina una volta
+3641|Circa un minuto, montaggio bloccato
+3642|Ogni jump coperto o voluto
+3643|Voce pulita, integrated loudness vicina a -# LUFS, picchi sotto -# dBTP
+3644|Inquadrature bilanciate e uniformate
+3645|Titolo e sottotitoli leggibili e a tempo
+3646|Master e copia da inviare esportati e guardati
+3647|Archivio creato e ripristinato una volta
+3648|Quali due file esportare?
+3649|Un minuto, montaggio bloccato
+3650|Voce, colore e testi finiti
+3651|Master e copia da inviare guardati
+3652|Archivio ripristinato una volta
+3653|Dieci righe scritte
+3654|Un master e una copia da inviare.
+3655|Che cosa va nell'archivio?
+3656|Progetto e media.
+3657|Ultimo passo prima di inviare?
+3658|Guardare il file esportato.

@@ -338,7 +338,7 @@
 1814|Cut, suono, balance, look, export
 1815|# Blocca il montaggio
 1816|# Suono e room tone
-1817|# Balance e match
+1817|# Bilancia e uniforma
 1818|# Un solo look su ogni inquadratura
 1819|# Esporta, guarda, archivia
 1820|Strumento: check finale del mese #

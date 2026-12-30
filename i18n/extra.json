@@ -1,11 +1,13 @@
 {
-"Saved to your private space":"Salvato nel tuo spazio privato",
-"Online save failed: download a backup":"Salvataggio online non riuscito: scarica un backup",
-"Synced":"Sincronizzato",
-"Sync unavailable: download a backup":"Sincronizzazione non disponibile: scarica un backup",
-"Sync is slow: changes stay on this device":"Sincronizzazione lenta: le modifiche restano su questo dispositivo",
-"This browser is not saving: download a backup":"Questo browser non sta salvando: scarica un backup",
-"Backup saved.":"Backup salvato.",
-"Saved and included in the backup.":"Salvato e incluso nel backup.",
-"The backup holds your ticks, assignment status, notes and checklists. Progress is saved to your private space; download a backup now and then, and use it to move to another device.":"Il backup contiene spunte, stato delle consegne, appunti e checklist. I progressi sono salvati nel tuo spazio privato; scarica ogni tanto un backup e usalo per passare a un altro dispositivo."
+ "Saved to your private space": "Salvato nel tuo spazio privato",
+ "Online save failed: download a backup": "Salvataggio online non riuscito: scarica un backup",
+ "Synced": "Sincronizzato",
+ "Sync unavailable: download a backup": "Sincronizzazione non disponibile: scarica un backup",
+ "Sync is slow: changes stay on this device": "Sincronizzazione lenta: le modifiche restano su questo dispositivo",
+ "This browser is not saving: download a backup": "Questo browser non sta salvando: scarica un backup",
+ "Backup saved.": "Backup salvato.",
+ "Saved and included in the backup.": "Salvato e incluso nel backup.",
+ "The backup holds your ticks, assignment status, notes and checklists. Progress is saved to your private space; download a backup now and then, and use it to move to another device.": "Il backup contiene spunte, stato delle consegne, appunti e checklist. I progressi sono salvati nel tuo spazio privato; scarica ogni tanto un backup e usalo per passare a un altro dispositivo.",
+ "First assembly, #-# s.": "Primo assembly, #-# s.",
+ "finishing, sound design, delivery, capstone": "finitura, sound design, consegna, progetto finale"
 }

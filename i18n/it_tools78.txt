@@ -1,0 +1,11 @@
+3689|Giorno #: esploratore di frequenze
+3690|Giorno #: equalizzatore a una banda
+3691|Giorno #: laboratorio high-pass
+3692|Giorno #: soglia e danno
+3693|Giorno #: laboratorio dell'integrated loudness
+3694|Giorno #: proxy, cache o nessuno dei due?
+3695|Giorno #: .drp o .dra?
+3696|Giorno #: scatola o codec?
+3697|Giorno #: controllo di dimensione e bitrate
+3698|Giorno #: illustrazione della compressione
+3699|<1># di #</1> · Il mese # è pronto da inviare per la valutazione.

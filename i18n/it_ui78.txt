@@ -1,0 +1,30 @@
+3659|EQ, noise reduction, loudness
+3660|livello della voce e registrazione separata
+3661|proxy, archivio, preset di export
+3662|tutto dei mesi # e #
+3663|Settimana # · Pulizia della voce, prima e dopo
+3664|Frequenze e livelli a orecchio.
+3665|Equalizzatore: scorri e taglia.
+3666|Filtro high-pass contro il rumble.
+3667|Noise reduction in due modalità.
+3668|Misura la loudness di un vecchio video.
+3669|Settimana # · Video completo di un minuto
+3670|Proxy e render cache.
+3671|Esporta il .drp e archivia il .dra, ripristinalo.
+3672|Leggi container e codec dei tuoi file.
+3673|Crea un preset master e uno di invio.
+3674|Confronta due bitrate al #%.
+3675|<1>Obiettivo della settimana:</1> Rendere una voce chiara e uniforme<2/><3>Strumenti:</3> EQ della clip, filtro high-pass, Fairlight FX Noise Reduction, Loudness meter<4/><5>Pratica:</5> Registra vicino a un ventilatore e pulisci la voce<6/><7>Consegna:</7> Voce: prima e dopo
+3676|Frequenze e livelli
+3677|Equalizer
+3678|Filtro high-pass e rumble
+3679|Loudness in LUFS
+3680|<1>Consegna:</1> Voce: prima e dopo
+3681|<1>Obiettivo della settimana:</1> Gestire girato pesante e archiviare in sicurezza<2/><3>Strumenti:</3> Proxy Media, render cache, Project Archive (.dra), preset della Deliver<4/><5>Pratica:</5> Esporta a due bitrate e confronta al #%<6/><7>Consegna:</7> Video completo di un minuto
+3682|Proxy e cache
+3683|Project Archive
+3684|Codec e container
+3685|Preset di export
+3686|Confrontare due export
+3687|<1>Consegna:</1> Video completo di un minuto
+3688|Voce: prima e dopo

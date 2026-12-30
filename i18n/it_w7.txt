@@ -1,0 +1,387 @@
+2889|Giorno #: frequenze e livelli
+2890|Pulizia della voce, prima e dopo
+2891|(pulizia della voce, prima e dopo)
+2892|<1>Prerequisiti:</1> settimana # finita. Cuffie, un ventilatore o un altro rumore costante.
+2893|L'udito umano copre circa da # Hz a # kHz.
+2894|Un filtro high-pass abbassa ciò che sta sotto la sua frequenza di taglio.
+2895|La noise reduction sottrae dal suono una stima del rumore.
+2896|La loudness si misura in LUFS; il target broadcast è -#.
+2897|Una registrazione che ha raggiunto # dBFS è tagliata di netto e questi strumenti non possono ricostruirla.
+2898|Una registrazione molto rumorosa non si può pulire senza danneggiare la voce.
+2899|UNVERIFIED · domanda: un limite misurato per la noise reduction
+2900|Spingi la noise reduction decisamente troppo, ascolta il danno, poi trova il punto in cui comincia.
+2901|Per sei settimane hai regolato i livelli. Questa settimana impari che cosa c'è dentro un suono, così da poterne cambiare una parte e lasciare il resto.
+2902|Il suono è fatto di frequenze
+2903|“l'orecchio umano è sensibile a frequenze sonore che vanno da # Hz a # Hz (# kHz)”
+2904|“Le frequenze audio si misurano in Hertz (Hz) o in migliaia di Hertz, cioè kiloHertz (kHz).”
+2905|<1>In parole semplici:</1> Una frequenza è quante volte al secondo vibra l'aria. Poche vibrazioni suonano gravi, molte suonano acute. Una voce è una miscela di molte frequenze insieme, ed è per questo che due persone che dicono la stessa parola suonano diverse.
+2906|Dove vive una voce
+2907|Fondamentali: uomini circa da # a # Hz, donne circa da # a # Hz.
+2908|La chiarezza dipende circa da # a # Hz, l'intelligibilità circa da # a # kHz.
+2909|<1>In parole semplici:</1> La fondamentale è l'altezza di base della voce. Le consonanti, che ti permettono di distinguere “bat” da “pat”, stanno molto più in alto. Per questo una voce può essere forte e comunque difficile da capire.
+2910|Il livello è un'altra cosa
+2911|<1>In parole semplici:</1> La frequenza dice quale altezza, il livello dice quanto forte. Nell'audio digitale # è il soffitto: tutto ciò che lo raggiunge viene tagliato di netto e distorce. Per questo i meter contano all'indietro, con il segno meno.
+2912|Controlla il livello
+2913|Meter audio nel Mixer
+2914|Apri la Fairlight page.
+2915|Riproduci una clip vocale e guarda i meter della traccia e dell'uscita principale.
+2916|Ascolta con le cuffie e poi con l'altoparlante del telefono: annota che cosa sparisce.
+2917|Ascolta sempre in cuffia quando pulisci una voce.
+2918|Imposta una volta un volume di ascolto comodo e non cambiarlo mentre giudichi.
+2919|Usa lo strumento qui sotto per ascoltare cinque frequenze. Poi registrati mentre dici una frase vicino al microfono e una da due metri. Descrivi a parole la differenza: quale rimbomba, quale è sottile, quale è chiara?
+2920|<1>Finito quando:</1> sai collocare un problema che senti (rimbombo, fruscio, rumble) in una zona di frequenze.
+2921|Qual è la gamma dell'udito umano?
+2922|Quale zona aiuta a capire le parole?
+2923|Che cosa succede sopra # dBFS?
+2924|Frequenza
+2925|Altezza
+2926|Hz
+2927|Da # Hz a # kHz
+2928|Fondamentale in basso
+2929|Consonanti in alto
+2930|dBFS
+2931|# è il soffitto
+2932|Schema: la gamma dell'udito in cinque bande
+2933|Cinque bande di frequenza dal grave all'acuto
+2934|Da # a # Hz: low bass
+2935|Da # a # Hz: upper bass, lower mids
+2936|Da # Hz a # kHz: midrange
+2937|Da # a # kHz: upper mids
+2938|Da # a # kHz: treble
+2939|Strumento: esploratore di frequenze
+2940|# Hz
+2941|Upper bass e lower mids
+2942|(da # a # Hz): la fondamentale della maggior parte delle voci parlate, e anche il rimbombo della stanza.
+2943|Riproduci un tono breve
+2944|Prima abbassa il volume. I piccoli altoparlanti dei telefoni non riproducono i toni più gravi.
+2945|Gamma udibile?
+2946|<1>Sintomo:</1> la voce suona acquosa o robotica.
+2947|# kHz
+2948|Treble
+2949|(da # a # Hz): aria, fruscio e sibilanti.
+2950|Midrange
+2951|(da # a # Hz): gran parte di ciò che riconosciamo come parlato.
+2952|Low bass
+2953|(da # a # Hz): rumble, traffico, rumori di maneggiamento.
+2954|Upper mids
+2955|(da # a # Hz): taglio e presenza delle consonanti.
+2956|Da # Hz a # kHz.
+2957|Zona dell'intelligibilità?
+2958|Circa da # a # kHz.
+2959|Livello digitale massimo?
+2960|# dBFS.
+2961|La noise reduction è troppo forte.
+2962|Abbassala e lascia un po' di rumore.
+2963|<1>Sintomo:</1> la voce suona sottile.
+2964|La frequenza di taglio dell'high-pass è troppo alta.
+2965|Abbassa il taglio finché torna il corpo della voce.
+2966|<1>Sintomo:</1> sotto la voce resta un tono grave costante.
+2967|Ronzio di rete.
+2968|Usa il De-Hummer impostato a # Hz.
+2969|<1>Sintomo:</1> il tuo video è molto più basso degli altri anche se i picchi sono alti.
+2970|La loudness è bassa: picchi e loudness sono misure diverse.
+2971|Misura l'integrated loudness e regola il livello.
+2972|Giorno #: Equalizer
+2973|Ieri hai imparato le zone. Oggi rendi una zona più forte o più debole con un equalizzatore.
+2974|Che cos'è un equalizzatore
+2975|“Il mixer della Fairlight page include un equalizzatore parametrico a sei bande su ogni traccia,”
+2976|<1>In parole semplici:</1> Un equalizzatore (EQ) è un insieme di controlli di volume, ciascuno per una zona di frequenze. “Parametrico” significa che per ogni banda scegli dove agisce, quanto è larga e di quanto cambia.
+2977|Taglia prima di aumentare
+2978|La regola pratica della guida è “tagliare stretto e aumentare largo”, con variazioni di circa # a # dB.
+2979|<1>In parole semplici:</1> Per togliere qualcosa di brutto usa una banda sottile e porta via solo quello. Per aggiungere qualcosa di piacevole usa una banda larga e dolce. Grandi aumenti alzano il rumore insieme alla voce e possono arrivare al soffitto.
+2980|Il centro è delicato
+2981|“Fai attenzione quando tagli o aumenti in questa gamma, perché è molto facile perdere o impastare caratteristiche sottili.”
+2982|<1>In parole semplici:</1> La midrange porta gran parte della voce. Un piccolo cambiamento lì si sente molto. Muovi poco, poi spegni e riaccendi l'EQ per confrontare allo stesso volume.
+2983|Equalizza un'intera traccia
+2984|L'equalizzatore della traccia nel mixer di Fairlight
+2985|Nella Fairlight page, fai doppio clic sull'area EQ in cima alla striscia della traccia voce.
+2986|Attiva una banda. Aumentala di molto e falla scorrere finché il problema suona al peggio.
+2987|Trasforma quell'aumento in un piccolo taglio nello stesso punto.
+2988|Spegni e riaccendi l'EQ.
+2989|Sistema prima il problema peggiore, poi fermati.
+2990|Se non senti differenza, lascia la banda spenta.
+2991|L'equalizzatore della clip nell'Inspector: la sua posizione non è stata letta in un manuale.
+2992|Prendi una clip vocale. Trova scorrendo una zona rimbombante o aspra e riducila di circa # dB. Salva un export prima e uno dopo.
+2993|<1>Finito quando:</1> sai descrivere che cosa ha tolto il taglio.
+2994|Che cosa significa parametrico?
+2995|Stretto o largo per un taglio?
+2996|Perché confrontare con l'EQ spento?
+2997|Equalizzatore
+2998|Banda
+2999|Quanto larga
+3000|Di quanto
+3001|Metodo
+3002|Taglia stretto
+3003|Aumenta largo
+3004|Piccoli passi
+3005|Spento e acceso
+3006|Schema: trovare un problema
+3007|Aumenta, scorri, taglia, confronta
+3008|# Aumenta molto una banda
+3009|# Scorri finché suona al peggio
+3010|# Trasforma l'aumento in un piccolo taglio
+3011|# Spegni e riaccendi per confrontare
+3012|Strumento: equalizzatore a una banda
+3013|Posizione della banda
+3014|Gain (dB)
+3015|Strettezza (Q)
+3016|Una banda di equalizzazione a campana
+3017|Centro: <1># Hz</1>. Aumento: questa zona diventa più forte. Larga: si muove insieme una zona ampia.
+3018|Curva semplificata di una singola banda a campana, non la risposta esatta dell'equalizzatore di Resolve.
+3019|EQ sta per…
+3020|Centro: <1># Hz</1>. Aumento: questa zona diventa più forte. Stretta: viene toccata solo una fetta sottile.
+3021|Centro: <1># Hz</1>. Taglio: questa zona diventa più debole. Stretta: viene toccata solo una fetta sottile.
+3022|Centro: <1># Hz</1>. Taglio: questa zona diventa più debole. Larga: si muove insieme una zona ampia.
+3023|Centro: <1># Hz</1>. Piatta: non cambia nulla. Larga: si muove insieme una zona ampia.
+3024|Centro: <1># kHz</1>. Piatta: non cambia nulla. Larga: si muove insieme una zona ampia.
+3025|Centro: <1># kHz</1>. Taglio: questa zona diventa più debole. Larga: si muove insieme una zona ampia.
+3026|Centro: <1># kHz</1>. Aumento: questa zona diventa più forte. Larga: si muove insieme una zona ampia.
+3027|Centro: <1># kHz</1>. Aumento: questa zona diventa più forte. Stretta: viene toccata solo una fetta sottile.
+3028|Centro: <1># kHz</1>. Taglio: questa zona diventa più debole. Stretta: viene toccata solo una fetta sottile.
+3029|Centro: <1># Hz</1>. Piatta: non cambia nulla. Stretta: viene toccata solo una fetta sottile.
+3030|Centro: <1># kHz</1>. Piatta: non cambia nulla. Stretta: viene toccata solo una fetta sottile.
+3031|Centro: <1># Hz</1>. Aumento: questa zona diventa più forte.
+3032|equalizzatore, volume per frequenza.
+3033|Bande su una traccia Fairlight?
+3034|Sei.
+3035|Taglia…
+3036|stretto.
+3037|Giorno #: filtro high-pass e rumble
+3038|Alcuni rumori stanno sotto la voce: traffico, colpi sul tavolo, vento, un frigorifero. Un solo filtro ne toglie gran parte.
+3039|Che cosa fa un filtro high-pass
+3040|“I filtri hi-pass impostano una frequenza di taglio; tutto ciò che sta sopra può passare, tutto ciò che sta sotto viene tagliato o ridotto.”
+3041|<1>In parole semplici:</1> Il nome dice che cosa passa: le alte. Il confine lo scegli tu. La riduzione cresce gradualmente sotto di esso, quindi è una pendenza e non un muro.
+3042|Perché aiuta una voce
+3043|“Un filtro low cut fa meraviglie nel ridurre il rumble e il rumore del vento.”
+3044|Nel suo esempio la guida attenua i bassi sotto i # Hz, perché è improbabile che una voce abbia contenuto utile sotto quel punto, a meno che sia molto profonda.
+3045|<1>In parole semplici:</1> Sotto la voce c'è soprattutto rumore. Toglierlo lascia anche più spazio sotto il soffitto, perché il rumble grave consuma livello che in realtà non senti.
+3046|Dove si trova nell'equalizzatore
+3047|Nell'equalizzatore a sei bande, la banda # può fare da filtro high-pass e la banda # da filtro low-pass.
+3048|<1>In parole semplici:</1> Non serve un altro plug-in. Attiva la prima banda dell'EQ di traccia e imposta la sua frequenza.
+3049|Il ronzio è un problema diverso
+3050|Un ronzio di fondo è spesso causato da cavi schermati male o da una messa a terra sbagliata. Lo tratta il plug-in De-Hummer, e fuori dall'America la frequenza di rete da impostare è # Hz.
+3051|<1>In parole semplici:</1> Il ronzio è un tono costante alla frequenza di rete e ai suoi multipli. Un high-pass toglie la parte più bassa, ma i multipli stanno dentro la zona della voce, per questo si usa uno strumento dedicato.
+3052|Togli le basse sotto un confine
+3053|Banda # dell'equalizzatore di traccia come high-pass
+3054|Attiva la banda # dell'EQ della traccia voce e scegli la forma high-pass.
+3055|Parti in basso e alza la frequenza mentre la persona parla.
+3056|Fermati quando la voce comincia a suonare sottile, poi torna un po' indietro.
+3057|Impostalo per ogni voce: una voce profonda ha bisogno di un confine più basso.
+3058|Non mettere lo stesso filtro sulla musica.
+3059|Registra una frase mentre picchietti sul tavolo. Filtrala e trova il confine più alto che non assottiglia la tua voce.
+3060|<1>Finito quando:</1> i colpi sono chiaramente più bassi e la tua voce suona come te.
+3061|Che cosa passa attraverso un high-pass?
+3062|Perché non impostarlo a # Hz?
+3063|Quale strumento serve per il ronzio?
+3064|High-pass
+3065|Fa
+3066|Tiene le alte
+3067|Abbassa le basse
+3068|Toglie
+3069|Rumble
+3070|Vento
+3071|Colpi
+3072|Imposta
+3073|Sotto la voce
+3074|A orecchio
+3075|Ronzio
+3076|De-Hummer
+3077|Schema: sotto e sopra il confine
+3078|Le frequenze sotto il taglio vengono ridotte, sopra passano
+3079|rumore
+3080|voce
+3081|Strumento: laboratorio high-pass
+3082|Frequenza di taglio dell'high-pass (Hz)
+3083|Curva del filtro high-pass
+3084|Risultato
+3085|fortemente ridotto
+3086|Ronzio di rete
+3087|Fondamentale di una voce grave
+3088|leggermente ridotto
+3089|Chiarezza della voce
+3090|mantenuta
+3091|Filtro semplificato con una pendenza di # dB per ottava.
+3092|L'high-pass tiene…
+3093|<1>Attenzione:</1> la voce sta diventando sottile.
+3094|le frequenze sopra il taglio.
+3095|Partenza tipica per una voce?
+3096|Circa # Hz, poi a orecchio.
+3097|Frequenza di rete in Italia?
+3098|# Hz.
+3099|Giorno #: Noise Reduction
+3100|Un ventilatore o un condizionatore fanno rumore nella stessa zona della voce. Un filtro non può separarli. La noise reduction ci prova.
+3101|Sottrae un ritratto del rumore
+3102|Il plug-in Noise Reduction è descritto come basato sulla sottrazione spettrale.
+3103|“Noise Reduction è solo uno degli entusiasmanti plug-in Fairlight FX inclusi in DaVinci Resolve.”
+3104|<1>In parole semplici:</1> Il plug-in stima quanto rumore c'è a ogni frequenza e toglie quella quantità dal suono. Funziona bene con un rumore costante e male con un rumore che cambia di continuo, come le voci nella stanza accanto.
+3105|Insegnagli il rumore, o lascia che trovi la voce
+3106|“La modalità Manual impara una “noise print” (impronta del rumore) e la estrae dal segnale complessivo.”
+3107|“La modalità Auto Speech usa potenti algoritmi e l'analisi spettrale per rilevare ed estrarre il parlato dal segnale.”
+3108|<1>In parole semplici:</1> Manual: riproduci un tratto in cui nessuno parla e premi Learn. Auto Speech: il plug-in riconosce da solo il parlato. Provale entrambe e tieni la più naturale.
+3109|Troppo è peggio di un po' di rumore
+3110|<1>In parole semplici:</1> Una riduzione forte rende la voce acquosa o robotica, perché insieme al rumore vengono tolte parti della voce. Lascia un po' di rumore. La vera soluzione è in registrazione: spegni il ventilatore o avvicina il microfono.
+3111|Aggiungi il plug-in a una traccia
+3112|Fairlight FX, Noise Reduction
+3113|Registra qualche secondo di solo rumore prima di parlare.
+3114|Trascina Noise Reduction dalla Effects Library sulla traccia voce.
+3115|Modalità Manual: riproduci solo il rumore, clicca Learn, poi cliccalo di nuovo per confermarlo.
+3116|Riproduci la voce e abbassa la riduzione finché suona naturale.
+3117|Registra sempre la stanza da sola per qualche secondo.
+3118|Confronta con il plug-in in bypass, allo stesso volume.
+3119|Quali dei suoi controlli sono disponibili nella versione gratuita: verificalo nella tua versione e dimmi se qualcosa è segnato come Studio.
+3120|Registra # secondi vicino a un ventilatore: cinque secondi di silenzio, poi parla. Puliscila in entrambe le modalità e tieni due export.
+3121|<1>Finito quando:</1> il ventilatore è chiaramente più basso e la voce suona ancora naturale.
+3122|Che cos'è una noise print?
+3123|Quale rumore è facile da togliere?
+3124|Come suona una riduzione eccessiva?
+3125|Noise Reduction
+3126|Sottrazione spettrale
+3127|Modalità
+3128|Learn noise print
+3129|Auto Speech
+3130|Adatta a
+3131|Rumore costante
+3132|Voce acquosa
+3133|Schema: modalità Manual
+3134|Impara il rumore, poi sottrailo
+3135|Silenzio, solo il ventilatore
+3136|Learn: noise print
+3137|Sottrailo da tutta la clip
+3138|Ascolta se la voce è danneggiata
+3139|Strumento: soglia e danno
+3140|Riduci tutto ciò che sta sotto (%)
+3141|Barre di voce e di rumore con una linea di soglia
+3142|Il rumore si sente ancora tra le parole e sotto di esse.
+3143|Barre verdi: voce. Barre rosse: solo rumore. Una vera noise reduction lavora su ogni frequenza separatamente, non sull'intero segnale.
+3144|La modalità Manual ha bisogno di…
+3145|Viene tolta anche una parte della voce.
+3146|Le pause sono silenziose e la voce è completa.
+3147|un tratto con solo rumore.
+3148|Funziona meglio con quale rumore?
+3149|Rumore costante.
+3150|Segno di riduzione eccessiva?
+3151|Una voce acquosa o robotica.
+3152|Giorno #: loudness in LUFS
+3153|Due file possono avere lo stesso picco e uno suonare molto più forte. Oggi misuri la loudness come la sentono le orecchie.
+3154|La loudness si misura nel tempo
+3155|La momentary loudness usa una finestra di # secondi, la short-term una finestra di # secondi, e l'integrated copre l'intero programma.
+3156|“La loudness integrata sull'intera durata di un programma.”
+3157|<1>In parole semplici:</1> Un peak meter mostra l'istante più alto. La loudness descrive quanto il suono si sente forte in media. L'unità è LUFS; una differenza di # LU è # dB.
+3158|Un target condiviso da tutti
+3159|La loudness del programma “deve essere normalizzata a un Target Level di -# LUFS.”
+3160|<1>In parole semplici:</1> R # è lo standard broadcast europeo. È il motivo per cui in televisione i programmi non saltano di volume. Le piattaforme web hanno un comportamento proprio: per loro non ho letto una cifra ufficiale, quindi qui non ne do.
+3161|Un limite per i picchi
+3162|“Il Maximum Permitted True Peak Level di un programma in produzione (audio lineare) deve essere -# dBTP.”
+3163|<1>In parole semplici:</1> Il true peak (dBTP) stima il punto più alto dell'onda reale, anche tra un campione e l'altro. Tenerlo sotto -# lascia un margine per la conversione in formati compressi.
+3164|Leggerla in Resolve
+3165|“Azzera il Loudness meter e clicca il pulsante Start.”
+3166|“I livelli sono buoni e la loudness integrata è entro +/- # dal target di -# LUFS.”
+3167|<1>In parole semplici:</1> Il valore integrated ha senso solo dopo che tutto il video è stato riprodotto dall'inizio.
+3168|Misura tutto il video
+3169|Azzera il Loudness meter, clicca Start, riproduci dall'inizio
+3170|Apri la Fairlight page e trova il Loudness meter accanto al mixer.
+3171|Azzeralo, premi Start e riproduci tutta la timeline.
+3172|Leggi Integrated e True Peak.
+3173|Cambia il livello dell'uscita principale o delle tracce e misura di nuovo.
+3174|Prima bilancia le voci tra loro, misura la loudness alla fine.
+3175|Un target di loudness pubblicato da una piattaforma web: non letto.
+3176|Misura il tuo video della settimana #. Annota integrated loudness e true peak. Portalo a -# LUFS con picchi sotto -# ed esporta una seconda versione.
+3177|<1>Finito quando:</1> entrambi i numeri sono entro i limiti e nulla distorce.
+3178|Quale valore copre tutto il video?
+3179|Qual è il target R #?
+3180|Quale limite per il true peak?
+3181|Loudness
+3182|Finestre
+3183|Momentary # s
+3184|Short # s
+3185|Integrated
+3186|Target
+3187|-# LUFS
+3188|Picco
+3189|-# dBTP
+3190|Schema: tre scale di tempo
+3191|Momentary è una finestra brevissima, short term tre secondi, integrated tutto il video
+3192|M
+3193|# s
+3194|S
+3195|I
+3196|tutto il video
+3197|Strumento: laboratorio dell'integrated loudness
+3198|Parte bassa (LUFS)
+3199|Parlato normale (LUFS)
+3200|Momento forte (LUFS)
+3201|Gain su tutto il file (dB)
+3202|Parte
+3203|Secondi
+3204|Bassa
+3205|Parlato
+3206|Forte
+3207|Integrated: -# LUFS
+3208|Cambia il gain di -# dB per arrivare a -#.
+3209|Una parte era troppo bassa e il gate l'ha esclusa dalla misura.
+3210|Semplificazione: la misura reale filtra anche il suono per frequenza e misura a blocchi brevi. Il gate # unità sotto la media segue la descrizione EBU.
+3211|I LUFS misurano…
+3212|Cambia il gain di +# dB per arrivare a -#.
+3213|# LUFS
+3214|Integrated: # LUFS
+3215|Sul target EBU R # di -#.
+3216|la loudness.
+3217|Target R #?
+3218|-# LUFS.
+3219|Limite del true peak?
+3220|-# dBTP.
+3221|Giorno #: la voce, prima e dopo
+3222|Registra vicino a un ventilatore, con cinque secondi di solo rumore
+3223|High-pass, noise reduction, EQ, livelli
+3224|Loudness, due export, screenshot
+3225|Giorno # della settimana #. Una registrazione fatta vicino a un ventilatore, trasformata in una voce chiara e uniforme, con un prima e un dopo.
+3226|Quello che fai ha un nome
+3227|“La postproduzione audio è il processo di creazione della colonna sonora per immagini in movimento.”
+3228|“Il master finale deve suonare benissimo e rispettare gli standard di consegna per la loudness.”
+3229|<1>In parole semplici:</1> Due obiettivi: suona bene a una persona e misura correttamente. Raggiungere il numero con una voce rovinata è un fallimento, e lo è anche una bella voce a metà del livello.
+3230|Un ordine sensato
+3231|<1>In parole semplici:</1> Il mio ordine: prima l'high-pass, così gli strumenti successivi non lavorano sul rumble. Poi la noise reduction, poi piccoli movimenti di EQ, poi i livelli, e la loudness per ultima perché ogni passo precedente la cambia. L'ordine è una mia raccomandazione, non una regola citata.
+3232|Confronto onesto
+3233|La guida tiene piccole le sue variazioni di equalizzazione, circa da # a # dB.
+3234|<1>In parole semplici:</1> Una versione più forte sembra sempre migliore. Confronta prima e dopo allo stesso volume percepito, altrimenti stai giudicando solo il volume.
+3235|Pulire
+3236|High-pass sulla banda # dell'EQ, poi Noise Reduction
+3237|Verificare
+3238|Loudness meter: integrated e true peak
+3239|Registra # secondi con un ventilatore acceso: cinque secondi di silenzio, poi parla.
+3240|Duplica la timeline e tienine una intatta.
+3241|High-pass, Noise Reduction, piccolo EQ, livelli.
+3242|Misura la loudness, esporta entrambe le versioni.
+3243|Riposa le orecchie per dieci minuti prima del giudizio finale.
+3244|Consegna due file, prima e dopo, e cinque righe: quale rumore, quali strumenti, quali valori, che cosa non sei riuscito a sistemare. Manda gli screenshot dell'EQ, della noise reduction e del loudness meter.
+3245|<1>Finito quando:</1> la voce è più chiara, il ventilatore molto più basso, -# LUFS integrated, picchi sotto -# dBTP.
+3246|Perché la loudness si misura per ultima?
+3247|A che cosa hai rinunciato per restare naturale?
+3248|Che cosa cambieresti in registrazione?
+3249|Pulizia della voce
+3250|EQ
+3251|Stesso volume
+3252|Screenshot
+3253|Schema: la catena
+3254|High-pass, noise reduction, EQ, livello, loudness
+3255|# High-pass
+3256|# Noise Reduction
+3257|# Piccoli movimenti di EQ
+3258|# Livelli
+3259|# Loudness e true peak
+3260|Copia intatta della timeline conservata
+3261|High-pass impostato a orecchio
+3262|Noise reduction senza voce acquosa
+3263|Variazioni di EQ piccole
+3264|Integrated loudness vicina a -# LUFS
+3265|True peak sotto -# dBTP
+3266|Prima e dopo confrontati allo stesso volume
+3267|Primo passo della catena qui?
+3268|Copia intatta della timeline conservata
+3269|Nessuna voce acquosa
+3270|Prima e dopo esportati
+3271|High-pass.
+3272|Ultimo passo?
+3273|La misura della loudness.
+3274|Perché confrontare allo stesso volume?
+3275|Più forte sembra meglio.
