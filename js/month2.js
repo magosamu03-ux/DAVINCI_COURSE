@@ -112,5 +112,5 @@ const month2Html=()=>'<details class="wk" id="m2" style="--c:var(--g2)"><summary
 {
  const page=toolsPage;
  const lab2=()=>'<h2>Month 2 lab and tools</h2>'+[['Diagnostic cards',LAB.diag(-2)],['Day 6 checks',weeks2().map(LAB.check).join('')]].map(([n,h],i)=>'<details class="wk" style="--c:var('+COL[i]+')"><summary>'+n+'</summary><div style="padding:0 12px">'+h+'</div></details>').join('');
- toolsPage=()=>page()+lab2()+FULL.filter(f=>f[0]>4).map(([w,d,tl])=>'<details class="wk"><summary>Day '+num(w,d)+': '+tl[0]+'</summary><div style="padding:0 12px 12px">'+tl[1]+'</div></details>').join('');
+ toolsPage=()=>page()+lab2()+FULL.filter(f=>f[0]>4&&f[0]<=8).map(([w,d,tl])=>'<details class="wk"><summary>Day '+num(w,d)+': '+tl[0]+'</summary><div style="padding:0 12px 12px">'+tl[1]+'</div></details>').join('');
 }

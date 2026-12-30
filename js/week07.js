@@ -108,7 +108,7 @@ topics:[
 docs:[['Add the plug-in to a track','Fairlight FX, Noise Reduction','bm']],
 steps:['Record a few seconds of the noise alone before you speak.','Drag Noise Reduction from the Effects Library onto the voice track.','Manual mode: play only the noise, click Learn, then click it again to keep it.','Play the voice and lower the reduction until it sounds natural.'],
 habits:['Always record the room alone for a few seconds.','Compare with the plug-in bypassed, at the same volume.'],
-gaps:['Which of its controls are available in the free version: check in your own version and tell me if something is marked as Studio.'],
+gaps:['Free version: the list of Studio features for version 18.5 marks picture noise reduction as Studio and does not list this audio plug-in. That is an absence in a list, not a promise: if yours is marked Studio, tell me.'],
 practice:`Record 20 seconds next to a fan: five seconds of silence, then speak. Clean it in both modes and keep two exports.`,
 done:`the fan is clearly quieter and the voice still sounds natural.`,
 ask:['What is a noise print?','Which noise is easy to remove?','What does too much reduction sound like?'],

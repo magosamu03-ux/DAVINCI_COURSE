@@ -1,0 +1,4 @@
+3700|La riduzione del rumore video non c’è nella versione gratuita
+3701|La riduzione del rumore video è gratuita?
+3702|No, richiede Studio.
+3703|Versione gratuita: l’elenco delle funzioni Studio per la versione # indica la riduzione del rumore video come Studio e non elenca questo plug-in audio. È un’assenza da un elenco, non una promessa: se il tuo è segnato Studio, dimmelo.

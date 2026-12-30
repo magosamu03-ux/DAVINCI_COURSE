@@ -51,6 +51,7 @@ try:
     # hide lessons after LASTWEEK, so their text is left for later
     g.evaluate('''last=>{Object.keys(L).filter(k=>+k.split('-')[0]>last).forEach(k=>delete L[k]);
       Object.keys(M2).filter(w=>+w>last).forEach(w=>{delete M2[w];delete CHECKS[w]});
+      if(typeof M3!=='undefined')Object.keys(M3).filter(w=>+w>last).forEach(w=>delete M3[w]);
       for(let i=DIAG.length-1;i>=0;i--)if(DIAG[i][0]>last)DIAG.splice(i,1);
       for(let i=FULL.length-1;i>=0;i--)if(FULL[i][0]>last)FULL.splice(i,1)}''',LAST)
     g.evaluate('()=>{window.__c=new Map();i18n.collect(__c)}')

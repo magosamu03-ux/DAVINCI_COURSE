@@ -94,7 +94,7 @@ topics:[
 docs:[['Read the level','Meters in the Mixer','bm'],['Even out volume','Normalize Audio Levels, non-destructive','bm'],['Fade','Drag the handle at a top corner of the clip','bm'],['Archive','Project Manager, Archive','bm']],
 steps:['Lock the cut: trims, J and L cuts.','Set voice levels, add room tone, then music.','Color page: balance, match, then the look.','Export, watch, archive.'],
 habits:['Listen once with eyes closed, watch once with sound off.','Check the faces first: the viewer looks there.'],
-gaps:['Audio noise reduction available in the free version: not verified.','White balance with two subjects under different light: no source read.'],
+gaps:['White balance with two subjects under different light: no source read.'],
 practice:`Deliver the <b>one minute scene</b> with at least one J-cut, one L-cut, one cut on action, room tone and a consistent look. Send me the video, the .drp and a rationale of five lines. This is the month 1 exam piece.`,
 done:`the scene is about one minute, voices are clear and even, faces match between shots, and nobody crosses the line by accident.`,
 ask:['Where did you use a J-cut and why there?','Which look did you choose and what feeling should it support?','What would you shoot differently?'],
