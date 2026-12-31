@@ -1,10 +1,10 @@
 # DaVinci Resolve course
 
-A six-month course for DaVinci Resolve (free version), 156 days, shot on a Sony a6100. A static web app with no build step and no server.
+A 32-week course for DaVinci Resolve (free version), 192 days, shot on a Sony a6100. A static web app with no build step and no server.
 
 ## What is inside
-- Full lessons: months 1 and 2 (weeks 1-8, days 1-48) and week 20
-- Locked plan for month 1 (weeks 1-4) and titles for all 26 weeks
+- Full lessons: weeks 1-10 (days 1-60) and the sample week 31
+- Fixed programme for all 32 weeks, checked for coverage against the official Blackmagic training material
 - Interactive study tools: scopes, noise floor, compression and transfer time, node map, diagnostic cards, checklists
 - Progress and notes saved in your browser, with backup and restore
 
@@ -13,12 +13,15 @@ A six-month course for DaVinci Resolve (free version), 156 days, shot on a Sony 
 |---|---|
 | `index.html` | page shell |
 | `css/style.css` | visual style |
-| `js/plan.js` | the 26-week plan |
-| `js/week01.js`, `js/week01-extras.js`, `js/week20.js` | lessons of weeks 1 and 20 |
+| `PROGRAMMA.md`, `fonti/programma.py`, `fonti/indici.tsv` | the fixed programme, its generator and the index of official topics |
+| `DISPENSA.md`, `CONTENT-MAP.md`, `STORICO.md` | handbook of what is written, index of concepts, work log |
+| `js/plan.js` | week titles and goals (generated) |
+| `js/week01.js`, `js/week01-extras.js`, `js/week31.js` | lessons of weeks 1 and 31 |
 | `js/engine.js`, `js/week02.js`, `js/week03.js`, `js/week04.js` | lesson renderer and tools, lessons of weeks 2-4 |
 | `js/month1.js` | month 1 map and weekly briefs |
 | `js/lab.js` | month 1 tools |
 | `js/week05.js` to `js/week08.js`, `js/month2.js` | month 2 lessons, map, diagnostic cards and day 6 checks |
+| `js/week09.js`, `js/week10.js`, `js/month3.js` | month 3 lessons written so far |
 | `js/pdfs.js` | names of the PDFs, which are kept outside the repository |
 | `js/app.js`, `js/review.js`, `js/boot.js` | app logic |
 

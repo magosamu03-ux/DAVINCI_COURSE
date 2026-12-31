@@ -160,7 +160,7 @@ topics:[
 docs:[['Automatic first balance','Auto Color, or the A button in the Primaries palette','rm10'],['Compare the channels','Parade scope','bm']],
 steps:['Choose the hero shot and balance it.','Click each other clip and compare its parade with the hero.','Correct brightness with Offset, Gain and Lift, then color with the wheels.','Play the five clips in a row without stopping.'],
 habits:['Jump back and forth between hero and clip several times.','Judge the sequence while playing, not only on stills.'],
-gaps:['Holding a still of the hero next to the current clip: it is taught in week 14, after reading the passage.'],
+gaps:['Holding a still of the hero next to the current clip: it is taught in week 19 (Gallery, stills and wipe).'],
 practice:`Shoot 5 clips of the same object or person in different light: window, shade, lamp, evening, mixed. Include the white sheet once per setup. Match them all to the best one and send me screenshots of the parade before and after, and the video.`,
 done:`played in a row, no clip jumps out in brightness or color.`,
 ask:['Why one hero shot?','In which order do you compare?','What does Auto Color not know?'],

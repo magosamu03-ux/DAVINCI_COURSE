@@ -27,7 +27,7 @@ topics:[
 docs:[['Open Project Settings','File, Project Settings, or Shift+9','pre'],['Save a project preset','Three dots menu, Save Current Settings as Preset','pre'],['Save a render preset','Deliver page, top of Render Settings, Options, Save As New Preset','bm']],
 steps:['New empty project, open Project Settings.','Timeline resolution 3840 x 2160 or 1920 x 1080, timeline frame rate 25.','Save the preset as "a6100_25p".','On the Deliver page set MP4 and H.264, then save the render preset "web_1080".'],
 habits:['Put the camera and the frame rate in the preset name.','Write in your notes what each value is and why, so the preset is not a black box.'],
-gaps:['The rest of the settings page (color management) comes in week 12.'],
+gaps:['The rest of the settings page (color management) comes in week 15.'],
 practice:`Save the two presets. Then make a new project, apply <b>a6100_25p</b> and check every value one by one.`,
 done:`a new project is ready to import in under one minute.`,
 ask:['What is the difference between a project preset and a render preset?','Why must the frame rate be right before importing?','Which of your values would you change for a 50 fps timeline, and why not?'],

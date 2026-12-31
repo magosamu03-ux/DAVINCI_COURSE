@@ -10,13 +10,13 @@ function boot(){status('Saved in this browser')}
 function download(name,text){const u=URL.createObjectURL(new Blob([text],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download=name;document.body.append(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)}
 const num=(w,d)=>(w-1)*6+d;
 const giro=w=>GIRI.find(g=>w>=g[0]&&w<=g[1]);
-function next(){for(let w=1;w<=26;w++)for(let d=1;d<=6;d++)if(!S.done[w+'-'+d])return[w,d];return null}
+function next(){for(let w=1;w<=W.length;w++)for(let d=1;d<=6;d++)if(!S.done[w+'-'+d])return[w,d];return null}
 function dayRow(w,d){const k=w+'-'+d;return `<div class="day"><input type="checkbox" id="c${k}" data-k="${k}" ${S.done[k]?'checked':''}><div><label for="c${k}">${d===6?'<b>Assignment:</b> ':''}${W[w-1][d-1]}</label><div class="mute">Day ${num(w,d)}</div></div><button data-open="${k}">Open</button></div>`}
 const weekPlan=w=>(NOTES[w]?'<p><b>Note:</b> '+NOTES[w]+'</p>':'')+(P[w-1]?`<p><b>Week goal:</b> ${P[w-1][0]}<br><b>Tools:</b> ${P[w-1][1]}<br><b>Practice:</b> ${P[w-1][2]}<br><b>Assignment:</b> ${W[w-1][5]}</p>`:'');
 function body(w,d){return L[w+'-'+d]||'<div class="note">The full lesson for this day has not been written yet. This is the plan for the week.</div>'+weekPlan(w)}
 function render(){
  const n=Object.keys(S.done).filter(k=>S.done[k]).length;
- $('bar').style.width=(n/156*100)+'%';$('pct').textContent=n+' of 156 days';
+ $('bar').style.width=(n/(W.length*6)*100)+'%';$('pct').textContent=n+' of '+W.length*6+' days';
  document.querySelectorAll('nav button').forEach(b=>{if(b.dataset.v===view)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
  const m=$('main'),was=new Set([...m.querySelectorAll('details[open]')].map(e=>e.dataset.w)),had=!!m.querySelector('details');
  const mark=k=>S.done[k]?'✓ Completed (tap to undo)':'Mark as completed';
@@ -37,7 +37,7 @@ function render(){
   if(!x)m.innerHTML='<h2>Course completed</h2>';
   else{const[w,d]=x;m.innerHTML=`<h2>Your next lesson</h2><div class="card" style="border-left:4px solid var(${giro(w)[3]})"><div class="mute">${giro(w)[2]}</div><h3 style="margin-top:4px">${W[w-1][d-1]}</h3><div class="mute">Day ${num(w,d)} · week ${w}</div><div class="row"><button class="pri" data-open="${w}-${d}">Open lesson</button></div></div><h3>This week</h3><div class="card" style="padding:0">${W[w-1].map((_,i)=>dayRow(w,i+1)).join('')}</div>`}
  }else if(view==='plan'){
-  const cur=(next()||[26])[0];
+  const cur=(next()||[W.length])[0];
   m.innerHTML=GIRI.map(([a,b,title,c])=>{let h=`<h2 style="color:var(${c})">${title}</h2>`;for(let w=a;w<=b;w++){const k=W[w-1].filter((_,i)=>S.done[w+'-'+(i+1)]).length;h+=`<details class="wk" data-w="${w}" style="--c:var(${c})" ${(had?was.has(String(w)):w===cur)?'open':''}><summary>Week ${w} <span class="mute">· days ${num(w,1)}–${num(w,6)} · ${k}/6</span></summary>${P[w-1]?'<div style="padding:0 12px;font-size:14px">'+weekPlan(w)+'</div>':''}${W[w-1].map((_,i)=>dayRow(w,i+1)).join('')}</details>`}return h}).join('');
  }else if(view==='tools'){
   m.innerHTML=toolsPage();initTools(m);

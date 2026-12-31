@@ -13,7 +13,7 @@ PLAY='''async()=>{
  const tick=()=>new Promise(r=>setTimeout(r,0));
  const fire=(x,v)=>{x.value=v;x.dispatchEvent(new Event('input',{bubbles:true}));x.dispatchEvent(new Event('change',{bubbles:true}))};
  document.querySelectorAll('#main details').forEach(e=>e.open=true);
- const boxes=[...document.querySelectorAll('#main [data-x],#main [data-tool],#main [data-w20],#main [data-lab],#main .fc')];
+ const boxes=[...document.querySelectorAll('#main [data-x],#main [data-tool],#main [data-w31],#main [data-lab],#main .fc')];
  for(const b of boxes){
   if(b.classList.contains('fc')){for(let i=0;i<40;i++){b.click();await tick()}continue}
   for(let i=0;i<150;i++){

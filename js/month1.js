@@ -1,10 +1,7 @@
 // Month 1 (W01-W04): causal dependency graph, genre matrix, weekly briefs.
 
 const NOTES={
- 10:'Second camera: your phone is fine.',
- 12:'Added to this week: ACES color management. Day titles are unchanged.',
- 18:'To adapt: you have a black cloth, not a green screen. To be decided in month 5.',
- 22:'To adapt: you have a black cloth, not a green screen. To be decided in month 5.'
+ 10:'Second camera: your phone is fine.'
 };
 
 // Short source names used in the [source · section · status] tags
@@ -67,7 +64,7 @@ const month1Html=()=>'<details class="wk" id="m1" style="--c:var(--g1)"><summary
  +'<pre class="graph">W01  import → cut → balance → mix → deliver\n └► W02  same chain, unaided + backup\n     └► W03  organize + reusable template\n         └► W04  cut for dialogue and sound</pre>'
  +t(['Week','Genre','New','Reused'],[1,2,3,4].map(w=>['W0'+w,M1[w].genre,M1[w].neu,M1[w].old]))
  +[1,2,3,4].map(w=>'<details class="wk" style="--c:var('+['--g1','--g2','--g3','--g4'][w-1]+')"><summary>Week '+w+' · '+M1[w].genre+'</summary><div style="padding:0 12px 12px">'+weekTheory(w)+'<h3>Days 1-5</h3>'+ol(M1[w].days)+briefHtml(w)+'</div></details>').join('')
- +'<h3>After month 1</h3>'+t(['Month','Focus'],[['2 (W05-08)','B-roll, scopes, voice, delivery'],['3 (W09-13)','production planning, multicam, color management, node tree'],['4 (W14-17)','qualifiers, looks, audio mix, two-minute story'],['5 (W18-22)','pre-production, shoot, narrative editing (W20), Fusion utility work, keying'],['6 (W23-26)','finishing, sound design, delivery, capstone']])
+ +'<h3>After month 1</h3>'+t(['Month','Focus'],[['2 (W05-08)','B-roll, scopes, voice, delivery'],['3 (W09-13)','planning, multicam, editing on the Edit page, Cut page'],['4 (W14-18)','genres of editing, color management, node tree, secondaries, looks'],['5 (W19-23)','matching, color finishing, Fairlight editing, repair, sound design'],['6 (W24-28)','mix, delivery, Fusion, compositing'],['7 (W29-32)','the short film: planning, shoot, edit, finish, open exam']])
  +'</div></details>';
 
 {

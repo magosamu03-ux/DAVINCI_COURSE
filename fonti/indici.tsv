@@ -1,0 +1,512 @@
+B1	Editing in the Edit Page
+B1.1	Importing a Project and Relinking Media
+B1.2	Working with the Media Pool
+B1.3	Building the Timeline in the Edit Page
+B1.4	Editing the Sound Bites
+B1.5	Inserting the B-Roll
+B1.6	Removing and Trimming Timeline Clips
+B1.7	Using Trim Edit Mode
+B1.8	Adding the Music
+B1.9	Adding the Final Cutaways
+B1.10	Shuffle Insert Edits
+B1.11	Finessing the B-Roll
+B1.12	Slipping and Sliding Clips
+B1.13	Adjusting Pacing
+B2	Audio, Effects, and Titles in the Edit Page
+B2.1	Setting Up the Project
+B2.2	Duplicating the Timeline
+B2.3	Adding the Voiceover and Sound Effects
+B2.4	Mixing the Soundtrack
+B2.5	Replacing Shots
+B2.6	Changing Clip Speed
+B2.7	Changing Shot Framing
+B2.8	Adding Transitions
+B2.9	Adding Filters
+B2.10	Adding Fusion Titles
+B3	Performing Primary Color Corrections
+B3.1	Exploring the Color Page Interface
+B3.2	Using the Primary Corrector
+B3.3	Understanding Video Scopes
+B3.4	Color Correcting Using Lift, Gamma, and Gain
+B3.5	Making Automatic Adjustments
+B3.6	Understanding Nodes
+B3.7	Using Nodes to Separate Corrections
+B3.8	Labeling Nodes
+B3.9	Using DaVinci Resolve Color Management
+B3.10	Adjusting Individual Color Channels
+B3.11	Using Curves for Primary Color Corrections
+B3.12	Using Curves in Separate Nodes
+B4	Making Secondary Color Adjustments
+B4.1	Masking Areas with Windows
+B4.2	Reversing Selections with Outside Nodes
+B4.3	Using Windows to Adjust Lighting
+B4.4	Making Secondary Adjustments with HSL Curves
+B4.5	Making Quick Adjustments with the Color Warper
+B4.6	Selecting Areas with the Qualifier
+B4.7	Combining Qualifiers and Power Windows
+B4.8	Using the Tracker
+B4.9	Applying Resolve FX in the Color Page
+B5	Grade Management
+B5.1	Identifying Ungraded Clips
+B5.2	Copying Grades
+B5.3	Working with Stills
+B5.4	Importing and Exporting Grades
+B5.5	Working with LUTs
+B5.6	Making Creative Decisions
+B6	Project Setup and Preferences
+B6.1	Project Settings
+B6.2	Importing Clips on the Media Page
+B6.3	Viewing Clip Metadata
+B6.4	Working with Automatic Smart Bins
+B6.5	Creating Custom Smart Bins
+B6.6	Preferences
+B6.7	Exploring Keyboard Shortcuts
+B7	Mixing Audio in Fairlight
+B7.1	Setting Up the Project
+B7.2	Exploring the Fairlight Interface
+B7.3	Setting Track Formats and Clip Channels
+B7.4	Trimming Clips in Fairlight
+B7.5	Adding and Aligning Sound Effects
+B7.6	Using Fairlight FX
+B7.7	Mixing the Music
+B8	Creating Effects in Fusion
+B8.1	The Fusion Interface
+B8.2	Adding the First Effect
+B8.3	Masking Effects
+B8.4	Adding Clips from the Media Pool
+B8.5	Adding An Effect
+B8.6	Reviewing Work in the Edit
+B9	Delivery and Media Management
+B9.1	Working in the Deliver Page
+B9.2	Rendering Out a Web Streaming File
+B9.3	Creating a Custom Preset
+B9.4	Rendering Out Individual Clips
+B9.5	Consolidating Media
+B9.6	Copying Projects and Media to a New Hard Drive
+B9.7	Exporting Timelines, Bins, and Projects
+B9.8	Working with the DaVinci Resolve Project Library
+B9.9	Creating and Switching Project Libraries
+B9.10	Backing Up Project Libraries
+B9.11	Project Libraries in Blackmagic Cloud
+F1	Building a Soundtrack
+F1.1	Opening and Playing a Project
+F1.2	Previewing Audio Clips in the Media Pool
+F1.3	Working with Markers
+F1.4	Adding Audio Clips to the Timeline
+F1.5	Naming and Moving Tracks
+F1.6	Marking and Editing Select Portions of a Clip
+F1.7	Changing Clip Volume Levels in the Inspector
+F1.8	Showing, Hiding, and Zooming In and Out of Tracks
+F1.9	Changing Clip Levels in the Timeline
+F1.10	Manually Creating a New Track
+F1.11	Adding Sound Effects to the Sound Library
+F1.12	Moving and Trimming a Clip in the Timeline
+F1.13	Balancing Track Levels
+F1.14	More Drama Please!
+F2	Recording Voiceover and ADR
+F2.1	Setting Up Your Microphone
+F2.2	Previewing the Scene for Context
+F2.3	Choosing a Location for New Audio Recordings
+F2.4	Creating and Patching Tracks for Recording
+F2.5	Using a Text Clip as a Script Prompt
+F2.6	Recording in the Timeline
+F2.7	Setting Up an ADR Session
+F2.8	Recording ADR Cues in the Timeline
+F2.9	Importing an ADR Cue List
+F2.10	Recording the Built-In System Generator
+F2.11	Practicing More FX
+F3	Working with Audio Track Layers
+F3.1	Streamlining the Fairlight Interface for Audio Editing
+F3.2	Moving Clips to Different Audio Layers
+F3.3	Aligning and Splitting Audio Clips
+F3.4	Building a Voiceover Composite Track
+F3.5	Creating Crossfades in Audio Track Layers
+F4	Preparing Multichannel Clips for Dialogue Editing
+F4.1	Evaluating Dialogue Tracks and Audio Channels
+F5	Editing Dialogue Tracks
+F5.1	What Does the Dialogue Editor Do?
+F5.2	Performing Checkerboard Editing on Dialogue Tracks
+F5.3	Cleaning Up a Checkerboard Edit
+F5.4	Balancing Dialogue Clip Levels
+F5.5	Applying Auto-Normalization to Balance Clips
+F6	Repairing and Replacing Unwanted Sounds
+F6.1	Exploring the Edit Selection Tool
+F6.2	Reducing Plosives with Keyframes
+F6.3	Replacing Words from Outtakes
+F6.4	Filling in Gaps with Room Tone
+F6.5	More Room Tone Please!
+F7	Advanced Dialogue Repair
+F7.1	Finding the Problem
+F7.2	Repairing Dialogue with FairlightFX Plug-Ins
+F7.3	Gating Low-Level Noise
+F7.4	Testing Your New Dialogue Repair Skills in a Real-World Clip
+F7.5	Dealing with Processor Intensive Plug-Ins
+F7.6	Removing Clicks at the Sample Level
+F7.7	Retiming Audio with Elastic Wave Time Controls
+F7.8	More Audio Repairs Please!
+F8	Enhancing the Soundtrack with Sound Design
+F8.1	Analyzing the Soundtrack Stems
+F8.2	Creating a Reversed Percussion Transition Effect
+F8.3	Syncing Sound Effects to Picture
+F8.4	Doubling a Track to Thicken the Sound
+F8.5	Multiplying Voices Using the Chorus Plug-In
+F8.6	Adding Depth with Time-Based Plug-Ins
+F8.7	Creating Physical Sound Barriers with EQ
+F8.8	Working with Foley Sound Effects
+F9	Creating Sound Effects
+F9.1	Creating Original Sound Effects
+F9.2	Changing Clip Names
+F9.3	Bouncing a Clip to File
+F9.4	Transforming Noise into Atmospheric Sound Effects
+F9.5	Analyzing Multilayered Sound Effects
+F9.6	Build Your Own Interactive Computer Display Sound Effect
+F10	Pre-Mixing Levels and Panning Tracks
+F10.1	Using Reference Tracks to Set Monitoring Levels
+F10.2	Customizing the Interface
+F10.3	Evaluating and Setting Initial Track Levels
+F10.4	Finding the Right Balance between Two Background Tracks
+F10.5	Linking Tracks for Single-Fader Control
+F10.6	Placing Audio in the Panoramic Sound Field
+F10.7	Exploring 3D Pan Controls
+F10.8	More Stereo Spread Please!
+F11	Sweetening the Mix
+F11.1	Applying Equalization to Dialogue Tracks
+F11.2	Controlling Dynamic Range
+F11.3	Saving and Applying Track Presets in the Presets Library
+F11.4	Using Sidechain Compression to Automatically Dip Music Levels
+F11.5	Applying EQ Carving to Improve Dialogue Clarity
+F12	Simplifying the Mix with Buses
+F12.1	Exploring the Fairlight Busing Formats
+F12.2	Creating an Auxiliary Reverb Bus
+F12.3	Simplifying Mixing Using Buses
+F12.4	Creating Additional Output Buses
+F12.5	Assigning the Music and Effects Tracks
+F12.6	Exploring FlexBus Mapping
+F13	Mixing with Automation
+F13.1	Automating Track Changes
+F13.2	Working with Bus Tracks in the Timeline
+F13.3	Moving Automation with Clips
+F14	Finishing and Delivering Tracks
+F14.1	Bouncing Mixes in the Fairlight Page
+F14.2	Bouncing Tracks and Buses to Create Stems
+F14.3	Bouncing to Additional Formats
+F14.4	Delivering the Mix
+F14.5	Audio Finishing with Mixed Stems
+F14.6	Delivering a Custom Clip
+F15	Exploring Dolby Atmos Integration
+F15.1	Importing and Adding Files to the Timeline
+F15.2	Changing the Playback Format
+F15.3	Rendering Downmixes
+F15.4	Analyzing and Normalizing Levels
+F15.5	Exploring Delivery Options
+F15.6	Importing a Dolby Atmos Master
+F15.7	Viewing "Flying Object" Pan Automation
+F15.8	Creating a Dolby Atmos Timeline Preset
+F15.9	Exporting Master File
+F15.10	Enabling Dolby Atmos for Mixing
+F15.11	Applying a Configuration Preset
+V1	Getting Started: Learning the Fusion Page
+V1.1	Exploring the Fusion Interface
+V1.2	Combining Images Using Nodes
+V1.3	Adding Effects
+V1.4	Understanding Node Flow
+V1.5	Working with Masks
+V1.6	Secondary Color Correction
+V1.7	Animating with Keyframes
+V1.8	Adding a Vignette
+V1.9	Returning to the Timeline
+V2	Compositing Split Screens
+V2.1	Using Layers from the Edit Page
+V2.2	Tracking in the Fusion Page
+V2.3	Drawing a Matte
+V2.4	Aligning the Clips Using Nudging
+V2.5	Restoring Camera Motion
+V3	Replacing a Sky
+V3.1	Retaining a Clip's Resolution
+V3.2	Controlling a Composition's Resolution
+V3.3	Compositing Using the Darken Apply Mode
+V3.4	Adding Effects from the Effects Library
+V3.5	Fixing Holes in a Key
+V3.6	Embedding Alpha into an Image
+V3.7	Tracking the Sky into Position
+V3.8	Fixing Interrupted Trackers
+V3.9	Blending In the Original Sky
+V4	Replacing Signs and Screens
+V4.1	Tracking Planar Surfaces
+V4.2	Painting with the Clone Tool
+V4.3	Using Photoshop PSD Layers
+V4.4	Combining Mattes and Images
+V4.5	Match Moving with the Planar Transform
+V4.6	Finalizing the Composite
+V5	Compositing Green-Screen Content
+V5.1	Creating a Clean Plate
+V5.2	Fine-Tuning with the Delta Keyer
+V5.3	Rotoscoping Auxiliary Mattes
+V5.4	Lining Up the Background
+V5.5	Color Correcting Elements
+V5.6	Sending a Matte to the Color Page
+V6	Creating Title Animations
+V6.1	Styling Text in the Edit Page
+V6.2	Moving Text to the Fusion Page
+V6.3	Creating a Background Banner
+V6.4	Revealing Text with Mattes
+V6.5	Animating with the Follower
+V6.6	Adjusting Keyframe Timing
+V6.7	Trying Out Versions
+V6.8	Saving a Template
+V7	Animating with Keyframes and Modifiers
+V7.1	Identifying a Clip's Resolution
+V7.2	Keyframing a Motion Path
+V7.3	Auto-Orienting Objects
+V7.4	Straightening Out Alpha Channels
+V7.5	Painting a Motion Path
+V7.6	Linking Parameters
+V7.7	Making Acceleration Adjustments
+V7.8	Applying Random Animation Modifiers
+V7.9	Customizing Motion Blur
+C1.1	restoring an archive
+C1.2	setting up backups
+C1.3	the grading workflow
+C1.4	primary wheels
+C1.5	curves
+C1.6	log versus color wheels
+C2.1	shot-matching strategy
+C2.2	organizing shots with flags and filters
+C2.3	automatic shot matching
+C2.4	matching with stills
+C2.5	manual matching
+C3.1	directing the viewer's eye
+C3.2	sharpening key elements
+C3.3	fixing skies
+C3.4	warping color ranges
+C3.5	refining skin tones
+C4.1	importing XML
+C4.2	syncing an offline reference
+C4.3	conforming
+C4.4	maximizing dynamic range
+C5.1	node-based compositing
+C5.2	node order
+C5.3	parallel and layer mixers
+C5.4	external mattes
+C6.1	versions
+C6.2	appending grades
+C6.3	node tree templates
+C6.4	saving stills
+C6.5	ColorTrace
+C6.6	the Timelines album
+C7.1	scene cut detection
+C7.2	pre-clip
+C7.3	clip
+C7.4	post-clip groups
+C7.5	object tracking
+C7.6	lookup tables
+C7.7	the timeline level
+C8.1	timeline resolutions and sizing
+C8.2	keyframe animation
+C8.3	noise reduction
+C8.4	render cache
+C9.1	raw settings at project and clip levels
+C9.2	HDR grading
+C9.3	render cache for raw media
+C10.1	Lightbox
+C10.2	client reviews
+C10.3	render presets
+C10.4	custom renders
+C10.5	digital cinema configuration
+C10.6	advanced render settings
+E1	Cutting interviews
+E2	Cutting dramatic scenes
+E3	Cutting documentaries
+E4	Cutting music videos
+E5	Automatic transcription
+E6	Effects
+E7	Variable speed
+E8	Audio mixes
+E9	Delivery
+R1	Introduction to DaVinci Resolve
+R2	Using the DaVinci Resolve User Interface
+R3	Managing Projects and Project Libraries
+R4	System and User Preferences
+R5	DaVinci Control Panels Setup
+R6	Project Settings
+R7	Camera Raw Settings
+R8	Improving Performance, Proxies, and the Render Cache
+R9	Data Levels, Color Management, and ACES
+R10	HDR Setup and Grading
+R11	Image Sizing and Resolution Independence
+R12	Data Burn-In
+R14	Resolve Live
+R15	Stereoscopic Workflows
+R16	Using Variables and Keywords
+R17	Using the Media Page
+R18	Adding and Organizing Media with the Media Pool
+R19	Using Clip Metadata
+R20	Using the Inspector in the Media Page
+R21	Syncing Audio and Video
+R22	Modifying Clips and Clip Attributes
+R23	Using Scene Detection
+R24	Ingesting From Tape
+R25	Capturing From the Cintel Film Scanner
+R26	Using the Cut Page
+R27	Importing and Organizing Media in the Cut Page
+R28	Fast Editing in the Cut Page
+R29	Trimming in the Cut Page
+R30	Using the Inspector in the Cut Page
+R31	Video and Audio Effects in the Cut Page
+R32	Quick Export
+R33	Using the Edit Page
+R34	Creating and Working with Timelines
+R35	Preparing Clips for Editing and Viewer Playback
+R36	Editing Basics
+R37	Using the Inspector in the Edit Page
+R38	Modifying Clips in the Timeline
+R39	Three- and Four‑Point Editing
+R40	Marking and Finding Clips in the Timeline
+R41	Multicam Editing
+R42	Take Selectors, Compound Clips, and Nested Timelines
+R43	Trimming
+R44	Working with Audio in the Edit Page
+R45	Media Management
+R46	Editing, Adding, and Copying Effects and Filters
+R47	Using Transitions
+R48	Titles, Generators, and Stills
+R49	Using the DaVinci Resolve Speed Editor and Editor Keyboard
+R50	Compositing and Transforms in the Timeline
+R51	Speed Effects
+R52	Subtitles and Closed Captioning
+R53	Keyframing Effects in the Edit Page
+R54	VFX Connect
+R55	Preparing Timelines for Import and Comparison
+R56	Conforming and Relinking Clips
+R57	Creating Digital Dailies for Round Trip Workflows
+R58	Conforming XML Files
+R59	Conforming AAF Files
+R60	Conforming EDL Files
+R61	Conforming OTIO Files
+R62	Conforming ADL Files
+R63	Introduction to Compositing in Fusion
+R64	Exploring the Fusion Interface
+R65	Getting Clips into Fusion
+R66	Rendering Using Saver Nodes
+R67	Working in the Node Editor
+R69	Using Viewers
+R70	Editing Parameters in the Inspector
+R71	Animating in Fusion’s Keyframes Editor
+R72	Animating in Fusion’s Spline Editor
+R73	Animating with Motion Paths
+R75	Preferences
+R76	Controlling Image Processing
+R77	Managing Color for Visual Effects
+R78	Understanding Image Channels
+R79	Compositing Layers in Fusion
+R80	Rotoscoping with Masks
+R81	Paint
+R82	Using the Tracker Node
+R83	Planar Tracking
+R84	Using Open FX, Resolve FX,
+R87	Particle Systems
+R88	Optical Flow and Stereoscopic Nodes
+R93	Blur Nodes
+R94	Color Nodes
+R95	Composite Nodes
+R96	Deep Pixel Nodes
+R97	Effect Nodes
+R98	Film Nodes
+R99	Filter Nodes
+R100	Flow Nodes
+R101	Flow Organizational Nodes
+R102	Fuses
+R103	Generator Nodes
+R104	I/O Nodes
+R105	LUT Nodes
+R106	Mask Nodes
+R107	Matte Nodes
+R108	Metadata Nodes
+R109	Miscellaneous Nodes
+R110	Optical Flow
+R111	Paint Node
+R112	Particle Nodes
+R113	Position Nodes
+R114	Resolve Connect
+R115	Shape Nodes
+R116	Stereo Nodes
+R117	Tracker Nodes
+R118	Transform Nodes
+R119	USD Nodes
+R120	VR Nodes
+R121	Warp Nodes
+R122	Modifiers
+R123	Introduction to Color Grading
+R124	Using the Color Page
+R125	Viewers, Monitoring, and Video Scopes
+R126	Color Page Timeline and Lightbox
+R127	Automated Grading Commands
+R128	Camera Raw Palette
+R129	Primaries Palette
+R130	HDR Palette
+R131	Primary Grading Controls
+R132	Curves
+R133	Color Warper
+R134	Secondary Qualifiers
+R135	Secondary Windows
+R136	Magic Mask
+R137	Motion Tracking Windows
+R138	Using the Gallery
+R139	Grade Management
+R140	Node Editing Basics
+R141	Image Processing Order of Operations
+R142	Serial, Parallel, and Layer Nodes
+R143	Combining Keys and Using Mattes
+R144	Channel Splitting
+R145	Keyframing in the Color Page
+R147	Using LUTs
+R148	DaVinci Resolve Control Panels
+R149	Using Open FX and Resolve FX
+R150	Sizing and Image Stabilization
+R151	The Motion Effects and Blur Palettes
+R152	Resolve FX
+R153	Resolve FX Blur
+R154	Resolve FX Color
+R155	Resolve FX Generate
+R156	Resolve FX Key
+R157	Resolve FX Light
+R158	Resolve FX Refine
+R159	Resolve FX Revival
+R160	Resolve FX Sharpen
+R161	Resolve FX Stylize
+R162	Resolve FX Temporal
+R163	Resolve FX Texture
+R164	Resolve FX Transform
+R165	Resolve FX Warp
+R166	Using the Fairlight Page
+R167	Setting Up Tracks, Busses, and Patching
+R168	Transport Controls,
+R169	Recording
+R170	ADR (Automated Dialog Replacement)
+R171	Editing Basics in the Fairlight Page
+R173	Mixing in the Fairlight Page
+R174	Mix Automation
+R175	Track Groups
+R176	Audio Effects
+R177	Fairlight FX
+R178	Audio Meters and Audio Monitoring
+R179	Signal Flow Diagrams
+R180	Immersive Audio Workflows
+R181	Using the Fairlight Desktop Console
+R182	Using the Fairlight Audio Editor
+R183	Fairlight Studio Utility
+R184	Modular Fairlight Consoles
+R185	Delivery Effects Processing
+R186	Using the Deliver Page
+R187	Rendering Media
+R188	Delivering DCP and IMF
+R189	Delivering to Tape
+R190	Exporting Timelines to Other Applications
+R191	Blackmagic Cloud Project Server
+R192	Blackmagic Cloud Account Settings
+R193	Managing Project Libraries and Project Servers
+R194	Collaborative Workflow
+R195	Remote Grading and Remote Monitor
+R196	Workflow Integrations
+R197	Creating DCTL LUTs
+R198	TCP Protocol for DaVinci Resolve Transport Control

@@ -147,7 +147,7 @@ function initLab(root){
 
 {
  const tools=initTools;
- initTools=root=>{tools(root);WEEK20.init(root);initLab(root)};
+ initTools=root=>{tools(root);WEEK31.init(root);initLab(root)};
  const page=toolsPage;
  toolsPage=()=>'<h2>Study tools</h2>'+labHtml()+page().replace('<h2>Study tools</h2>','');
 }

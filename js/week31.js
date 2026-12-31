@@ -1,5 +1,5 @@
-// Week 20 (days 115-120). Kept in its own scope.
-const WEEK20=(()=>{
+// Week 31 (days 181-186), the sample week. Kept in its own scope.
+const WEEK31=(()=>{
 /*DATA*/
 Object.assign(SR,{
 sn:[`R. Sharman, Moving Pictures, chapter on narrative`,`https://pressbooks.ccconline.org/moving-pictures/?p=43`,`University textbook`],
@@ -45,7 +45,7 @@ topics:[
 docs:[['New version','Duplicate the timeline','bm'],['Note on a frame','Marker','bm'],['Backup of the decisions','Export Project (.drp), no media','bm']],
 steps:['In the Media Pool right-click the timeline, Duplicate Timeline, and rename it with number and intention: short_v03_no_opening.','Press M to add a marker; press M again on it to write a note.','Keep old versions in a bin called OLD.'],
 habits:['One version, one idea.','Write in a text file what each version tried and what you decided.'],
-gaps:['The Take Selector and other ways of keeping alternatives inside one timeline: not read.'],
+gaps:['Timeline versions are explained on day 74 and the Take Selector on day 57: here you only use them.'],
 practice:`Create three versions of your short: one without the first shot, one that starts from the middle of act two, one 20% shorter.`,
 done:`all three play from start to end and your notes say what each one teaches you.`,
 ask:['Why does keeping versions make you braver?','What is the difference between a rough cut and a fine cut?','Why do ten versions not take ten times the disk space of your videos?']},
@@ -109,7 +109,7 @@ const DIA={
 5:['J-cut and L-cut',svg(150,'In a J cut the audio of B starts early. In an L cut the audio of A continues','<text x="4" y="14">J-cut</text>'+cbx(50,2,140,'picture A')+cbx(192,2,140,'picture B','--g2')+cbx(50,34,100,'sound A')+cbx(152,34,180,'sound B','--g2')+'<text x="4" y="94">L-cut</text>'+cbx(50,80,140,'picture A')+cbx(192,80,140,'picture B','--g2')+cbx(50,114,180,'sound A')+cbx(232,114,100,'sound B','--g2'))],
 6:['Road to the lock',svg(188,'Assembly, rough cut, fine cut, picture lock, then color and sound',['Assembly','Rough cut','Fine cut','PICTURE LOCK','Color and sound'].map((s,i)=>cbx(90,5+i*36,160,s,['--g1','--g2','--g3','--g4','--mute'][i])+(i?ln('M170 '+(i*36-1)+'v6'):'')).join(''))]};
 
-const CARDS_20={
+const CARDS_31={
 1:[['The engine of a story, in three parts?','Protagonist, goal, obstacles.'],['What does act one do?','Introduces the protagonist, their world and their goal.'],['Plot or theme: what happens?','Plot.']],
 2:[['What is rhythm (Yale)?','The perceived rate and regularity of sounds, shots and movements.'],['What is the content curve?','The time needed to register visual information.'],['What does pace serve?','The story.']],
 3:[['Why duplicate a timeline?','To be able to return to a previous version.'],['First pass of a timeline?','Rough cut.'],['Do versions copy your videos?','No, they link to the same files.']],
@@ -121,7 +121,7 @@ const CARDS_20={
 const out='<div data-o aria-live="polite"></div>';
 const sl=(id,label,a,b,v)=>'<label>'+label+'<input data-s="'+id+'" type="range" min="'+a+'" max="'+b+'" value="'+v+'"></label>';
 const fld=(id,label,ph)=>'<label>'+label+'<input data-f="'+id+'" type="text" placeholder="'+ph+'"></label>';
-const card=(k,h)=>'<div class="card" data-w20="'+k+'">'+h+'</div>';
+const card=(k,h)=>'<div class="card" data-w31="'+k+'">'+h+'</div>';
 const TOOLS={
 1:['Story builder',card('story',fld('who','Protagonist','a student')+fld('goal','Goal','to catch the last train')+fld('obs','Obstacle','a lost ticket')+fld('end','How it ends','she walks home, relieved')+out)],
 2:['Rhythm player',card('beat','<div class="row"><button data-a="even">Even</button><button data-a="acc">Accelerating</button><button data-a="slow">Slowing down</button></div><div data-screen class="screen">press a pattern</div>'+out)],
@@ -132,7 +132,7 @@ const TOOLS={
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let timer;
 function initTool(t){
- const o=t.querySelector('[data-o]'),k=t.dataset.w20,v=n=>+t.querySelector('[data-s="'+n+'"]').value;
+ const o=t.querySelector('[data-o]'),k=t.dataset.w31,v=n=>+t.querySelector('[data-s="'+n+'"]').value;
  const tl=a=>'<div class="tl">'+a.map(c=>'<span class="'+(c[2]?'g':'')+'" style="flex:'+c[1]+'">'+c[0]+'</span>').join('')+'</div>';
  if(k==='story'){const f=()=>{const g=n=>{const i=t.querySelector('[data-f="'+n+'"]');return esc(i.value.trim()||i.placeholder)};o.innerHTML='<p><b>Act 1:</b> '+g('who')+' wants '+g('goal')+'.<br><b>Act 2:</b> but '+g('obs')+' stands in the way, and the stakes rise.<br><b>Act 3:</b> at the last obstacle, '+g('end')+'.</p><p class="mute">Now ask: which of your shots shows each line?</p>'};t.oninput=f;f()}
  if(k==='beat'){const P={even:[8,8,8,8,8,8],acc:[18,12,8,5,3,2],slow:[2,3,5,8,12,18]},scr=t.querySelector('[data-screen]'),col=['--g1','--g2','--g3','--g4'];
@@ -159,7 +159,7 @@ const lessonHtml=d=>{const x=DAY[d],used=[...new Set(x.topics.flatMap(t=>t[1].ma
 
 
 
-for(let d=1;d<=6;d++){CARDS['20-'+d]=CARDS_20[d];}
-return {lesson:d=>lessonHtml(d)+'<h3>Mind map</h3>'+mind(MAPS[d])+'<h3>Diagram: '+DIA[d][0]+'</h3>'+DIA[d][1]+'<h3>Tool: '+TOOLS[d][0]+'</h3>'+TOOLS[d][1]+'<h3>Flashcards</h3><button class="fc" data-cards="20-'+d+'"></button>',init:root=>root.querySelectorAll('[data-w20]').forEach(initTool)};
+for(let d=1;d<=6;d++){CARDS['31-'+d]=CARDS_31[d];}
+return {lesson:d=>lessonHtml(d)+'<h3>Mind map</h3>'+mind(MAPS[d])+'<h3>Diagram: '+DIA[d][0]+'</h3>'+DIA[d][1]+'<h3>Tool: '+TOOLS[d][0]+'</h3>'+TOOLS[d][1]+'<h3>Flashcards</h3><button class="fc" data-cards="31-'+d+'"></button>',init:root=>root.querySelectorAll('[data-w31]').forEach(initTool)};
 })();
-for(let d=1;d<=6;d++)L['20-'+d]=WEEK20.lesson(d);
+for(let d=1;d<=6;d++)L['31-'+d]=WEEK31.lesson(d);
