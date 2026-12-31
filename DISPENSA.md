@@ -2,7 +2,7 @@
 
 Generata da `fonti/dispensa.py` a partire dalle lezioni scritte: non si modifica a mano.
 Contiene tutto ciò che è già stato spiegato, giorno per giorno, con le citazioni e le fonti. L’indice per concetto è in `CONTENT-MAP.md`; il programma fisso è in `PROGRAMMA.md`.
-Lezioni presenti: 66. La settimana 31 è il campione scritto in anticipo.
+Lezioni presenti: 72. La settimana 31 è il campione scritto in anticipo.
 
 ## Settimana 1
 
@@ -5579,6 +5579,566 @@ Answer without looking back, then send your answers in chat.
 - Assembly → all the scenes in order, rough and long.
 - Its job → to show whether the story is understandable.
 - Doubt between takes → Take Selector, and go on.
+
+## Settimana 11
+
+### Giorno 61: Insert, overwrite, append and place on top
+
+Week 11 overview: genre, prerequisites, limits, drill
+
+Genre: Every way to put a clip on the timeline (tutti i modi di montare una clip in timeline)
+
+Prerequisites (prerequisiti): A first assembly of the story (week 10) and your list of notes.
+
+#### Core theory and causal logic
+
+- An insert ripples the timeline, an overwrite does not. BM Reference Manual 18, ch. 39 · Insert and overwrite · VERIFIED
+- Three In and Out points are enough: the fourth is computed. BM Reference Manual 18, ch. 39 · Three-point editing · VERIFIED
+- Auto Select and Lock decide which tracks a command changes. BM Reference Manual 18, ch. 36 · Auto Select, locks · VERIFIED
+- A project links to files: moved files are relinked, not imported again. BM Reference Manual 18, ch. 18 · Relinking media · VERIFIED
+
+#### Rec.709 8-bit ceiling (limite)
+
+- Changing the speed with Fit to Fill adds no new pictures: the file has the frames it has. UNVERIFIED · query: source on retiming limits of 25 fps 8-bit footage
+- Scene cut detection on the timeline is a Studio function: use the Media page version. BM Reference Manual 18, ch. 23 · Scene detection · VERIFIED
+
+#### Stress drill (esercizio di recupero)
+
+Hide the toolbar buttons from yourself: do ten edits using only the keyboard, naming each one aloud before you press.
+
+#### Where you are
+
+On day 2 you learned three ways to add a clip, and you have used them since. This week completes the picture: every way Resolve has to put a clip on a timeline, and what each one moves. Today: where a clip goes, and four ways to send it there.
+
+#### 1. Theory, and why
+
+**Two questions before every edit: which track, which frame**
+
+> “The orange destination controls, found in the Timeline header area, let you specify which video and audio tracks you want incoming source clips to be edited to when you use editing methods other than drag and drop.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 39, Three- and Four-Point Editing (mirrored copy))
+
+> “Move the playhead to the frame of the Timeline where you want to insert a clip.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 39, Three- and Four-Point Editing (mirrored copy))
+
+In plain words: The orange control at the left of a track says which track receives the clip. The playhead, or an In point on the timeline, says which frame. A clip that lands in the wrong place has almost always a wrong answer to one of the two. Dragging with the mouse is the exception: there the track is the one you drop on.
+
+**What insert does to the other tracks**
+
+> “Overwrite edits do not ripple the Timeline.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 39, Three- and Four-Point Editing (mirrored copy))
+
+> “An insert edit splits whatever media is already in the Timeline at the position of the playhead, and pushes that media to the right to make room for the incoming clip.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 39, Three- and Four-Point Editing (mirrored copy))
+
+> “clips in any tracks of the Timeline that overlap to the left of the insert edit point aren’t rippled, and remain in place.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 39, Three- and Four-Point Editing (mirrored copy))
+
+In plain words: You know insert and overwrite from day 2. The new part is the last sentence. A music track that started before your edit point does not move, while the shots after the point do. So after an insert, a cut that fell on a beat no longer does. Overwrite keeps every beat in place, because nothing moves.
+
+**Append and Place on Top ignore something on purpose**
+
+> “Append to end always puts the edited clip at the very end of the current Timeline.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 39, Three- and Four-Point Editing (mirrored copy))
+
+> “Place on top edits automatically superimpose clips onto the first empty track above (for video clips) or below (for audio clips) any other clips in the Timeline that either intersect the playhead or fall in between the currently set Timeline In and Out points, regardless of the current track specified by the destination controls.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 39, Three- and Four-Point Editing (mirrored copy))
+
+In plain words: Append ignores the playhead: useful to string takes one after another. Place on Top ignores the destination control: it finds the first free track above, so it can never destroy what is below. It suits B-roll, titles and trials you may want to remove.
+
+**Shuffle insert: change the order, not the clips**
+
+> “A Shuffle Insert edit (sometimes referred to as a Swap Insert edit) lets you quickly rearrange one or more selected clips in the Timeline simply by Command-Shift dragging them to the left or right.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 38, Modifying Clips in the Timeline (mirrored copy))
+
+> “Turn snapping on.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 38, Modifying Clips in the Timeline (mirrored copy))
+
+In plain words: Hold the two keys and drag a clip past its neighbour: they change places, with no gap and nothing overwritten. It is the fast way to try another order. With snapping off the dragged clip can instead land in the middle of another one and split it. On Windows Command is normally Ctrl (my note).
+
+#### 2. Documented commands
+
+| To do this | Command or effect | Source |
+| --- | --- | --- |
+| Choose the destination track | Click the orange destination control, or drag it to another track | Manufacturer, v18 |
+| Add after the last clip | Edit, Append to End of Timeline, Shift F12 | Manufacturer, v18 |
+| Add on the free track above | Edit, Place on Top, F12 | Manufacturer, v18 |
+| Swap the order of clips | Command (Ctrl) Shift drag in the Timeline | Manufacturer, v18 |
+
+Not verified: step by step
+
+These steps were not checked against a manual. If a button is not where described, send me a screenshot.
+
+1. Make a timeline with three shots and music on A2.
+2. Put the playhead in the middle of the second shot.
+3. Do an Insert, look at the music, undo.
+4. Do the same with Overwrite, then Place on Top.
+5. Swap the first and third shots with Command (Ctrl) Shift drag.
+
+Not verified: craft habits
+
+- Look at the orange controls before pressing an edit key.
+- After an insert, check the music and the effects that did not move.
+
+#### 3. Practice
+
+With the same source clip and the same playhead position, make four copies of a short timeline and use a different edit on each: insert, overwrite, append, place on top. Note the length of the timeline each time.
+
+Done when: you can say before pressing the key whether the timeline will get longer and what will move.
+
+#### Explain it in your own words
+
+Answer without looking back, then send your answers in chat.
+
+- Which two things decide where a clip goes?
+- Why can an insert spoil the sync with music?
+- Which of the four edits cannot overwrite anything?
+
+#### Sources for this day
+
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 39, Three- and Four-Point Editing (mirrored copy)
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 38, Modifying Clips in the Timeline (mirrored copy)
+
+#### Lab for this day
+
+#### Flashcards
+
+- Insert moves the clips… → to the right of the edit point; a track that overlaps to the left stays.
+- Place on Top goes… → on the first empty track above, whatever the destination control says.
+- Shuffle insert → Command (Ctrl) Shift drag: clips change places.
+
+### Giorno 62: Replace, fit to fill, three and four point editing
+
+#### Where you are
+
+Yesterday you placed clips at the playhead. Today you decide the two ends as well: with three points Resolve computes the fourth. Then two edits that match moments or fill a hole.
+
+#### 1. Theory, and why
+
+**Three points are enough**
+
+> “The idea is that you need only set any combination of three In and Out points in the source clip and Timeline to edit a clip into your program at a specific time, and DaVinci Resolve automatically figures out the fourth edit point that’s necessary to execute the edit.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 39, Three- and Four-Point Editing (mirrored copy))
+
+> “If there are no In or Out points in the Timeline: The playhead will be used as the acting Timeline In point.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 39, Three- and Four-Point Editing (mirrored copy))
+
+In plain words: Example at 25 frames per second. On the timeline you mark In and Out around a hole of 3 s. In the source you mark only the In, where the action starts. That is three points: Resolve takes exactly 3 s from your In. You never count the length yourself.
+
+**Counting from the end: backtiming**
+
+> “If you set a Timeline Out point but no Timeline In point: The incoming source clip will be backtimed so the Out point of the source clip is aligned with the Timeline Out point.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 39, Three- and Four-Point Editing (mirrored copy))
+
+In plain words: Use it when the important moment is at the end: a door that must close exactly where the next line begins. Mark the closing frame as Out in the source and the line’s start as Out on the timeline. The clip is laid backwards from there.
+
+**Replace: two frames that must meet**
+
+> “Replace edits are a unique three-point edit type that aligns the frame at the Source Viewer playhead with the frame at the Timeline playhead when the edit is executed.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 39, Three- and Four-Point Editing (mirrored copy))
+
+> “Replace edits do not ripple the Timeline.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 39, Three- and Four-Point Editing (mirrored copy))
+
+In plain words: Here no In or Out is needed. Put the timeline playhead on the moment (the cup touches the table), the source playhead on the same moment of another take, press F11. The new take arrives with the old length and the action stays in sync.
+
+**Four points: Fit to Fill and Ripple Overwrite**
+
+> “unless you perform a Fit to Fill or ripple overwrite edit, both of which can be done as four-point edits.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 39, Three- and Four-Point Editing (mirrored copy))
+
+> “By setting In and Out points in the incoming source clip, and another pair of In and Out points in the Timeline, you can stretch or compress the timing of the specified range of source media to cover the entire specified range of the Timeline.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 39, Three- and Four-Point Editing (mirrored copy))
+
+In plain words: With four points the two lengths disagree. Fit to Fill keeps the timeline and changes the speed: speed = source length ÷ hole length, so 3 s into a 4 s hole plays at 75 per cent. Ripple Overwrite keeps the speed and changes the timeline length. The same chapter also calls Fit to Fill the only edit using all four points, which its own text on Ripple Overwrite contradicts: the sentence quoted above is the complete one.
+
+#### 2. Documented commands
+
+| To do this | Command or effect | Source |
+| --- | --- | --- |
+| Replace at the playheads | Edit, Replace, F11 | Manufacturer, v18 |
+| Fill a range by changing speed | Edit, Fit to Fill, Shift F11 | Manufacturer, v18 |
+| Replace and close or open the space | Edit, Ripple Overwrite, Shift F10 | Manufacturer, v18 |
+| Clear the timeline In and Out | Option (Alt) X | Manufacturer, v18 |
+
+Not verified: step by step
+
+These steps were not checked against a manual. If a button is not where described, send me a screenshot.
+
+1. Mark a 3 s hole on the timeline, then only an In in the source, and overwrite.
+2. Repeat with only an Out on the timeline and watch where the clip starts.
+3. Line up one action with Replace.
+4. Mark 3 s of source over a 4 s hole and use Fit to Fill.
+5. Read the speed badge on the clip.
+
+Not verified: craft habits
+
+- Press Option (Alt) X before a new edit: an old In or Out on the timeline changes the result.
+- After Fit to Fill, watch the movement: repeated frames show on walking and hands.
+
+#### 3. Practice
+
+Make one edit of each kind: three points from the start, three points backtimed, Replace, Fit to Fill, Ripple Overwrite. Write one line for each on when you would use it.
+
+Done when: for each edit you can say which points you set and which one Resolve computed.
+
+#### Explain it in your own words
+
+Answer without looking back, then send your answers in chat.
+
+- What is the fourth point?
+- When do you backtime?
+- What does Fit to Fill change that Ripple Overwrite does not?
+
+#### Sources for this day
+
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 39, Three- and Four-Point Editing (mirrored copy)
+
+#### Lab for this day
+
+#### Flashcards
+
+- Three-point edit → set any three of the four points.
+- Replace (F11) → the frames under the two playheads meet.
+- Fit to Fill speed → source length divided by hole length.
+
+### Giorno 63: Track controls: targeting, locks, linked selection, snapping
+
+#### Where you are
+
+Every edit of the last two days depended on track settings. Today you take control of them, so that a command touches what you want and nothing else.
+
+#### 1. Theory, and why
+
+**Make, name and remove tracks**
+
+> “To add a track to the Timeline: Right-click on a Track Timeline header and choose Add Track.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 34, Creating and Working with Timelines (mirrored copy))
+
+> “If there are clips on a track you remove, they are deleted from the Timeline.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 34, Creating and Working with Timelines (mirrored copy))
+
+In plain words: Give each track one job and write it in its name: V1 story, V2 B-roll, A1 voice, A2 effects, A3 music. A new video track appears above the one you clicked, a new audio track below. The Index panel has a Tracks tab with the same controls in one list.
+
+**Auto Select: which tracks a command looks at**
+
+> “they give you a way to specify which tracks will be affected or considered when you’re performing an operation upon multiple superimposed clips on multiple tracks of the Timeline.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 36, Editing Basics (mirrored copy))
+
+> “manual selections that you make which highlight specific clips in the Timeline always override whatever the Auto Select control of a track is set to.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 36, Editing Basics (mirrored copy))
+
+> “Gaps will not be removed if one or more continuous audio clips bridge the gap.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 36, Editing Basics (mirrored copy))
+
+In plain words: Auto Select matters when you have marked a range and not clicked any clip: delete, copy, Mark Clip, the ripple of an insert and Edit, Delete Gaps all obey it. A track with Auto Select off is left alone, and therefore does not move with the others. Delete Gaps also has its own safety: it leaves a gap under a continuous sound.
+
+**Lock and Position Lock**
+
+> “Clips on locked tracks cannot be moved, deleted, cut, or otherwise affected by editorial operations.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 36, Editing Basics (mirrored copy))
+
+> “turning position lock on prevents clips from being moved to the left or right, and it prevents all ripple operations.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 36, Editing Basics (mirrored copy))
+
+In plain words: Lock protects a finished track completely. Position Lock is finer: clips cannot slide, but you can still slip, roll, replace and change their settings. It is made for the end of the job, when moving one frame would break the sync of everything already mixed.
+
+**Linked selection, and how to repair a broken sync**
+
+> “you’ll see red “out-of-sync” indicators at the left of each clip’s name bar” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 36, Editing Basics (mirrored copy))
+
+> “Slip into place: Slips the content of the selected clip, without moving the clip, so that it’s in sync with the other items that are linked to that clip.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 36, Editing Basics (mirrored copy))
+
+> “right-click it and choose Link from the contextual menu (or press Option-Command-L)” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 36, Editing Basics (mirrored copy))
+
+In plain words: Since day 19 you switch Linked Selection off to make J and L cuts (button, or Shift Command L). If picture and sound of one clip end up shifted by mistake, a red number shows by how many frames: right click it and choose Slip into place or Move into place. Link, in the clip menu, breaks or makes the pair for good.
+
+#### 2. Documented commands
+
+| To do this | Command or effect | Source |
+| --- | --- | --- |
+| Lift: delete and leave a gap | Delete or Backspace | Manufacturer, v18 |
+| Ripple delete | Forward Delete (day 2 gave Shift Backspace, from the Beginner’s Guide) | Manufacturer, v18 |
+| Close every gap | Edit, Delete Gaps | Manufacturer, v18 |
+| Solo one Auto Select | Option (Alt) click its button | Manufacturer, v18 |
+| Turn a clip off without removing it | Select it, D | Manufacturer, v18 |
+| Unlink or link picture and sound | Right click, Link, or Option (Alt) Command (Ctrl) L | Manufacturer, v18 |
+
+Not verified: step by step
+
+These steps were not checked against a manual. If a button is not where described, send me a screenshot.
+
+1. Name your tracks.
+2. Mark a range and delete it with all Auto Selects on, undo.
+3. Repeat with Auto Select off on the music.
+4. Lock the music and repeat.
+5. Drag only the sound of one clip, read the red number, repair it.
+
+Not verified: craft habits
+
+- Before a ripple on a long timeline, ask which tracks must move together.
+- Lock the music once the picture follows it.
+
+#### 3. Practice
+
+Play with the tool below until you can predict each result, then do the same on a real copy of your assembly.
+
+Done when: you can remove a shot from the middle of the story with voice, title and music behaving as you decided.
+
+#### Explain it in your own words
+
+Answer without looking back, then send your answers in chat.
+
+- What does Auto Select decide?
+- Lock or Position Lock at the end of the edit, and why?
+- What does Slip into place change?
+
+#### Sources for this day
+
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 34, Creating and Working with Timelines (mirrored copy)
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 36, Editing Basics (mirrored copy)
+
+#### Lab for this day
+
+#### Flashcards
+
+- Auto Select off → the track is ignored and does not ripple.
+- Position Lock → no sliding and no ripple, trims inside the clip still work.
+- Red number on a clip → picture and sound are out of sync by that amount.
+
+### Giorno 64: Markers, match frame and the Edit Index
+
+#### Where you are
+
+Your timelines are getting long. Today is about finding things: a moment, the original of a shot, every clip with a problem.
+
+#### 1. Theory, and why
+
+**Markers with a length**
+
+> “You can also create markers with duration to keep track of any region of a clip or timeline that you’ve defined with In and Out points.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 40, Marking and Finding Clips in the Timeline (mirrored copy))
+
+> “In this way, you can log several regions within a single clip for future use.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 40, Marking and Finding Clips in the Timeline (mirrored copy))
+
+In plain words: You met markers on day 17 as a point. A marker can also cover a stretch: mark In and Out in the source, right click the jog bar, Convert In and Out to Duration Marker. One long take can then hold several named parts, and the Media Pool search finds them by name or note.
+
+**The list of markers, and chapters**
+
+> “The Marker Index can be found by clicking on the Index panel, and selecting the Markers tab.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 40, Marking and Finding Clips in the Timeline (mirrored copy))
+
+> “Chapter points in DaVinci Resolve are set by timeline markers.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 40, Marking and Finding Clips in the Timeline (mirrored copy))
+
+> “All chapter markers must be assigned the same color.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 40, Marking and Finding Clips in the Timeline (mirrored copy))
+
+In plain words: Watch your cut and press M at every problem, without stopping. Then open the list: it is your work plan, and a double click takes you to each point. The same markers can become chapters in a QuickTime or MP4 export: one colour for chapters, other colours for your notes.
+
+**Match Frame: from the cut back to the file**
+
+> “use the Match Frame command to automatically load the original source media for that clip into the Source Viewer, setting Source In and Out points that match those of the Timeline clip” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 40, Marking and Finding Clips in the Timeline (mirrored copy))
+
+> “Press the F key, or click the Match Frame button at the bottom right of the Timeline Viewer” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 40, Marking and Finding Clips in the Timeline (mirrored copy))
+
+In plain words: Playhead on a shot, press F: the whole original appears in the Source Viewer on the same frame. Now you can look for a longer version, take the sound you left out, or see what else is on that take. F in the Source Viewer does the reverse and finds the frame in the timeline.
+
+**The Edit Index**
+
+> “Click any event in the Edit Index to move the playhead to that clip in the Timeline.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 40, Marking and Finding Clips in the Timeline (mirrored copy))
+
+> “Click the Option menu of the Edit Index and choose Show Offline Clips Only.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 40, Marking and Finding Clips in the Timeline (mirrored copy))
+
+In plain words: It is the timeline written as a table, one line per clip. You can search it, filter it to markers or flags, or to the clips whose file is missing. To jump the other way, from a shot to its place in the bins, right click it and choose Find in Media Pool.
+
+#### 2. Documented commands
+
+| To do this | Command or effect | Source |
+| --- | --- | --- |
+| Add a marker | M (twice to type a name at once) | Manufacturer, v18 |
+| Next or previous marker | Shift Down or Shift Up | Manufacturer, v18 |
+| Open the original of a shot | F (Match Frame) | Manufacturer, v18 |
+| Find a shot in the bins | Right click, Find in Media Pool | Manufacturer, v18 |
+| See only the missing files | Edit Index option menu, Show Offline Clips Only | Manufacturer, v18 |
+
+Not verified: step by step
+
+These steps were not checked against a manual. If a button is not where described, send me a screenshot.
+
+1. Play your assembly and add a marker at every problem.
+2. Open the Marker Index and fix them in order.
+3. Press F on one shot and look at the rest of the take.
+4. Create two duration markers on a long take.
+5. Open the Edit Index and search one clip by name.
+
+Not verified: craft habits
+
+- Choose a meaning for each colour and keep it, for example red for problems.
+- Delete a marker when the problem is solved.
+
+#### 3. Practice
+
+Watch your week 10 assembly once without stopping, marking at least five problems. Export a screenshot of the Marker Index: it is your list for day 66.
+
+Done when: each marker has a name, and you can jump to any of them from the list.
+
+#### Explain it in your own words
+
+Answer without looking back, then send your answers in chat.
+
+- What can a duration marker do that a point cannot?
+- What does F give you that the timeline clip does not?
+- How do you list only the offline clips?
+
+#### Sources for this day
+
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 40, Marking and Finding Clips in the Timeline (mirrored copy)
+
+#### Lab for this day
+
+#### Flashcards
+
+- F → Match Frame.
+- Chapters from markers → same colour, QuickTime or MP4 only.
+- Edit Index → the timeline as a searchable list.
+
+### Giorno 65: Relinking, clip attributes and scene detection
+
+#### Where you are
+
+Sooner or later a red “Media Offline” appears, or a file behaves strangely. Today you learn the three repairs that do not touch your files, and how to split a single file that holds many shots.
+
+#### 1. Theory, and why
+
+**Why media goes offline**
+
+> “DaVinci Resolve keeps track of the relationship between clips in your project and their corresponding source media on disk.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 18, Adding and Organizing Media with the Media Pool (mirrored copy))
+
+> “a Relink Media icon in the Cut and Edit page’s Media Pool will highlight orange.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 18, Adding and Organizing Media with the Media Pool (mirrored copy))
+
+In plain words: On day 1 you learned that a project links to files. If you rename a folder, move the files or unplug a drive, the link points at nothing. Your edit is intact: only the address is wrong.
+
+**Point Resolve at the new address**
+
+> “using file name and timecode as the primary criteria for drawing a correspondence between each clip and the corresponding media file on disk.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 18, Adding and Organizing Media with the Media Pool (mirrored copy))
+
+> “to quickly relink selected clips in the Media Pool to the new file path of the media on disk, using the original file paths as a guide.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 18, Adding and Organizing Media with the Media Pool (mirrored copy))
+
+In plain words: Relink Selected Clips: choose a folder and Resolve searches inside it by name and timecode, also in subfolders after asking. Change Source Folder: faster when the folder structure is the same and only its place changed. The Relink Media icon opens the list of missing files.
+
+**Clip attributes: when the file is read the wrong way**
+
+> “you can change what DaVinci Resolve considers the frame rate of the source clip to be” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 22, Modifying Clips and Clip Attributes (mirrored copy))
+
+> “Changing a clip’s Video Frame Rate will change its duration and relative playback speed in DaVinci Resolve.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 22, Modifying Clips and Clip Attributes (mirrored copy))
+
+In plain words: This is also a creative tool. A clip recorded at 50 frames per second plays at normal speed in your 25 fps project. Declare it 25 in Clip Attributes and all 50 frames of each second are shown over 2 seconds: smooth slow motion. The audio of the clip is not affected, so it no longer matches.
+
+**Splitting a single file into shots**
+
+> “use DaVinci Resolve’s Scene Detect window to automatically find the cut points and split it into individual clips” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 23, Using Scene Detection (mirrored copy))
+
+> “Do not add a clip you want to use scene detection on to the Media Pool first.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 23, Using Scene Detection (mirrored copy))
+
+> “Scene Cut Detection on the Timeline (Studio Version Only)” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 23, Using Scene Detection (mirrored copy))
+
+In plain words: [STUDIO-ONLY] the command on the timeline. The free way is the older one in the Media page: right click the file in Media Storage, Scene Cut Detection, Auto Scene Detect, check the cut list, send it to the Media Pool. Useful for an old export of yours whose project is lost.
+
+#### 2. Documented commands
+
+| To do this | Command or effect | Source |
+| --- | --- | --- |
+| Relink missing clips | Right click in the Media Pool, Relink Selected Clips | Manufacturer, v18 |
+| New location, same structure | Right click, Change Source Folder | Manufacturer, v18 |
+| Reinterpret a clip | Right click, Clip Attributes | Manufacturer, v18 |
+| Split one file into shots (free) | Media page, right click in Media Storage, Scene Cut Detection | Manufacturer, v18 |
+
+Not verified: step by step
+
+These steps were not checked against a manual. If a button is not where described, send me a screenshot.
+
+1. Copy your project’s test folder elsewhere and rename the old one.
+2. Open the project and read the offline warning.
+3. Relink with Relink Selected Clips.
+4. Put the folder back and use Change Source Folder.
+5. Interpret one 50 fps clip as 25 and play it.
+
+Not verified: craft habits
+
+- Do not rename or move media after importing. If you must, move the whole folder.
+- Never fix an offline clip by importing the file a second time: relink it, so that trims and grades stay.
+
+Looked for, not verified
+
+- Whether your camera records 50 fps in your chosen format: check its menu and help guide before planning slow motion.
+
+#### 3. Practice
+
+Break the link of a test project on purpose and repair it in both ways. Then export a short edit as one file and split it again with scene detection.
+
+Done when: you can bring every clip back online without losing a cut.
+
+#### Explain it in your own words
+
+Answer without looking back, then send your answers in chat.
+
+- What is lost when a file goes offline?
+- Relink or Change Source Folder: what is the difference?
+- Why does a 50 fps clip declared as 25 play in slow motion?
+
+#### Sources for this day
+
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 18, Adding and Organizing Media with the Media Pool (mirrored copy)
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 22, Modifying Clips and Clip Attributes (mirrored copy)
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 23, Using Scene Detection (mirrored copy)
+
+#### Lab for this day
+
+#### Flashcards
+
+- Offline → the address is wrong, the edit is safe.
+- Clip Attributes → changes how Resolve reads a file.
+- Scene detection on the timeline → Studio only; the Media page version is free.
+
+### Giorno 66: Re-edit one scene using every edit type
+
+#### Day 6 work plan (120 min)
+
+| Time | What |
+| --- | --- |
+| 30 min | Read the marker list and plan one edit for each problem |
+| 70 min | Re-edit the scene on assembly_v2 |
+| 20 min | Check tracks and sync, export, write the list |
+
+#### Where you are
+
+Day 6 of week 11. You have the marker list from day 64. Today you re-edit one scene and use every edit of the week where it is the right one.
+
+#### 1. Theory, and why
+
+**Choose the edit from the result you want**
+
+> “Three-point editing is a standard editorial method that’s shared with many other post-production applications” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 39, Three- and Four-Point Editing (mirrored copy))
+
+In plain words: Ask in this order. Must the timeline length stay? Overwrite, Replace, Fit to Fill. May it change? Insert, Ripple Overwrite, Append. Must what is below survive? Place on Top. Only the order is wrong? Shuffle. The same logic works in other editing programs.
+
+#### 2. Documented commands
+
+No new command today: you reuse the ones you know.
+
+Not verified: step by step
+
+These steps were not checked against a manual. If a button is not where described, send me a screenshot.
+
+1. Duplicate the assembly timeline and name it assembly_v2.
+2. Protect the music: lock it or turn its Auto Select off.
+3. Solve each marker with one edit and write which one.
+4. Close the gaps, then check for red sync numbers.
+5. Watch from start to end.
+
+Not verified: craft habits
+
+- One problem, one edit, then delete the marker.
+- If two edits solve it, take the one that moves less.
+
+#### 3. Practice
+
+Assignment: deliver assembly_v2 as an export, a screenshot of the timeline with named tracks, and a list with at least six edits: marker, edit used, why. I grade the choice of edit, the sync and the tracks.
+
+Done when: no marker is left, no accidental gap, no red sync number.
+
+#### Explain it in your own words
+
+Answer without looking back, then send your answers in chat.
+
+- Which edit did you use most, and why?
+- Where did you have to protect a track?
+- Which problem could no edit solve?
+
+#### Sources for this day
+
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 39, Three- and Four-Point Editing (mirrored copy)
+
+#### Lab for this day
+
+#### Flashcards
+
+- Length must stay → overwrite, replace or fit to fill.
+- Keep what is below → Place on Top.
+- Wrong order only → shuffle insert.
 
 ## Settimana 31
 
