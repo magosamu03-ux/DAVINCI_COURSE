@@ -1,5 +1,5 @@
 // Month 3 (W09-W13): weekly briefs, diagnostic cards, lab and month map.
-Object.assign(ID,{vpp:'Video Production Handbook',bib:'Video Production Handbook',loc:'Video Production Handbook',brk:'Videomaker',cnt:'Videomaker',lei:'University of Leicester',unc:'UNC Libraries',abb:'Abbott, Understanding Sound',rm18b:'BM Reference Manual 18, ch. 18',rm19:'BM Reference Manual 18, ch. 19',rm41:'BM Reference Manual 18, ch. 41',rm42:'BM Reference Manual 18, ch. 42',rm43:'BM Reference Manual 18, ch. 43',std:'BM Studio features 18.5',rm18r:'BM Reference Manual 18, ch. 18',rm22:'BM Reference Manual 18, ch. 22',rm23:'BM Reference Manual 18, ch. 23',rm34:'BM Reference Manual 18, ch. 34',rm36:'BM Reference Manual 18, ch. 36',rm38:'BM Reference Manual 18, ch. 38',rm39:'BM Reference Manual 18, ch. 39',rm40:'BM Reference Manual 18, ch. 40',rm37:'BM Reference Manual 18, ch. 37',rm46:'BM Reference Manual 18, ch. 46',rm47:'BM Reference Manual 18, ch. 47',rm50:'BM Reference Manual 18, ch. 50',rm51:'BM Reference Manual 18, ch. 51',rm53:'BM Reference Manual 18, ch. 53',rm149:'BM Reference Manual 18, ch. 149'});
+Object.assign(ID,{vpp:'Video Production Handbook',bib:'Video Production Handbook',loc:'Video Production Handbook',brk:'Videomaker',cnt:'Videomaker',lei:'University of Leicester',unc:'UNC Libraries',abb:'Abbott, Understanding Sound',rm18b:'BM Reference Manual 18, ch. 18',rm19:'BM Reference Manual 18, ch. 19',rm41:'BM Reference Manual 18, ch. 41',rm42:'BM Reference Manual 18, ch. 42',rm43:'BM Reference Manual 18, ch. 43',std:'BM Studio features 18.5',rm18r:'BM Reference Manual 18, ch. 18',rm22:'BM Reference Manual 18, ch. 22',rm23:'BM Reference Manual 18, ch. 23',rm34:'BM Reference Manual 18, ch. 34',rm36:'BM Reference Manual 18, ch. 36',rm38:'BM Reference Manual 18, ch. 38',rm39:'BM Reference Manual 18, ch. 39',rm40:'BM Reference Manual 18, ch. 40',rm37:'BM Reference Manual 18, ch. 37',rm46:'BM Reference Manual 18, ch. 46',rm47:'BM Reference Manual 18, ch. 47',rm50:'BM Reference Manual 18, ch. 50',rm51:'BM Reference Manual 18, ch. 51',rm53:'BM Reference Manual 18, ch. 53',rm149:'BM Reference Manual 18, ch. 149',rm164:'BM Reference Manual 18, ch. 164'});
 
 const M3={
 9:{genre:'Two-minute story: plan and shoot',it:'storia di due minuti: pianificare e girare',neu:'breakdown, shot list, continuity, schedule, location sound',old:'180 degree rule, metadata, room tone',
@@ -34,7 +34,18 @@ const M3={
   'Scene cut detection on the timeline is a Studio function: use the Media page version.'+ver('rm23','Scene detection')],
  drill:'Hide the toolbar buttons from yourself: do ten edits using only the keyboard, naming each one aloud before you press.',
  days:['Destination controls, insert, overwrite, append, place on top, shuffle.','Three and four point edits, replace, fit to fill.','Tracks, Auto Select, locks, linked selection.','Markers, Match Frame, Edit Index.','Relinking, clip attributes, scene detection.'],
- brief:[['30 min','Read the marker list and plan one edit for each problem'],['70 min','Re-edit the scene on assembly_v2'],['20 min','Check tracks and sync, export, write the list']]}
+ brief:[['30 min','Read the marker list and plan one edit for each problem'],['70 min','Re-edit the scene on assembly_v2'],['20 min','Check tracks and sync, export, write the list']]},
+12:{genre:'Shaping the picture on the Edit page',it:'trasformare l’immagine nella pagina Edit',neu:'transitions, transform and crop, composite modes, speed, keyframes, adjustment clip',old:'three-point editing, shot size, 30 degree rule, 50 fps',
+ pre:'A cut of the scene that works without any effect (week 11).',
+ theory:['A transition needs handles: spare picture beyond the cut.'+ver('rm47','Using transitions'),
+  'A composite mode is a sum of pixel values, with black 0 and white 1.'+ver('rm50','Composite modes'),
+  'Transforms start from the source resolution, so a 4K clip has room on a full HD timeline.'+ver('rm50','Resolution independence'),
+  'Two keyframes define a movement and the software computes the frames between.'+ver('rm53','Keyframing')],
+ ceil:['Enlarging past the source pixels softens the picture, and the compression faults of the 8-bit file are enlarged with it.'+unv('source on enlargement of compressed 8-bit footage'),
+  'Frame Blend and Optical Flow create pictures the camera never recorded: check moving edges.'+ver('rm51','Retime Process')],
+ drill:'Without notes, on one ten second shot: an eased push to 1.2, half speed in the middle, a dissolve into the next shot. Then remove everything with the reset buttons.',
+ days:['Add, align and adjust transitions.','Reframe, crop and Dynamic Zoom.','Opacity, composite modes, split screen.','Constant and variable speed.','Keyframes and easing.'],
+ brief:[['30 min','Plan a 30 to 45 second sequence with one reason for each effect'],['70 min','Build it on a copy of your timeline'],['20 min','Export, screenshot, write the reasons']]}
 };
 
 DIAG.push(
@@ -52,7 +63,14 @@ DIAG.push(
 [11,'The new clip went on the wrong track.','The destination control was on another track.','Set the orange control before the edit.','V:rm39'],
 [11,'A ripple delete removed part of the music.','The music track had Auto Select on.','Undo, turn Auto Select off or lock the track.','V:rm36'],
 [11,'A red number appears on a clip.','Picture and sound of that clip are out of sync.','Right click the number: Slip into place or Move into place.','V:rm36'],
-[11,'The clips show Media Offline.','The files were moved or renamed after import.','Relink Selected Clips, choosing the new folder.','V:rm18r']);
+[11,'The clips show Media Offline.','The files were moved or renamed after import.','Relink Selected Clips, choosing the new folder.','V:rm18r'],
+[12,'Resolve will not add a transition.','No handles: the clip is used up to its end.','Trim the clips, change the alignment or shorten it.','V:rm47'],
+[12,'The picture turns soft after reframing.','The zoom goes beyond the source pixels.','Lower the zoom, or use a 4K source.','V:rm50'],
+[12,'Faces look wide or thin.','Zoom X and Y were unlinked.','Reset the zoom and keep the two linked.','V:rm50'],
+[12,'After a speed change the sound is gone.','Variable speed mutes the audio of the clip.','Plan new sound, or use a constant speed.','V:rm51'],
+[12,'The slow motion moves in steps.','Frames are repeated.','Shoot at 50 fps, or try Optical Flow and check it.','V:rm51'],
+[12,'Every change you make creates a movement.','The setting already has a keyframe, so each new value adds another.','Reset that setting and set the keyframes again.','V:rm53'],
+[12,'A watermark appears in the export.','A Studio effect is on a clip or on an adjustment clip.','Find it and remove it.','V:std']);
 
 const theory3=w=>{const x=M3[w];return '<p><b>Genre:</b> '+x.genre+' <span class="mute">('+x.it+')</span></p><p><b>Prerequisites (prerequisiti):</b> '+x.pre+'</p><h3>Core theory and causal logic</h3>'+ul(x.theory)+'<h3>Rec.709 8-bit ceiling (limite)</h3>'+ul(x.ceil)+'<h3>Stress drill (esercizio di recupero)</h3><p>'+x.drill+'</p>'};
 const brief3=w=>'<h3>Day 6 work plan (120 min)</h3>'+t(['Time','What'],M3[w].brief);
@@ -60,7 +78,7 @@ const weeks3=()=>Object.keys(M3).map(Number);
 const inMonth3=w=>w>=9&&w<=13;
 
 const month3Html=()=>'<details class="wk" id="m3" style="--c:var(--g3)"><summary>Month 3 map (mappa del mese 3)</summary><div style="padding:0 12px 12px">'
- +'<pre class="graph">W09  plan → shoot → catalog\n └► W10  two angles → takes → first assembly\n     └► W11  every edit type → tracks → relink → re-edit</pre>'
+ +'<pre class="graph">W09  plan → shoot → catalog\n └► W10  two angles → takes → first assembly\n     └► W11  every edit type → tracks → relink → re-edit\n         └► W12  transitions → framing → layers → speed → keyframes</pre>'
  +t(['Week','Genre','New','Reused'],weeks3().map(w=>[num3(w),M3[w].genre,M3[w].neu,M3[w].old]))
  +weeks3().map(w=>'<details class="wk" style="--c:var('+COL[(w-1)%4]+')"><summary>Week '+w+' · '+M3[w].genre+'</summary><div style="padding:0 12px 12px">'+theory3(w)+'<h3>Days 1-5</h3>'+ol(M3[w].days)+brief3(w)+'</div></details>').join('')
  +'</div></details>';

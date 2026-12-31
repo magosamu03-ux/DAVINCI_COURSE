@@ -2,7 +2,7 @@
 
 Generata da `fonti/dispensa.py` a partire dalle lezioni scritte: non si modifica a mano.
 Contiene tutto ciò che è già stato spiegato, giorno per giorno, con le citazioni e le fonti. L’indice per concetto è in `CONTENT-MAP.md`; il programma fisso è in `PROGRAMMA.md`.
-Lezioni presenti: 72. La settimana 31 è il campione scritto in anticipo.
+Lezioni presenti: 78. La settimana 31 è il campione scritto in anticipo.
 
 ## Settimana 1
 
@@ -6139,6 +6139,549 @@ Answer without looking back, then send your answers in chat.
 - Length must stay → overwrite, replace or fit to fill.
 - Keep what is below → Place on Top.
 - Wrong order only → shuffle insert.
+
+## Settimana 12
+
+### Giorno 67: Transitions
+
+Week 12 overview: genre, prerequisites, limits, drill
+
+Genre: Shaping the picture on the Edit page (trasformare l’immagine nella pagina Edit)
+
+Prerequisites (prerequisiti): A cut of the scene that works without any effect (week 11).
+
+#### Core theory and causal logic
+
+- A transition needs handles: spare picture beyond the cut. BM Reference Manual 18, ch. 47 · Using transitions · VERIFIED
+- A composite mode is a sum of pixel values, with black 0 and white 1. BM Reference Manual 18, ch. 50 · Composite modes · VERIFIED
+- Transforms start from the source resolution, so a 4K clip has room on a full HD timeline. BM Reference Manual 18, ch. 50 · Resolution independence · VERIFIED
+- Two keyframes define a movement and the software computes the frames between. BM Reference Manual 18, ch. 53 · Keyframing · VERIFIED
+
+#### Rec.709 8-bit ceiling (limite)
+
+- Enlarging past the source pixels softens the picture, and the compression faults of the 8-bit file are enlarged with it. UNVERIFIED · query: source on enlargement of compressed 8-bit footage
+- Frame Blend and Optical Flow create pictures the camera never recorded: check moving edges. BM Reference Manual 18, ch. 51 · Retime Process · VERIFIED
+
+#### Stress drill (esercizio di recupero)
+
+Without notes, on one ten second shot: an eased push to 1.2, half speed in the middle, a dissolve into the next shot. Then remove everything with the reset buttons.
+
+#### Where you are
+
+Week 11 was about where clips go. This week is about what the picture does: how one image gives way to the next, how it is framed, mixed, slowed and animated. You start with transitions.
+
+#### 1. Theory, and why
+
+**A transition says something, a cut says nothing**
+
+> “Transitions are applied at edit points, and appear as editable objects in the Timeline.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 47, Using Transitions (mirrored copy))
+
+> “A dissolve in the visual language of film generally denotes a passage of time or place.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 47, Using Transitions (mirrored copy))
+
+In plain words: The straight cut is the normal way to change shot, and you have used it for ten weeks. A dissolve asks the viewer to notice the change. Use it when time or place change and the story needs you to say so. Between two shots of the same conversation it reads as a mistake.
+
+**Handles: the hidden material a transition needs**
+
+> “If there is no overlap between the heads and tails of the two clips, you may not be able to add a transition where you want.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 47, Using Transitions (mirrored copy))
+
+> “You can automatically trim the incoming and outgoing sides of each selected edit point to create the overlap needed for adding the standard transition.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 47, Using Transitions (mirrored copy))
+
+In plain words: During a dissolve both shots are on screen. A needs picture after its Out, B needs picture before its In: these spare frames are the handles (code di sicurezza). For a centred transition of 1 s at 25 fps, each side needs about half: 12 or 13 frames (my arithmetic). This is why you start recording early and stop late.
+
+**Add, align, change**
+
+> “press Command-T (Timeline > Add Transition) to add the standard transition.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 47, Using Transitions (mirrored copy))
+
+> “Your choices are “Start on Edit,” “Center on Edit,” and “End on Edit.”” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 47, Using Transitions (mirrored copy))
+
+> “Video: A simple linear dissolve; the outgoing clip fades out as the incoming clip fades in.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 47, Using Transitions (mirrored copy))
+
+In plain words: Ctrl T (Command T on Mac) adds the standard transition, one second unless you change it in the User Preferences. Double click it to open the Inspector: length, alignment, style, ease. Option (Alt) T adds only the video one, Shift T only the sound crossfade.
+
+#### 2. Documented commands
+
+| To do this | Command or effect | Source |
+| --- | --- | --- |
+| Add the standard transition | Select the edit point, Command (Ctrl) T | Manufacturer, v18 |
+| Video only, or audio only | Option (Alt) T, or Shift T | Manufacturer, v18 |
+| Change its length | Double click and use the Inspector, or drag its edge | Manufacturer, v18 |
+| Remove it | Select it, Delete | Manufacturer, v18 |
+
+Not verified: step by step
+
+These steps were not checked against a manual. If a button is not where described, send me a screenshot.
+
+1. Pick a cut where both clips were trimmed well inside the recording.
+2. Add a Cross Dissolve.
+3. Try the three alignments.
+4. Try one on a clip used from its very first frame and read the message.
+5. Delete all but the ones you can justify.
+
+Not verified: craft habits
+
+- Name the reason for each transition. No reason, straight cut.
+- One family of transitions in one film.
+
+#### 3. Practice
+
+Put one dissolve where time passes in your story and one fade to black at the end. Play both with sound. Remove them and compare.
+
+Done when: you can explain what each transition tells the viewer, and you know why one can refuse to be added.
+
+#### Explain it in your own words
+
+Answer without looking back, then send your answers in chat.
+
+- What are handles?
+- Why does a dissolve need them on both sides?
+- When is a dissolve the wrong choice?
+
+#### Sources for this day
+
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 47, Using Transitions (mirrored copy)
+
+#### Lab for this day
+
+#### Flashcards
+
+- Handles → spare frames beyond the cut, needed by a transition.
+- Command (Ctrl) T → adds the standard transition.
+- Dissolve → usually a passage of time or place.
+
+### Giorno 68: Transform, crop and reframing
+
+#### Where you are
+
+Today you change the framing after the shoot: enlarge, move, rotate, crop. It is useful and it has a price in pixels, which you will learn to calculate.
+
+#### 1. Theory, and why
+
+**The Transform controls**
+
+> “Zoom X and Y: Allows you to blow the image up or shrink it down. The X and Y parameters can be linked to lock the aspect ratio of the image” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 50, Compositing and Transforms in the Timeline (mirrored copy))
+
+> “Position X and Y: Moves the image within the frame, allowing pan and scan adjustments to be made.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 50, Compositing and Transforms in the Timeline (mirrored copy))
+
+> “Anchor Point X and Y: Defines the coordinate on that clip about which all transforms are centered.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 50, Compositing and Transforms in the Timeline (mirrored copy))
+
+In plain words: They are in the Video panel of the Inspector. Keep X and Y linked, or faces get wider or taller. The anchor point is the pin around which the picture grows and turns: move it to a face and the zoom goes towards the face.
+
+**What zooming costs**
+
+> “the final resolution correctly uses the cleanest geometric transformation based on the maximum resolution available to each source clip.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 50, Compositing and Transforms in the Timeline (mirrored copy))
+
+In plain words: Resolve starts from the original file, not from the reduced picture you see. A 4K clip is 3840 pixels wide and a Full HD timeline 1920: you can zoom up to 2 and still have one real pixel for each pixel of the screen. An HD clip on the same timeline has nothing to spare: every zoom above 1 invents pixels (arithmetic from the two sizes).
+
+**Crop, Dynamic Zoom, and what is Studio**
+
+> “Cropping a clip creates transparency so that whatever is underneath shows through.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 37, Using the Inspector in the Edit Page (mirrored copy))
+
+> “In this mode, the green box shows the starting size and position of the animated transform, while the red box shows the ending size and position of the animated transform.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 50, Compositing and Transforms in the Timeline (mirrored copy))
+
+> “Smart Reframe (Studio Version Only)” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 37, Using the Inspector in the Edit Page (mirrored copy))
+
+In plain words: Crop cuts the edges away and lets the track below appear: tomorrow you use it. Dynamic Zoom makes a slow push or a pan with two boxes, green at the start and red at the end. [STUDIO-ONLY] Smart Reframe: in the free version you reframe by hand with Zoom and Position.
+
+#### 2. Documented commands
+
+| To do this | Command or effect | Source |
+| --- | --- | --- |
+| Zoom, move, rotate | Inspector, Video, Transform | Manufacturer, v18 |
+| Cut the edges | Inspector, Video, Cropping | Manufacturer, v18 |
+| Slow push or pan | Turn on Dynamic Zoom, drag the green and red boxes | Manufacturer, v18 |
+| Reset a group | Reset button at the right of its title | Manufacturer, v18 |
+
+Not verified: step by step
+
+These steps were not checked against a manual. If a button is not where described, send me a screenshot.
+
+1. Zoom a 4K clip to 1.4 and move the face to a third of the frame.
+2. Compare with an HD clip at the same zoom, full screen.
+3. Turn on Dynamic Zoom and make a slow push.
+4. Press Swap and watch the reverse.
+5. Reset and keep only the version you prefer.
+
+Not verified: craft habits
+
+- Reframe to repair a composition or to make a second shot size, not to hide that you were undecided.
+- Check focus at 100 per cent after a zoom.
+
+#### 3. Practice
+
+From one 4K shot make a wide and a closer version and cut between them. Say if the cut works, and why (think of shot size and of the 30 degree rule).
+
+Done when: you know how far each of your clips can be enlarged without loss of real pixels.
+
+#### Explain it in your own words
+
+Answer without looking back, then send your answers in chat.
+
+- Why can a 4K clip be zoomed to 2 on a Full HD timeline?
+- What does the anchor point do?
+- Which reframing tool needs Studio?
+
+#### Sources for this day
+
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 50, Compositing and Transforms in the Timeline (mirrored copy)
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 37, Using the Inspector in the Edit Page (mirrored copy)
+
+#### Lab for this day
+
+#### Flashcards
+
+- Zoom limit, 4K on HD → 2, before pixels are enlarged.
+- Dynamic Zoom → green box is the start, red is the end.
+- Smart Reframe → Studio only.
+
+### Giorno 69: Opacity, composite modes and split screen
+
+#### Where you are
+
+Until now the upper track simply hid the lower one. Today both can be seen: through transparency, through a composite mode, or side by side.
+
+#### 1. Theory, and why
+
+**Opacity and composite modes**
+
+> “Composite modes are effects that use various mathematical operations to combine one superimposed clip with another” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 50, Compositing and Transforms in the Timeline (mirrored copy))
+
+> “black pixels have a value of 0, white pixels have a value of 1” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 50, Compositing and Transforms in the Timeline (mirrored copy))
+
+> “All composite modes interact with the Opacity slider” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 50, Compositing and Transforms in the Timeline (mirrored copy))
+
+In plain words: Put the second clip on V2. Opacity makes it see-through. A composite mode does a sum between the two pictures, pixel by pixel. With black 0 and white 1 you can predict it: multiply by 0 gives 0, by 1 gives the same value.
+
+**Three families you will use**
+
+> “black areas of either image are preserved (0 * n = 0) while white areas of either image have no effect on the output image (1 * n = n).” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 50, Compositing and Transforms in the Timeline (mirrored copy))
+
+> “Screen is the inverse of Multiply, as it preserves the lightest parts of both images” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 50, Compositing and Transforms in the Timeline (mirrored copy))
+
+> “Overlay combines useful aspects of both the Screen and Multiply composite modes” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 50, Compositing and Transforms in the Timeline (mirrored copy))
+
+In plain words: Darken (Multiply): the white of the top layer disappears, good for dark writing on white paper. Lighten (Screen): the black disappears, good for light leaks, dust, smoke filmed on black. Contrast (Overlay): grain or texture over a picture. Your black cloth is useful with the second family.
+
+**Split screen and picture in picture**
+
+> “Video Collage is designed to make it easier to create grid-based layouts of multiple video layers to create different kinds of split-screen effects” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 164, Resolve FX Transform (Video Collage) (mirrored copy))
+
+> “Cropping a clip creates transparency so that whatever is underneath shows through.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 37, Using the Inspector in the Edit Page (mirrored copy))
+
+In plain words: By hand: two tracks, crop each to half and move it into place. With more pictures, the Video Collage effect builds the grid. The Studio list does not name Video Collage: that is an absence in a list, not a promise, so check that yours shows no Studio badge or watermark. A small picture inside a big one is just Zoom and Position on V2.
+
+#### 2. Documented commands
+
+| To do this | Command or effect | Source |
+| --- | --- | --- |
+| Mix two clips | Upper clip, Inspector, Composite Mode | Manufacturer, v18 |
+| Make it see-through | Inspector, Opacity | Manufacturer, v18 |
+| Two pictures side by side | Crop and Position on two tracks, or Effects, Video Collage | Manufacturer, v18 |
+
+Not verified: step by step
+
+These steps were not checked against a manual. If a button is not where described, send me a screenshot.
+
+1. Put a clip on V1 and another on V2.
+2. Lower the opacity to 50.
+3. Try Multiply, Screen, Overlay, then set Normal.
+4. Film a lamp or some steam in front of the black cloth and put it over a shot with Screen.
+5. Build a two-part split screen by cropping.
+
+Not verified: craft habits
+
+- A composite must serve the story or it distracts.
+- Name tracks: V2 overlay.
+
+#### 3. Practice
+
+Make one split screen of two actions that happen at the same time in your story, or a phone call with both people. Then one light or steam overlay with Screen.
+
+Done when: you can choose a mode by asking which parts of the top picture should disappear.
+
+#### Explain it in your own words
+
+Answer without looking back, then send your answers in chat.
+
+- Which mode makes black disappear?
+- Which makes white disappear?
+- Why does Difference help compare two versions?
+
+#### Sources for this day
+
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 50, Compositing and Transforms in the Timeline (mirrored copy)
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 164, Resolve FX Transform (Video Collage) (mirrored copy)
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 37, Using the Inspector in the Edit Page (mirrored copy)
+
+#### Lab for this day
+
+#### Flashcards
+
+- Screen → black disappears, light stays.
+- Multiply → white disappears, dark stays.
+- Split screen by hand → crop and position on two tracks.
+
+### Giorno 70: Retime and speed
+
+#### Where you are
+
+Speed is a storytelling tool: a slow gesture, a quick passage of time, a frozen instant. On day 65 you reinterpreted a 50 fps clip. Today you use the speed controls, and you see which frames are really shown.
+
+#### 1. Theory, and why
+
+**Constant speed and freeze**
+
+> “Changes the speed of the selected clip by whatever percentage, frame rate, or duration you like.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 51, Speed Effects (mirrored copy))
+
+> “position the playhead over the frame you want to be the freeze frame, and choose Clip > Freeze Frame, or press Shift-R.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 51, Speed Effects (mirrored copy))
+
+> “If you want the speed change you’re about to make to ripple the Timeline” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 51, Speed Effects (mirrored copy))
+
+In plain words: Right click, Change Clip Speed. Decide whether the rest of the timeline should move (Ripple Sequence). A slower clip is longer: without ripple you see less of the action in the same slot.
+
+**Variable speed: the retime controls**
+
+> “Select a clip, and choose Clip > Retime Controls (Command-R).” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 51, Speed Effects (mirrored copy))
+
+> “audio that accompanies variable speed effects will be muted.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 51, Speed Effects (mirrored copy))
+
+> “five speed segments that start at 10% and increase progressively to 30%, 50%, 70%, and then 90%.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 51, Speed Effects (mirrored copy))
+
+In plain words: Ctrl R (Command R) shows a bar above the clip. Add speed points and give each segment its own speed: normal, slow on the action, normal again. A speed ramp makes the change gradual. Plan new sound, because the clip’s own audio goes silent.
+
+**How missing frames are made**
+
+> “Nearest: The most processor efficient and least sophisticated method of processing; frames are either dropped for fast motion, or duplicated for slow motion.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 51, Speed Effects (mirrored copy))
+
+> “Frame Blend: Also processor efficient, but can produce smoother results” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 51, Speed Effects (mirrored copy))
+
+> “two moving elements crossing in different directions or unpredictable camera movement can cause unwanted artifacts.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 51, Speed Effects (mirrored copy))
+
+In plain words: A 25 fps clip at half speed has only half the pictures needed. Retime Process, in the Inspector, decides what fills the gap: repeat (Nearest), mix neighbours (Frame Blend) or invent new frames (Optical Flow, the best when motion is simple, strange shapes when it is not). A 50 fps clip at half speed needs nothing invented. The Studio list marks Speed Warp, not Optical Flow.
+
+#### 2. Documented commands
+
+| To do this | Command or effect | Source |
+| --- | --- | --- |
+| Change speed | Right click, Change Clip Speed | Manufacturer, v18 |
+| Variable speed | Clip, Retime Controls, Command (Ctrl) R | Manufacturer, v18 |
+| Freeze a frame | Clip, Freeze Frame, Shift R | Manufacturer, v18 |
+| Choose the method | Inspector, Retime and Scaling, Retime Process | Manufacturer, v18 |
+
+Not verified: step by step
+
+These steps were not checked against a manual. If a button is not where described, send me a screenshot.
+
+1. Set a 25 fps clip to 50 per cent and watch a moving hand.
+2. Change the Retime Process and compare.
+3. Do the same with a 50 fps clip.
+4. Make a ramp on one gesture.
+5. Freeze the last frame of a shot.
+
+Not verified: craft habits
+
+- Decide slow motion before shooting and record 50 fps for it.
+- Slow one moment, not the whole scene.
+
+#### 3. Practice
+
+Make one gesture of your story slow with a ramp in and out. Export it twice, with Nearest and with Optical Flow, and write which you keep and why.
+
+Done when: you can say, for a clip and a speed, whether frames are repeated, skipped or all used once.
+
+#### Explain it in your own words
+
+Answer without looking back, then send your answers in chat.
+
+- Why is 50 fps at 50 per cent smoother than 25 fps at 50 per cent?
+- What happens to the sound in a variable speed effect?
+- When does Optical Flow fail?
+
+#### Sources for this day
+
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 51, Speed Effects (mirrored copy)
+
+#### Lab for this day
+
+#### Flashcards
+
+- Command (Ctrl) R → Retime Controls.
+- Nearest → repeats or drops frames.
+- Optical Flow → invents frames from the motion.
+
+### Giorno 71: Keyframes on the Edit page
+
+#### Where you are
+
+Yesterday the speed changed along the clip. The same idea works for almost any setting: you fix a value at one moment and another value later, and Resolve fills the way between.
+
+#### 1. Theory, and why
+
+**Two keyframes make a movement**
+
+> “Most parameters in the Inspector of the Edit page can be keyframed, in order to create animated effects” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 53, Keyframing Effects in the Edit Page (mirrored copy))
+
+> “It takes two keyframes at minimum to create an animated effect.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 53, Keyframing Effects in the Edit Page (mirrored copy))
+
+> “Once you’ve added at least one keyframe to a parameter, all other adjustments you make to parameters in the Inspector” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 53, Keyframing Effects in the Edit Page (mirrored copy))
+
+In plain words: A keyframe (fotogramma chiave) is a value pinned to a frame. Click the diamond next to Zoom at the start, move the playhead, change the zoom: the second keyframe appears by itself. Orange diamond: you are on a keyframe.
+
+**The shape of the movement**
+
+> “Eased keyframes create animated changes that begin slowly and accelerate to full speed, or slow down gradually to decelerate to a stop.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 53, Keyframing Effects in the Edit Page (mirrored copy))
+
+> “right-click the orange keyframe button and choose Ease In, Ease Out, or Ease In and Out” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 53, Keyframing Effects in the Edit Page (mirrored copy))
+
+In plain words: Linear moves at one speed and stops dead, like a machine. A real camera or hand starts and stops softly: that is ease. Choose it on the keyframe itself.
+
+**See and edit them on the timeline**
+
+> “that clip displays a pair of small buttons at the far right of its name bar in the Timeline, a Curve button and a Keyframe button.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 53, Keyframing Effects in the Edit Page (mirrored copy))
+
+> “a motion path appears when you turn on the onscreen transform controls” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 53, Keyframing Effects in the Edit Page (mirrored copy))
+
+In plain words: The Keyframe button opens a track where you can slide keyframes to change the timing. The Curve button shows the value as a line: the steeper the line, the faster the change. A keyframed position draws its path on the viewer.
+
+#### 2. Documented commands
+
+| To do this | Command or effect | Source |
+| --- | --- | --- |
+| Set a keyframe | Diamond button next to the setting | Manufacturer, v18 |
+| Jump between keyframes | The two arrows by the diamond, or the bracket keys | Manufacturer, v18 |
+| Soften a movement | Right click the orange diamond, Ease In and Out | Manufacturer, v18 |
+| Open the curves | Clip, Show Curve Editor, Shift C | Manufacturer, v18 |
+
+Not verified: step by step
+
+These steps were not checked against a manual. If a button is not where described, send me a screenshot.
+
+1. Animate Zoom from 1.00 to 1.15 over a whole shot.
+2. Watch it linear, then eased.
+3. Animate Position to follow a face.
+4. Open the curve editor and move one keyframe.
+5. Reset and redo with half the movement.
+
+Not verified: craft habits
+
+- A movement that the viewer notices is usually too big or too fast.
+- Two keyframes first; add a third only if needed.
+
+#### 3. Practice
+
+Give one still shot of your story a slow eased push towards the thing that matters. Then animate the opacity of a title or overlay in and out.
+
+Done when: the movement starts and stops softly and you can change its duration without redoing it.
+
+#### Explain it in your own words
+
+Answer without looking back, then send your answers in chat.
+
+- Why are two keyframes needed?
+- What does ease change?
+- What does a steep curve mean?
+
+#### Sources for this day
+
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 53, Keyframing Effects in the Edit Page (mirrored copy)
+
+#### Lab for this day
+
+#### Flashcards
+
+- Minimum keyframes → two.
+- Ease In and Out → soft start and soft stop.
+- Curve editor → Shift C.
+
+### Giorno 72: Filters, effects and adjustment clips
+
+#### Day 6 work plan (120 min)
+
+| Time | What |
+| --- | --- |
+| 30 min | Plan a 30 to 45 second sequence with one reason for each effect |
+| 70 min | Build it on a copy of your timeline |
+| 20 min | Export, screenshot, write the reasons |
+
+#### Where you are
+
+Day 6 of week 12. One last family: effects from the library, and the adjustment clip that applies them to many shots at once. Then you use each tool of the week once, for a reason.
+
+#### 1. Theory, and why
+
+**Filters and their order**
+
+> “All effects that you can add to your edit, including filters, transitions, titles, and generators, are found in the Effects panel.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 46, Editing, Adding, and Copying Effects and Filters (mirrored copy))
+
+> “To rearrange the order of multiple video filters applied to a clip: Click the move up or move down buttons in any filter’s title bar” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 46, Editing, Adding, and Copying Effects and Filters (mirrored copy))
+
+In plain words: Drag a filter on a clip, adjust it in the Effects tab of the Inspector, switch it off to compare. Two filters work in the order shown, so changing the order can change the picture.
+
+**One change, many clips**
+
+> “any filters or other effects that are applied to the Adjustment clip are also applied to all clips underneath it.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 46, Editing, Adding, and Copying Effects and Filters (mirrored copy))
+
+> “choose Edit > Paste Attributes (Option-V)” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 46, Editing, Adding, and Copying Effects and Filters (mirrored copy))
+
+> “creates an entirely new media file that replaces the original clip on the Timeline.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 46, Editing, Adding, and Copying Effects and Filters (mirrored copy))
+
+In plain words: An adjustment clip on the top track changes everything below it, and you remove it in one move. Paste Attributes copies chosen settings from one clip to others. Render in Place turns a heavy clip into a new light file, and Decompose to Original brings the settings back.
+
+**What the free version does not have**
+
+> Summary: The list of differences marks many Resolve FX as Studio, among them Film Grain, Lens Blur, Lens Flare, Motion Blur, Noise Reduction, Sharpen, Soften and Sharpen, and Stylize. (Blackmagic Design, DaVinci Resolve 18.5, Studio and iPad Features (mirrored copy))
+
+In plain words: [STUDIO-ONLY] these effects. You can often find them in the library anyway: a watermark or a Studio badge tells you. Free alternatives come in the color weeks (blur and sharpen palettes, week 18).
+
+#### 2. Documented commands
+
+| To do this | Command or effect | Source |
+| --- | --- | --- |
+| Apply an effect | Drag it from the Effects Library onto the clip | Manufacturer, v18 |
+| One effect on many clips | Effects, Adjustment Clip, on the track above | Manufacturer, v18 |
+| Copy settings | Command (Ctrl) C, then Option (Alt) V | Manufacturer, v18 |
+| Bake a heavy clip | Right click, Render in Place | Manufacturer, v18 |
+
+Not verified: step by step
+
+These steps were not checked against a manual. If a button is not where described, send me a screenshot.
+
+1. Add one filter and switch it off and on.
+2. Put an adjustment clip over three shots and reframe them all a little.
+3. Paste the Transform settings of one shot to another.
+4. Render in Place one retimed clip, then decompose it.
+5. Remove every effect that has no purpose.
+
+Not verified: craft habits
+
+- Write on the timeline, with a marker, why an effect is there.
+- Effects after the cut is stable.
+
+#### 3. Practice
+
+Assignment: a sequence of 30 to 45 seconds that uses once each: a transition, a reframing, a two-layer composite or split screen, a speed change, a keyframed movement and an adjustment clip. Deliver the export, a timeline screenshot and one line of reason per effect. I grade the reasons first.
+
+Done when: each of the six tools appears once and you can defend it.
+
+#### Explain it in your own words
+
+Answer without looking back, then send your answers in chat.
+
+- Which effect would you remove first, and why?
+- When is an adjustment clip better than Paste Attributes?
+- Which effects of the list are Studio?
+
+#### Sources for this day
+
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 46, Editing, Adding, and Copying Effects and Filters (mirrored copy)
+- Blackmagic Design, DaVinci Resolve 18.5, Studio and iPad Features (mirrored copy)
+
+#### Lab for this day
+
+#### Flashcards
+
+- Adjustment clip → its effects apply to everything below.
+- Option (Alt) V → Paste Attributes.
+- Studio effects → for example Film Grain and Noise Reduction.
 
 ## Settimana 31
 
