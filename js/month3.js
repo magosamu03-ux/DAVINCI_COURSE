@@ -1,5 +1,5 @@
 // Month 3 (W09-W13): weekly briefs, diagnostic cards, lab and month map.
-Object.assign(ID,{vpp:'Video Production Handbook',bib:'Video Production Handbook',loc:'Video Production Handbook',brk:'Videomaker',cnt:'Videomaker',lei:'University of Leicester',unc:'UNC Libraries',abb:'Abbott, Understanding Sound',rm18b:'BM Reference Manual 18, ch. 18',rm19:'BM Reference Manual 18, ch. 19',rm41:'BM Reference Manual 18, ch. 41',rm42:'BM Reference Manual 18, ch. 42',rm43:'BM Reference Manual 18, ch. 43',std:'BM Studio features 18.5',rm18r:'BM Reference Manual 18, ch. 18',rm22:'BM Reference Manual 18, ch. 22',rm23:'BM Reference Manual 18, ch. 23',rm34:'BM Reference Manual 18, ch. 34',rm36:'BM Reference Manual 18, ch. 36',rm38:'BM Reference Manual 18, ch. 38',rm39:'BM Reference Manual 18, ch. 39',rm40:'BM Reference Manual 18, ch. 40',rm37:'BM Reference Manual 18, ch. 37',rm46:'BM Reference Manual 18, ch. 46',rm47:'BM Reference Manual 18, ch. 47',rm50:'BM Reference Manual 18, ch. 50',rm51:'BM Reference Manual 18, ch. 51',rm53:'BM Reference Manual 18, ch. 53',rm149:'BM Reference Manual 18, ch. 149',rm164:'BM Reference Manual 18, ch. 164'});
+Object.assign(ID,{vpp:'Video Production Handbook',bib:'Video Production Handbook',loc:'Video Production Handbook',brk:'Videomaker',cnt:'Videomaker',lei:'University of Leicester',unc:'UNC Libraries',abb:'Abbott, Understanding Sound',rm18b:'BM Reference Manual 18, ch. 18',rm19:'BM Reference Manual 18, ch. 19',rm41:'BM Reference Manual 18, ch. 41',rm42:'BM Reference Manual 18, ch. 42',rm43:'BM Reference Manual 18, ch. 43',std:'BM Studio features 18.5',rm18r:'BM Reference Manual 18, ch. 18',rm22:'BM Reference Manual 18, ch. 22',rm23:'BM Reference Manual 18, ch. 23',rm34:'BM Reference Manual 18, ch. 34',rm36:'BM Reference Manual 18, ch. 36',rm38:'BM Reference Manual 18, ch. 38',rm39:'BM Reference Manual 18, ch. 39',rm40:'BM Reference Manual 18, ch. 40',rm37:'BM Reference Manual 18, ch. 37',rm46:'BM Reference Manual 18, ch. 46',rm47:'BM Reference Manual 18, ch. 47',rm50:'BM Reference Manual 18, ch. 50',rm51:'BM Reference Manual 18, ch. 51',rm53:'BM Reference Manual 18, ch. 53',rm149:'BM Reference Manual 18, ch. 149',rm164:'BM Reference Manual 18, ch. 164',rm02c:'BM Reference Manual 18, ch. 2',rm04c:'BM Reference Manual 18, ch. 4',rm16c:'BM Reference Manual 18, ch. 16',rm29:'BM Reference Manual 18, ch. 29',rm31:'BM Reference Manual 18, ch. 31',rm32:'BM Reference Manual 18, ch. 32',rm48:'BM Reference Manual 18, ch. 48'});
 
 const M3={
 9:{genre:'Two-minute story: plan and shoot',it:'storia di due minuti: pianificare e girare',neu:'breakdown, shot list, continuity, schedule, location sound',old:'180 degree rule, metadata, room tone',
@@ -45,7 +45,18 @@ const M3={
   'Frame Blend and Optical Flow create pictures the camera never recorded: check moving edges.'+ver('rm51','Retime Process')],
  drill:'Without notes, on one ten second shot: an eased push to 1.2, half speed in the middle, a dissolve into the next shot. Then remove everything with the reset buttons.',
  days:['Add, align and adjust transitions.','Reframe, crop and Dynamic Zoom.','Opacity, composite modes, split screen.','Constant and variable speed.','Keyframes and easing.'],
- brief:[['30 min','Plan a 30 to 45 second sequence with one reason for each effect'],['70 min','Build it on a copy of your timeline'],['20 min','Export, screenshot, write the reasons']]}
+ brief:[['30 min','Plan a 30 to 45 second sequence with one reason for each effect'],['70 min','Build it on a copy of your timeline'],['20 min','Export, screenshot, write the reasons']]},
+13:{genre:'Organising and locking the cut',it:'organizzare e chiudere il montaggio',neu:'compound and nested timelines, versions and backups, title controls and safe areas, stills, Cut page trimming, Quick Export, layouts and shortcuts, picture lock',old:'titles, Source Tape, Take Selector, archive, Rule of Six',
+ pre:'The scene re-edited in week 11 and shaped in week 12.',
+ theory:['A nested timeline is edited once and used elsewhere, but its block does not change length by itself.'+ver('rm42','Nested timelines'),
+  'Live Save keeps the present state, backups keep earlier states.'+ver('rm04c','Project Save and Load'),
+  'The standard title safe area is the inner 80 per cent of the frame.'+ver('rm48','Safe areas'),
+  'After picture lock no more editorial changes are made: color and sound are built on it.'],
+ ceil:['A new export never adds quality to 8-bit Rec.709 footage, it can only keep or lose it.'+unv('source on re-encoding 8-bit footage'),
+  'Smooth Cut invents in-between pictures: check faces and hands frame by frame.'+ver('rm31','Adding Smooth Cuts')],
+ drill:'Without the mouse: set In and Out, make three edits, add a marker, a transition and a version of the timeline. Note where you had to reach for the mouse.',
+ days:['Compound clips and nested timelines.','Versions, backups and comparison.','Titles, safe areas, generators, stills.','Cut page trimming, Smooth Cut, Quick Export.','Layouts, preferences, shortcuts, variables.'],
+ brief:[['30 min','Three viewing passes with notes'],['60 min','Last corrections and titles'],['30 min','Lock, export, archive, send']]}
 };
 
 DIAG.push(
@@ -70,7 +81,14 @@ DIAG.push(
 [12,'After a speed change the sound is gone.','Variable speed mutes the audio of the clip.','Plan new sound, or use a constant speed.','V:rm51'],
 [12,'The slow motion moves in steps.','Frames are repeated.','Shoot at 50 fps, or try Optical Flow and check it.','V:rm51'],
 [12,'Every change you make creates a movement.','The setting already has a keyframe, so each new value adds another.','Reset that setting and set the keyframes again.','V:rm53'],
-[12,'A watermark appears in the export.','A Studio effect is on a clip or on an adjustment clip.','Find it and remove it.','V:std']);
+[12,'A watermark appears in the export.','A Studio effect is on a clip or on an adjustment clip.','Find it and remove it.','V:std'],
+[13,'The master timeline shows black inside a scene.','Clips were removed or shortened in the nested timeline.','Shorten the block in the master.','V:rm42'],
+[13,'A shortcut does nothing, or does something else.','Another panel has focus.','Click the right panel. Turn on the focus indicator.','V:rm02c'],
+[13,'You restored a backup and your timeline did not change.','A backup returns as a new timeline.','Look in the Media Pool for the name ending in Backup.','V:rm34'],
+[13,'A title is cut at the edge on the phone.','The text is outside the title safe area.','Show the safe areas and move the text inside.','V:rm48'],
+[13,'The logo sits in a white box.','The image format has no transparency.','Use a PNG with transparency.','V:rm48'],
+[13,'Smooth Cut deforms the face.','The two frames are too different or the transition is too long.','Use 2 to 6 frames, or cover with B-roll.','V:rm31'],
+[13,'Quick Export gave only a short piece.','In and Out points were set on the timeline.','Clear them and export again.','V:rm32']);
 
 const theory3=w=>{const x=M3[w];return '<p><b>Genre:</b> '+x.genre+' <span class="mute">('+x.it+')</span></p><p><b>Prerequisites (prerequisiti):</b> '+x.pre+'</p><h3>Core theory and causal logic</h3>'+ul(x.theory)+'<h3>Rec.709 8-bit ceiling (limite)</h3>'+ul(x.ceil)+'<h3>Stress drill (esercizio di recupero)</h3><p>'+x.drill+'</p>'};
 const brief3=w=>'<h3>Day 6 work plan (120 min)</h3>'+t(['Time','What'],M3[w].brief);
@@ -78,7 +96,7 @@ const weeks3=()=>Object.keys(M3).map(Number);
 const inMonth3=w=>w>=9&&w<=13;
 
 const month3Html=()=>'<details class="wk" id="m3" style="--c:var(--g3)"><summary>Month 3 map (mappa del mese 3)</summary><div style="padding:0 12px 12px">'
- +'<pre class="graph">W09  plan → shoot → catalog\n └► W10  two angles → takes → first assembly\n     └► W11  every edit type → tracks → relink → re-edit\n         └► W12  transitions → framing → layers → speed → keyframes</pre>'
+ +'<pre class="graph">W09  plan → shoot → catalog\n └► W10  two angles → takes → first assembly\n     └► W11  every edit type → tracks → relink → re-edit\n         └► W12  transitions → framing → layers → speed → keyframes\n             └► W13  containers → versions → text → picture lock</pre>'
  +t(['Week','Genre','New','Reused'],weeks3().map(w=>[num3(w),M3[w].genre,M3[w].neu,M3[w].old]))
  +weeks3().map(w=>'<details class="wk" style="--c:var('+COL[(w-1)%4]+')"><summary>Week '+w+' · '+M3[w].genre+'</summary><div style="padding:0 12px 12px">'+theory3(w)+'<h3>Days 1-5</h3>'+ol(M3[w].days)+brief3(w)+'</div></details>').join('')
  +'</div></details>';

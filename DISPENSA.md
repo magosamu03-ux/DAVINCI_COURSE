@@ -2,7 +2,7 @@
 
 Generata da `fonti/dispensa.py` a partire dalle lezioni scritte: non si modifica a mano.
 Contiene tutto ciò che è già stato spiegato, giorno per giorno, con le citazioni e le fonti. L’indice per concetto è in `CONTENT-MAP.md`; il programma fisso è in `PROGRAMMA.md`.
-Lezioni presenti: 78. La settimana 31 è il campione scritto in anticipo.
+Lezioni presenti: 84. La settimana 31 è il campione scritto in anticipo.
 
 ## Settimana 1
 
@@ -6682,6 +6682,615 @@ Answer without looking back, then send your answers in chat.
 - Adjustment clip → its effects apply to everything below.
 - Option (Alt) V → Paste Attributes.
 - Studio effects → for example Film Grain and Noise Reduction.
+
+## Settimana 13
+
+### Giorno 73: Compound clips and nested timelines
+
+Week 13 overview: genre, prerequisites, limits, drill
+
+Genre: Organising and locking the cut (organizzare e chiudere il montaggio)
+
+Prerequisites (prerequisiti): The scene re-edited in week 11 and shaped in week 12.
+
+#### Core theory and causal logic
+
+- A nested timeline is edited once and used elsewhere, but its block does not change length by itself. BM Reference Manual 18, ch. 42 · Nested timelines · VERIFIED
+- Live Save keeps the present state, backups keep earlier states. BM Reference Manual 18, ch. 4 · Project Save and Load · VERIFIED
+- The standard title safe area is the inner 80 per cent of the frame. BM Reference Manual 18, ch. 48 · Safe areas · VERIFIED
+- After picture lock no more editorial changes are made: color and sound are built on it.
+
+#### Rec.709 8-bit ceiling (limite)
+
+- A new export never adds quality to 8-bit Rec.709 footage, it can only keep or lose it. UNVERIFIED · query: source on re-encoding 8-bit footage
+- Smooth Cut invents in-between pictures: check faces and hands frame by frame. BM Reference Manual 18, ch. 31 · Adding Smooth Cuts · VERIFIED
+
+#### Stress drill (esercizio di recupero)
+
+Without the mouse: set In and Out, make three edits, add a marker, a transition and a version of the timeline. Note where you had to reach for the mouse.
+
+#### Where you are
+
+Your cut has grown: many clips on several tracks. Today you group them. A block of clips can behave as one, and a whole timeline can be used inside another. This is different from the Take Selector of day 58, which keeps alternatives for one place.
+
+#### 1. Theory, and why
+
+**Three containers, three jobs**
+
+> “Take Selectors, compound clips, and nested timelines all appear as a single clip in the Timeline, but they all organize multiple clips in different ways.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 42, Take Selectors, Compound Clips, and Nested Timelines (mirrored copy))
+
+> “Compound clips and nested timelines let you organize multiple clips horizontally, so that you can manage long or short sequences of clips within an edit as a single clip, when convenient.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 42, Take Selectors, Compound Clips, and Nested Timelines (mirrored copy))
+
+In plain words: A Take Selector stacks alternatives. A compound clip (clip composta) packs a piece of your edit. A nested timeline (timeline annidata) is a whole timeline used as a clip.
+
+**Compound clips**
+
+> “This allows you to work with a block of clips as if it were a single unit, governed by a single set of Inspector controls, and able to be connected to another clip in your timeline by a single transition.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 42, Take Selectors, Compound Clips, and Nested Timelines (mirrored copy))
+
+> “The Timeline updates with the contents of the compound clip, which you can re-edit at your discretion.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 42, Take Selectors, Compound Clips, and Nested Timelines (mirrored copy))
+
+> “The compound clip is replaced by the individual clips it was made from.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 42, Take Selectors, Compound Clips, and Nested Timelines (mirrored copy))
+
+In plain words: Select the clips, right click, New Compound Clip, give it a name. Open in Timeline lets you change what is inside; the path at the bottom left of the timeline brings you back. Decompose in Place undoes the packing.
+
+**Nested timelines**
+
+> “Timelines, and sections of timelines, can be edited inside other timelines, either partially or whole.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 42, Take Selectors, Compound Clips, and Nested Timelines (mirrored copy))
+
+> “Editing an original timeline does nothing to change the duration of nested instances of that timeline inside other timelines.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 42, Take Selectors, Compound Clips, and Nested Timelines (mirrored copy))
+
+> “If you trim or delete clips in the original timeline that appear in nested instances of that timeline, then those areas of the nested timeline simply go black.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 42, Take Selectors, Compound Clips, and Nested Timelines (mirrored copy))
+
+In plain words: Make one timeline for each scene and drag them, in order, into a master. Each scene stays small and easy to work on. The price: the block in the master keeps its old length. After you shorten a scene, check the master for black.
+
+#### 2. Documented commands
+
+| To do this | Command or effect | Source |
+| --- | --- | --- |
+| Group clips | Select them, right click, New Compound Clip | Manufacturer, v18 |
+| Change what is inside | Right click, Open in Timeline | Manufacturer, v18 |
+| Undo the group | Right click, Decompose in Place | Manufacturer, v18 |
+| Use a timeline as a clip | Drag it from the Media Pool into another timeline | Manufacturer, v18 |
+| Edit its source clips instead | Turn on Edit, Decompose Compound Clips on Edit | Manufacturer, v18 |
+
+Not verified: step by step
+
+These steps were not checked against a manual. If a button is not where described, send me a screenshot.
+
+1. Duplicate your timeline first.
+2. Select three clips of one moment and make a compound clip.
+3. Open it, trim one clip, return with the path control.
+4. Decompose it.
+5. Make two scene timelines and drag them into a master. Shorten one scene and look at the master.
+
+Not verified: craft habits
+
+- Name a compound clip after its content, not “Compound Clip 1”.
+- Group only when the group is useful: one effect, one transition, one scene to move.
+
+#### 3. Practice
+
+Divide your story into two or three scene timelines and build a master from them. Write one advantage and one problem you found.
+
+Done when: for a given need you can say: alternatives, a block, or a whole scene.
+
+#### Explain it in your own words
+
+Answer without looking back, then send your answers in chat.
+
+- How does a compound clip differ from a Take Selector?
+- What happens in the master when you shorten a clip inside a scene?
+- How do you get the separate clips back?
+
+#### Sources for this day
+
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 42, Take Selectors, Compound Clips, and Nested Timelines (mirrored copy)
+
+#### Lab for this day
+
+#### Flashcards
+
+- Compound clip → several clips packed as one, can be decomposed.
+- Nested timeline → a timeline used as a clip inside another.
+- After shortening a nested scene → check the master for black.
+
+### Giorno 74: Timeline versions
+
+#### Where you are
+
+The cut will change again. Today you learn how to keep what you had: copies made on purpose, copies made by the program, and a way to see what changed between two of them.
+
+#### 1. Theory, and why
+
+**A version is a copy made on purpose**
+
+> “You can also duplicate existing timelines in preparation for saving a copy prior to making modifications, or as a starting point for a different version of your content.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 34, Creating and Working with Timelines (mirrored copy))
+
+> “The duplicate timeline appears with “copy” appended to the name.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 34, Creating and Working with Timelines (mirrored copy))
+
+> “Just the timeline and its associated clip information are exported; none of the actual media files are included.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 34, Creating and Working with Timelines (mirrored copy))
+
+In plain words: Right click the timeline in the Media Pool, Duplicate Timeline, and rename it at once with a number and the intention: story_v02_shorter. A single timeline can also travel to another project as a .drt file, without the video.
+
+**Keep old versions without paying for them**
+
+> “Disabled timelines are never loaded into RAM, have no effect on the speed at which a project opens, saves, exports, or loads, and have no effect on program performance.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 34, Creating and Working with Timelines (mirrored copy))
+
+> “A disabled timeline cannot be opened in any page of DaVinci Resolve.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 34, Creating and Working with Timelines (mirrored copy))
+
+In plain words: Ten versions can slow a small computer. Disable the old ones: they stay in the Media Pool and wake up with Enable Timeline.
+
+**The safety nets that work by themselves**
+
+> “Enabled by default, Live Save is a progressive, fast, always-on autosave mechanism that “saves as you go.”” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 4, System and User Preferences (mirrored copy))
+
+> “By default, a new backup is saved every 10 minutes, resulting in six backups within the last hour.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 34, Creating and Working with Timelines (mirrored copy))
+
+> “Restoring a timeline backup does not overwrite your current timeline.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 34, Creating and Working with Timelines (mirrored copy))
+
+> “Opening a project backup does not overwrite the original project; project backups are always opened as independent projects.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 4, System and User Preferences (mirrored copy))
+
+In plain words: Live Save keeps the present: it overwrites the past. Backups keep the past. Turn on Timeline Backups and Project Backups in the User Preferences. By default they are written on the scratch disk, so they do not protect you from a broken disk: that is the job of the archive on another drive (day 44).
+
+**See what changed**
+
+> “Right-click a second timeline in the Media Pool, and choose Compare With Current Timeline.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 34, Creating and Working with Timelines (mirrored copy))
+
+> “This lets you have two (or more) timelines open at the same time, making it easy to edit clips from one timeline to another.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 34, Creating and Working with Timelines (mirrored copy))
+
+In plain words: The comparison window marks the sections that differ. Tabs and stacked timelines (Timeline View Options) show two cuts one above the other, so you can drag a moment from the old one into the new one.
+
+#### 2. Documented commands
+
+| To do this | Command or effect | Source |
+| --- | --- | --- |
+| Duplicate | Right click the timeline, Duplicate Timeline | Manufacturer, v18 |
+| Put an old version to sleep | Right click, Disable Timeline | Manufacturer, v18 |
+| Turn on automatic copies | User Preferences, Project Save and Load: Timeline Backups and Project Backups | Manufacturer, v18 |
+| Go back to an automatic copy | Right click the timeline, Restore Timeline Backup | Manufacturer, v18 |
+| Compare two versions | Right click the other one, Compare With Current Timeline | Manufacturer, v18 |
+| Export one timeline | File, Export, Export AAF, XML, DRT | Manufacturer, v18 |
+
+Not verified: step by step
+
+These steps were not checked against a manual. If a button is not where described, send me a screenshot.
+
+1. Duplicate your story timeline and rename both.
+2. Change the opening in the new one.
+3. Compare the two.
+4. Switch on the two kinds of backup.
+5. After ten minutes of work, restore one and check that it appears as a new timeline.
+
+Not verified: craft habits
+
+- One naming scheme: story_v01, story_v02.
+- One line per version about what you tried.
+- Never make a risky change on the only copy.
+
+#### 3. Practice
+
+On a duplicate, make your story 20 per cent shorter. Compare it with the previous version and write which you keep and why.
+
+Done when: you can return to any earlier state without fear.
+
+#### Explain it in your own words
+
+Answer without looking back, then send your answers in chat.
+
+- What is the difference between Live Save and a backup?
+- What does restoring a timeline backup overwrite?
+- What does a .drt file not contain?
+
+#### Sources for this day
+
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 34, Creating and Working with Timelines (mirrored copy)
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 4, System and User Preferences (mirrored copy)
+
+#### Lab for this day
+
+#### Flashcards
+
+- Duplicate Timeline → a version you make on purpose.
+- Restore Timeline Backup → creates a new timeline, overwrites nothing.
+- .drt → one timeline, no media.
+
+### Giorno 75: Titles, generators and stills
+
+#### Where you are
+
+On day 28 you added a plain title. Today you control its look, keep it inside the safe area, reuse a style, and add two sources that were not recorded by your camera: generators and still images.
+
+#### 1. Theory, and why
+
+**Which title, and its controls**
+
+> “Titles and generators can be edited much like any other clip.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 48, Titles, Generators, and Stills (mirrored copy))
+
+> “The Title panel contains all of the text editing, styling, and sizing controls used to edit the contents and look of a title in your project, including the Rich Text, Drop Shadow, Stroke, and Background parameters.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 48, Titles, Generators, and Stills (mirrored copy))
+
+> “An advanced title generator based on the title generation tools on the Fusion page.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 48, Titles, Generators, and Stills (mirrored copy))
+
+In plain words: Text and Lower 3rd (the name line, sottopancia) are enough for this film. With rich text you select some letters and style only those. Shadow, stroke and background make words readable on a busy picture. Text+ and the Fusion titles are templates built in Fusion: use them as they are from the Effects Library; this course does not build Fusion nodes for text.
+
+**Safe areas: the rule that was missing**
+
+> “choose View > Safe Area > On.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 48, Titles, Generators, and Stills (mirrored copy))
+
+> “An outline showing the outer 90% action safe area of the frame.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 48, Titles, Generators, and Stills (mirrored copy))
+
+> “An outline showing the outer 80% title safe area of the frame.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 48, Titles, Generators, and Stills (mirrored copy))
+
+> “The default values are 93% for Action Area and 90% for Title Area.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 48, Titles, Generators, and Stills (mirrored copy))
+
+In plain words: On day 28 no manufacturer rule had been read. Here it is. Keep text inside the inner frame. The last quotation refers to the custom overlay you can switch on in the preferences, which has its own starting values.
+
+**Reuse a style, and generators**
+
+> “you can drag any title from the Timeline to the Media Pool, and it will be saved as a separate clip.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 48, Titles, Generators, and Stills (mirrored copy))
+
+> “Generators, with the exception of Solid Color, lack editable parameters other than the Composite, Transform, Cropping, and Dynamic Zoom parameters that are standard for every clip.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 48, Titles, Generators, and Stills (mirrored copy))
+
+In plain words: Make the name line once, save it, use it for every person: the family look comes for free. A generator is a picture that Resolve makes. Solid Color is a background for a title or a black pause; the grey ramps and colour bars are pictures with known values, useful later to learn the scopes.
+
+**Still images**
+
+> “By default, imported stills are 10 seconds long, but you can extend a still image’s Out point to a maximum of 17 hours and 40 minutes in length” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 48, Titles, Generators, and Stills (mirrored copy))
+
+> “still image clips have the same Composite, Transform, Cropping, Retime, and Scaling attributes as any other clip.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 48, Titles, Generators, and Stills (mirrored copy))
+
+> Summary: The table of still formats marks transparency (alpha channel) as present in .png and .tif and absent in .jpg. (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 48, Titles, Generators, and Stills (mirrored copy))
+
+In plain words: A photo, a drawing, a logo. A PNG with transparency sits over your picture; a JPG brings its full rectangle. A still can move: you know Dynamic Zoom (day 68) and keyframes (day 71).
+
+#### 2. Documented commands
+
+| To do this | Command or effect | Source |
+| --- | --- | --- |
+| Change the look of a title | Inspector, Video, Title panel | Manufacturer, v18 |
+| Show the safe areas | View, Safe Area, On | Manufacturer, v18 |
+| Keep a title style | Drag the title from the timeline to the Media Pool | Manufacturer, v18 |
+| Add a generator | Effects Library, Toolbox, Generators | Manufacturer, v18 |
+| Add a still | Import it like a clip and edit it in | Manufacturer, v18 |
+
+Not verified: step by step
+
+These steps were not checked against a manual. If a button is not where described, send me a screenshot.
+
+1. Add a lower third and type a name.
+2. Show the safe areas and move the text inside the inner frame.
+3. Add a soft shadow.
+4. Drag the title to the Media Pool and use it again.
+5. Put a Solid Color under a title.
+6. Import a PNG and a JPG and compare them over a shot.
+
+Not verified: craft habits
+
+- One font family for the whole film.
+- Titles on their own top track, named “titles”.
+- Read every text aloud once: spelling errors are seen by everyone.
+
+#### 3. Practice
+
+Make the opening title and a name line for your story in one style, both inside title safe. Add one still that the story needs, with a slow movement.
+
+Done when: the two titles look like one family and sit inside the safe area.
+
+#### Explain it in your own words
+
+Answer without looking back, then send your answers in chat.
+
+- How does Text+ differ from Text?
+- What share of the frame is title safe in the standard overlay?
+- Which still format keeps transparency?
+
+#### Sources for this day
+
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 48, Titles, Generators, and Stills (mirrored copy)
+
+#### Lab for this day
+
+#### Flashcards
+
+- Title safe (standard overlay) → the inner 80% of the frame.
+- PNG → can carry transparency.
+- Default length of an imported still → 10 seconds.
+
+### Giorno 76: The Cut page in depth and Quick Export
+
+#### Where you are
+
+On day 25 you met the Cut page: Source Tape and Append. Today you trim there, use its transition buttons on a jump cut, and make a quick copy to watch.
+
+#### 1. Theory, and why
+
+**Trimming on the Cut page**
+
+> “When trimming on the main track (track 1) in the Cut page, you can disable the automatic rippling of the clips on that track.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 29, Trimming in the Cut Page (mirrored copy))
+
+> “Moving or resizing clips on Track 2 and above only moves or resizes that one clip; other clips in the Timeline are not rearranged and the Timeline is not rippled when you do this.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 29, Trimming in the Cut Page (mirrored copy))
+
+> “You can double-click any edit point between two clips in the Timeline or Upper Timeline to open up the Trim Editor” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 29, Trimming in the Cut Page (mirrored copy))
+
+In plain words: On track 1 the Cut page closes and opens space by itself: it ripples (day 20). Above track 1 it does not. The Ripple On button switches this off, or you hold Option (Alt) while dragging. The Trim Editor shows the two sides of a cut as two strips of frames.
+
+**The jump cut and Smooth Cut**
+
+> “Smooth Cuts are special-purpose transitions designed to make short jump cuts in the middle of a clip unnoticeable.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 31, Video and Audio Effects in the Cut Page (mirrored copy))
+
+> “The more motion there is in the background of the shot, and the more the speaker changes position, the harder it will be to get a useful result using Smooth Cut.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 31, Video and Audio Effects in the Cut Page (mirrored copy))
+
+> “2- to 6-frame Smooth Cut transitions often work best to disguise jump cuts.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 31, Video and Audio Effects in the Cut Page (mirrored copy))
+
+In plain words: You remove a hesitation from a person speaking to camera and the head jumps. Smooth Cut computes in-between pictures from the two sides. It can work with a still background and a small change. Otherwise cover the cut with B-roll (day 26).
+
+**Quick Export**
+
+> “You can choose File > Quick Export to use one of a variety of export presets to export your program from any page of DaVinci Resolve.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 32, Quick Export (mirrored copy))
+
+> “If no timeline In or Out points have been set, the entire timeline will be exported.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 32, Quick Export (mirrored copy))
+
+> “To use custom export options, you can use the Deliver page.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 32, Quick Export (mirrored copy))
+
+In plain words: For a copy to watch on the phone or to send for comments. The master with your own settings still comes from the Deliver page (day 46).
+
+#### 2. Documented commands
+
+| To do this | Command or effect | Source |
+| --- | --- | --- |
+| Stop the automatic ripple | Ripple On button, or hold Option (Alt) while trimming | Manufacturer, v18 |
+| Fine trim one cut | Double click the edit point to open the Trim Editor | Manufacturer, v18 |
+| Split at the playhead | Command (Ctrl) Backslash | Manufacturer, v18 |
+| Dissolve or Smooth Cut | The buttons under the Media Pool | Manufacturer, v18 |
+| Quick copy | File, Quick Export | Manufacturer, v18 |
+
+Not verified: step by step
+
+These steps were not checked against a manual. If a button is not where described, send me a screenshot.
+
+1. Open the Cut page on a duplicate timeline.
+2. Shorten a clip on track 1 and watch the rest move.
+3. Repeat while holding Option (Alt).
+4. Double click a cut and trim it in the Trim Editor.
+5. Remove a hesitation and try a Smooth Cut of 4 frames.
+6. Quick Export and watch the file on another screen.
+
+Not verified: craft habits
+
+- Cut page for broad moves, Edit page when several tracks need care.
+- Judge the exported file, not only the timeline.
+
+#### 3. Practice
+
+On a duplicate, remove two hesitations or dead moments. Solve one with Smooth Cut and one with B-roll or a shot change. Quick Export, watch on the phone, write which solution shows.
+
+Done when: you can predict when a Smooth Cut will fail, and you have watched a file outside Resolve.
+
+#### Explain it in your own words
+
+Answer without looking back, then send your answers in chat.
+
+- Which track ripples by itself on the Cut page?
+- Why does a moving background defeat Smooth Cut?
+- When do you use Quick Export and when the Deliver page?
+
+#### Sources for this day
+
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 29, Trimming in the Cut Page (mirrored copy)
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 31, Video and Audio Effects in the Cut Page (mirrored copy)
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 32, Quick Export (mirrored copy)
+
+#### Lab for this day
+
+#### Flashcards
+
+- Cut page, track 1 → trimming ripples by itself.
+- Smooth Cut length → often best at 2 to 6 frames.
+- Quick Export with no In and Out → exports the whole timeline.
+
+### Giorno 77: Interface, preferences and keyboard shortcuts
+
+#### Where you are
+
+After thirteen weeks you know what you use every day. Today you shape the program around that: panels and layouts, preferences, keyboard shortcuts and names that write themselves.
+
+#### 1. Theory, and why
+
+**Panels, focus and layouts**
+
+> “clicking an item or control within a particular panel makes that panel the active panel, which serves to direct keyboard shortcuts that are shared among many panels to the particular panel you’re using.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 2, Using the DaVinci Resolve User Interface (mirrored copy))
+
+> “When on, a red line at the top of the active panel indicates that it has focus.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 2, Using the DaVinci Resolve User Interface (mirrored copy))
+
+> “choose Workspace > Layout Presets > Save Layout As Preset.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 2, Using the DaVinci Resolve User Interface (mirrored copy))
+
+> “If you don’t like the current layout and you want to go back to the default, choose Workspace > Reset UI Layout.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 2, Using the DaVinci Resolve User Interface (mirrored copy))
+
+In plain words: A shortcut that seems dead usually went to another panel. Switch on the focus indicator in the UI Settings of the User Preferences. Arrange the panels as you like and save them; Reset brings the original back.
+
+**Preferences are not Project Settings**
+
+> “The DaVinci Resolve Preferences window contains workstation-specific settings for customizing how DaVinci Resolve works, divided into System and User panes” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 4, System and User Preferences (mirrored copy))
+
+> “This preference limits the total amount of system memory that Resolve uses, keeping memory available for other applications.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 4, System and User Preferences (mirrored copy))
+
+> “If you’ve updated certain System Preferences, you’ll be prompted to restart DaVinci Resolve” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 4, System and User Preferences (mirrored copy))
+
+In plain words: Preferences say how the program works on this computer (System) and for you (User): memory, disks, saving, default editing values. Project Settings (day 14) say how this film behaves: frame rate, resolution. Look in the right window.
+
+**Keyboard Customization**
+
+> “This window lets you choose which set of keyboard shortcuts you want to use, discover which keyboard shortcuts are available, or create your own custom keyboard mappings” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 4, System and User Preferences (mirrored copy))
+
+> “To see what command a particular key of the keyboard is mapped to, you can click any combination of modifier and other keys on the virtual keyboard at the top of this window.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 4, System and User Preferences (mirrored copy))
+
+> “keyboard shortcuts can only be remapped to commands that functionally exist within DaVinci Resolve” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 4, System and User Preferences (mirrored copy))
+
+> “All keyboard shortcuts that use the Option key in macOS use the ALT key in Windows and Linux, and all keyboard shortcuts that use the Command key in macOS use the Control key in Windows and Linux.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 2, Using the DaVinci Resolve User Interface (mirrored copy))
+
+In plain words: It answers two questions: what does this key do, and which key does this command? You can load a set that imitates another editing program, or save your own. While you study, keep the DaVinci Resolve default, because every lesson uses it.
+
+**Names that write themselves**
+
+> “you can use “metadata variables” that you can add into supported text fields that let you reference other metadata for that clip.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 16, Using Variables and Keywords (mirrored copy))
+
+> “Type the percentage sign (%) and a scrolling list appears showing all variables that are available.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 16, Using Variables and Keywords (mirrored copy))
+
+> “for clips where a referenced metadata field is empty, no characters appear for that corresponding metadata variable’s tag” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 16, Using Variables and Keywords (mirrored copy))
+
+In plain words: Put scene, shot and take variables in the clip name and the Media Pool reads 12_A_3 instead of C0047. The same works for the file name on the Deliver page. It only works if the fields are filled (day 53).
+
+#### 2. Documented commands
+
+| To do this | Command or effect | Source |
+| --- | --- | --- |
+| Save a layout | Workspace, Layout Presets, Save Layout As Preset | Manufacturer, v18 |
+| Original layout | Workspace, Reset UI Layout | Manufacturer, v18 |
+| Open the preferences | DaVinci Resolve, Preferences, or Command (Ctrl) Comma | Manufacturer, v18 |
+| Open the shortcut editor | DaVinci Resolve, Keyboard Customization | Manufacturer, v18 |
+| Insert a variable | Type % in a field that accepts variables | Manufacturer, v18 |
+
+Not verified: step by step
+
+These steps were not checked against a manual. If a button is not where described, send me a screenshot.
+
+1. Switch on the focus indicator.
+2. Arrange the Edit page and save the layout as “edit”.
+3. Reset, then load your preset.
+4. In Keyboard Customization search “ripple” and read the list.
+5. Give five clips a name made of scene, shot and take variables.
+
+Not verified: craft habits
+
+- Learn the key the third time you open the same menu.
+- Save your own preset instead of changing the default one.
+- If you change computer, export your layout and your keys.
+
+#### 3. Practice
+
+Write from memory the fifteen shortcuts you use most. Check them in Keyboard Customization, correct them, repeat tomorrow.
+
+Done when: fifteen shortcuts without looking.
+
+#### Explain it in your own words
+
+Answer without looking back, then send your answers in chat.
+
+- Why can a shortcut do nothing?
+- Which window holds the frame rate, and which the memory limit?
+- What appears if a variable points to an empty field?
+
+#### Sources for this day
+
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 2, Using the DaVinci Resolve User Interface (mirrored copy)
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 4, System and User Preferences (mirrored copy)
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 16, Using Variables and Keywords (mirrored copy)
+
+#### Lab for this day
+
+#### Flashcards
+
+- Command (Ctrl) Comma → opens the Preferences.
+- Focus → the panel that receives the shortcuts.
+- % in a text field → inserts a metadata variable.
+
+### Giorno 78: Picture lock of the story
+
+#### Day 6 work plan (120 min)
+
+| Time | What |
+| --- | --- |
+| 30 min | Three viewing passes with notes |
+| 60 min | Last corrections and titles |
+| 30 min | Lock, export, archive, send |
+
+#### Where you are
+
+Thirteen weeks in. Your story has been planned, shot, catalogued, assembled, re-edited and shaped. Today you decide that the picture is finished. Color and sound will be built on top of it.
+
+#### 1. Theory, and why
+
+**What picture lock means**
+
+> Summary: The picture is “locked”, which “means that no more editorial changes can be made.” (Frame.io workflow guide, editing stages)
+
+> Summary: Color, sound and finishing start from the locked picture; changes after that can “cause all sorts of issues (and extra costs).” (Frame.io workflow guide, editing stages)
+
+In plain words: It is a decision, not a button. From now on every frame stays where it is, because a sound under a gesture and a grade on a shot are both attached to exact frames. If you cut two seconds later, everything after them has to be checked again.
+
+**Three viewing passes**
+
+> Summary: In Murch’s order, emotion and story weigh far more than geometry. (Walter Murch, Rule of Six (University of Texas course page summarising the book))
+
+> “The last thing most editors want to do is draw attention to the editing itself.” (R. Sharman, Moving Pictures: An Introduction to Cinema, Editing)
+
+In plain words: First, as a viewer, without stopping: did I feel it and understand it? Second, with the sound off: do the pictures alone lead me? Third, technical: gaps and one-frame flashes, media offline, clips left disabled, red sync numbers (day 63), spelling and safe area of the texts. One pass, one question: you cannot look for everything at once.
+
+**Secure the locked version**
+
+> “You can also duplicate existing timelines in preparation for saving a copy prior to making modifications, or as a starting point for a different version of your content.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 34, Creating and Working with Timelines (mirrored copy))
+
+> “If no timeline In or Out points have been set, the entire timeline will be exported.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 32, Quick Export (mirrored copy))
+
+In plain words: Duplicate and name it story_LOCK. Disable the older versions. Export the timeline as .drt. Clear In and Out, then Quick Export a reference file: it records how the locked film looks and sounds. Archive project and media on a second drive (day 44).
+
+#### 2. Documented commands
+
+| To do this | Command or effect | Source |
+| --- | --- | --- |
+| Freeze the version | Duplicate Timeline and name it story_LOCK | Manufacturer, v18 |
+| Keep the decisions apart | File, Export, Export AAF, XML, DRT | Manufacturer, v18 |
+| Reference file | File, Quick Export | Manufacturer, v18 |
+| Project and media together | Project Manager, right click the project, Archive | Manufacturer, v18 |
+
+Not verified: step by step
+
+These steps were not checked against a manual. If a button is not where described, send me a screenshot.
+
+1. Watch once without stopping and write at most five notes.
+2. Watch once with no sound.
+3. Do the technical pass.
+4. Fix, then duplicate and name the locked timeline.
+5. Export, archive, and put new wishes in a list instead of the timeline.
+
+Not verified: craft habits
+
+- Sleep once between the last change and the lock.
+- After the lock, write ideas down; do not make them.
+
+Looked for, not verified
+
+- Checklists used by professional facilities before a picture lock: not read.
+
+#### 3. Practice
+
+Assignment for month 3. Deliver: story_LOCK as MP4, a screenshot of the timeline, your list of versions with one line each, and three things you would still change with the reason you accept them. I grade story clarity first, then editing choices, then the technical pass.
+
+Done when: one locked timeline, one reference file and one archive exist.
+
+#### Explain it in your own words
+
+Answer without looking back, then send your answers in chat.
+
+- Why lock before color and sound?
+- What is in a .drt and what is in an archive?
+- Which of your notes did you refuse, and why?
+
+#### Sources for this day
+
+- Frame.io workflow guide, editing stages
+- Walter Murch, Rule of Six (University of Texas course page summarising the book)
+- R. Sharman, Moving Pictures: An Introduction to Cinema, Editing
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 34, Creating and Working with Timelines (mirrored copy)
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 32, Quick Export (mirrored copy)
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter on setup and workflows (mirrored copy)
+
+#### Lab for this day
+
+#### Flashcards
+
+- Picture lock → no more editorial changes.
+- Three passes → viewer, silent, technical.
+- After the lock → write changes down, do not make them.
 
 ## Settimana 31
 
