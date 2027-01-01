@@ -3,7 +3,7 @@
 A 32-week course for DaVinci Resolve (free version), 192 days, shot on a Sony a6100. A static web app with no build step and no server.
 
 ## What is inside
-- Full lessons: weeks 1-10 (days 1-60) and the sample week 31
+- Full lessons: months 1 to 3, weeks 1-13 (days 1-78), and the sample week 31
 - Fixed programme for all 32 weeks, checked for coverage against the official Blackmagic training material
 - Interactive study tools: scopes, noise floor, compression and transfer time, node map, diagnostic cards, checklists
 - Progress and notes saved in your browser, with backup and restore
@@ -21,7 +21,8 @@ A 32-week course for DaVinci Resolve (free version), 192 days, shot on a Sony a6
 | `js/month1.js` | month 1 map and weekly briefs |
 | `js/lab.js` | month 1 tools |
 | `js/week05.js` to `js/week08.js`, `js/month2.js` | month 2 lessons, map, diagnostic cards and day 6 checks |
-| `js/week09.js`, `js/week10.js`, `js/month3.js` | month 3 lessons written so far |
+| `js/week09.js` to `js/week13.js`, `js/month3.js` | month 3 lessons, map and diagnostic cards |
+| `js/i18n.js`, `js/it.js` | language switch and generated Italian text |
 | `js/pdfs.js` | names of the PDFs, which are kept outside the repository |
 | `js/app.js`, `js/review.js`, `js/boot.js` | app logic |
 
@@ -38,7 +39,7 @@ A 32-week course for DaVinci Resolve (free version), 192 days, shot on a Sony a6
 
 ## English / Italian switch
 
-The button under the title switches between English and an Italian version that keeps the English technical terms. Months 1 and 2 (weeks 1–8) and their menus and tools are translated; later months and the PDFs inside the app are in English only. Quotations stay in the original language with a translation underneath.
+The button under the title switches between English and an Italian version that keeps the English technical terms. Months 1 to 3 (weeks 1–13) and their menus and tools are translated; the sample week 31 and the PDF tab are in English only. Quotations stay in the original language with a translation underneath.
 
 - `js/i18n.js` swaps the text on the page; a piece without a translation stays in English.
 - The Italian text is in `i18n/it_*.txt` (`number|text`, numbers refer to `i18n/index.json`), plus `i18n/extra.json`.

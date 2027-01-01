@@ -14,6 +14,8 @@ Cosa è stato fatto, le decisioni prese e cosa resta. Si aggiorna a ogni blocco 
 | 30/12 | Mese 2 in italiano; settimane 9 e 10 in inglese |
 | 31/12 | Programma fisso di 32 settimane (192 giorni) costruito sui libri ufficiali Blackmagic e su tutti i capitoli del Reference Manual 18; controllo di copertura automatico: nessuna voce mancante |
 | 31/12 | Campione spostato dalla settimana 20 alla 31; dispensa, indice dei concetti e storico |
+| 31/12 | Settimane 11, 12 e 13 in inglese: il mese 3 (giorni 49–78) è completo |
+| 01/01 | Mese 3 in italiano. Corretti i riepiloghi settimanali dalla 11 alla 32, che mostravano quello della settimana precedente. Pagina claude.ai aggiornata |
 
 ## Decisioni
 
@@ -31,9 +33,9 @@ Il vecchio piano lasciava fuori parti dell’app: tutti i tipi di montaggio sull
 
 ## Da fare
 
-1. Mese 3: settimane 11–12 e 13 in inglese, poi mese 3 in italiano.
-2. Controllo di tutto il corso e dei PDF (richiesto il 31/12): buchi di nozioni, contraddizioni, rimandi.
-3. Aggiornare l’app su claude.ai.
+1. Controllo di tutto il corso e dei PDF (richiesto il 31/12): buchi di nozioni, contraddizioni, rimandi. **In corso.**
+2. PDF dei mesi 2 e 3: solo quando li chiedi.
+3. Mesi 4–8: quando li chiedi.
 
 ## Da verificare nel controllo finale
 
