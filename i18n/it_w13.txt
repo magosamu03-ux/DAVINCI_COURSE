@@ -1,0 +1,534 @@
+5400|Giorno #: compound clip e nested timeline
+5401|Organizzare e chiudere il montaggio
+5402|(organizzare e chiudere il montaggio)
+5403|<1>Prerequisiti:</1> la scena rimontata nella settimana # e modellata nella settimana #.
+5404|Una nested timeline si monta una volta e si usa altrove, ma il suo blocco non cambia durata da solo.
+5405|Live Save conserva lo stato presente, i backup conservano gli stati precedenti.
+5406|L'area title safe standard è il # per cento interno del frame.
+5407|Dopo il picture lock non si fanno più modifiche di montaggio: colore e suono ci si costruiscono sopra.
+5408|Un nuovo export non aggiunge mai qualità a girato Rec.# a # bit, può solo conservarla o perderla.
+5409|UNVERIFIED · domanda: una fonte sulla ricodifica di girato a # bit
+5410|Smooth Cut inventa immagini intermedie: controlla volti e mani frame per frame.
+5411|Senza mouse: imposta In e Out, fai tre edit, aggiungi un marker, una transizione e una versione della timeline. Annota dove hai dovuto prendere il mouse.
+5412|Il tuo montaggio è cresciuto: molte clip su più tracce. Oggi le raggruppi. Un blocco di clip può comportarsi come una sola, e un'intera timeline si può usare dentro un'altra. È diverso dal Take Selector del giorno #, che tiene le alternative per un solo posto.
+5413|Tre contenitori, tre compiti
+5414|“I Take Selector, le compound clip e le nested timeline compaiono tutti come una sola clip nella Timeline, ma organizzano più clip in modi diversi.”
+5415|“Le compound clip e le nested timeline ti permettono di organizzare più clip in orizzontale, così da gestire sequenze lunghe o brevi di clip dentro un montaggio come una sola clip, quando fa comodo.”
+5416|<1>In parole semplici:</1> Un Take Selector impila <2>alternative</2>. Una compound clip (clip composta) impacchetta un <3>pezzo del tuo montaggio</3>. Una nested timeline (timeline annidata) è un'<4>intera timeline</4> usata come clip.
+5417|Compound clip
+5418|“Questo ti permette di lavorare con un blocco di clip come se fosse una sola unità, governata da un unico gruppo di controlli dell'Inspector, e collegabile a un'altra clip della timeline con una sola transizione.”
+5419|“La Timeline si aggiorna con il contenuto della compound clip, che puoi rimontare quando vuoi.”
+5420|“La compound clip viene sostituita dalle singole clip di cui era fatta.”
+5421|<1>In parole semplici:</1> Seleziona le clip, clic destro, New Compound Clip, dalle un nome. Open in Timeline ti permette di cambiare che cosa c'è dentro; il percorso in basso a sinistra della timeline ti riporta indietro. Decompose in Place disfa il pacco.
+5422|Nested timeline
+5423|“Le timeline, e parti di timeline, si possono montare dentro altre timeline, in parte o per intero.”
+5424|“Modificare una timeline originale non cambia in nulla la durata delle sue istanze annidate dentro altre timeline.”
+5425|“Se fai il trim o cancelli clip nella timeline originale che compaiono in istanze annidate di quella timeline, quelle zone della nested timeline diventano semplicemente nere.”
+5426|<1>In parole semplici:</1> Fai una timeline per ogni scena e trascinale, in ordine, in una <2>master</2>. Ogni scena resta piccola e facile da lavorare. Il prezzo: il blocco nella master mantiene la sua vecchia durata. Dopo aver accorciato una scena, controlla che nella master non ci sia del nero.
+5427|Raggruppare clip
+5428|Selezionale, clic destro, New Compound Clip
+5429|Cambiare che cosa c'è dentro
+5430|Clic destro, Open in Timeline
+5431|Disfare il gruppo
+5432|Clic destro, Decompose in Place
+5433|Usare una timeline come clip
+5434|Trascinala dal Media Pool in un'altra timeline
+5435|Montare invece le sue clip sorgente
+5436|Attiva Edit, Decompose Compound Clips on Edit
+5437|Prima duplica la tua timeline.
+5438|Seleziona tre clip di uno stesso momento e fai una compound clip.
+5439|Aprila, fai il trim di una clip, torna indietro con il controllo del percorso.
+5440|Scomponila.
+5441|Fai due timeline di scena e trascinale in una master. Accorcia una scena e guarda la master.
+5442|Dai alla compound clip il nome del suo contenuto, non “Compound Clip #”.
+5443|Raggruppa solo quando il gruppo serve: un effetto, una transizione, una scena da spostare.
+5444|Dividi la tua storia in due o tre timeline di scena e costruisci una master con quelle. Scrivi un vantaggio e un problema che hai trovato.
+5445|<1>Finito quando:</1> data un'esigenza sai dire: alternative, un blocco o un'intera scena.
+5446|In che cosa una compound clip è diversa da un Take Selector?
+5447|Che cosa succede nella master quando accorci una clip dentro una scena?
+5448|Come si riottengono le clip separate?
+5449|Contenitori
+5450|Alternative
+5451|giorno #
+5452|Blocco
+5453|Compound clip
+5454|Decompose
+5455|Nested timeline
+5456|Timeline master
+5457|Schema: una master fatta di scene
+5458|La timeline master contiene due timeline di scena, ognuna con le sue clip
+5459|master
+5460|scena #
+5461|D
+5462|Strumento: quale contenitore?
+5463|<1># / #:</1> Tre letture della stessa battuta, da scegliere più tardi
+5464|<1>Sintomo:</1> la timeline master mostra del nero dentro una scena.
+5465|<1># / #:</1> Un titolo, il suo sfondo e un overlay di luce che devono muoversi insieme
+5466|<1>No, è «Take Selector».</1> Alternative per un solo posto.
+5467|<1># / #:</1> L'intera scena della cucina, da mettere prima della scena della strada
+5468|<1>No, è «Compound clip».</1> Un blocco trattato come uno.
+5469|<1># / #:</1> Due interpretazioni di un gesto nello stesso punto del montaggio
+5470|<1>Giusto.</1> Una scena ha la sua timeline.
+5471|<1># / #:</1> Sei inquadrature molto brevi che come gruppo hanno bisogno di una sola transizione
+5472|<1>No, è «Take Selector».</1> Passi dall'una all'altra.
+5473|<1># / #:</1> Le scene #, # e # montate separatamente e unite alla fine
+5474|<1>Giusto.</1> Un blocco, una transizione.
+5475|<1>No, è «Nested timeline».</1> Una timeline master.
+5476|<1>Giusto.</1> Alternative per un solo posto.
+5477|<1>Giusto.</1> Un blocco trattato come uno.
+5478|<1>No, è «Nested timeline».</1> Una scena ha la sua timeline.
+5479|<1>No, è «Compound clip».</1> Un blocco, una transizione.
+5480|<1>Giusto.</1> Una timeline master.
+5481|<1>Giusto.</1> Passi dall'una all'altra.
+5482|più clip impacchettate in una, si può scomporre.
+5483|una timeline usata come clip dentro un'altra.
+5484|Dopo aver accorciato una scena annidata
+5485|controlla che nella master non ci sia nero.
+5486|Nella nested timeline delle clip sono state tolte o accorciate.
+5487|Accorcia il blocco nella master.
+5488|<1>Sintomo:</1> una scorciatoia non fa nulla, o fa un'altra cosa.
+5489|Il focus è su un altro pannello.
+5490|Clicca il pannello giusto. Attiva l'indicatore di focus.
+5491|<1>Sintomo:</1> hai ripristinato un backup e la tua timeline non è cambiata.
+5492|Un backup torna come una nuova timeline.
+5493|Cerca nel Media Pool il nome che finisce con Backup.
+5494|<1>Sintomo:</1> sul telefono un titolo è tagliato al bordo.
+5495|Il testo è fuori dall'area title safe.
+5496|Mostra le safe area e porta il testo dentro.
+5497|<1>Sintomo:</1> il logo sta in un riquadro bianco.
+5498|Il formato dell'immagine non ha trasparenza.
+5499|Usa un PNG con trasparenza.
+5500|<1>Sintomo:</1> Smooth Cut deforma il volto.
+5501|I due frame sono troppo diversi o la transizione è troppo lunga.
+5502|Usa da # a # frame, oppure copri con B-roll.
+5503|<1>Sintomo:</1> Quick Export ha dato solo un pezzo breve.
+5504|Sulla timeline erano impostati punti In e Out.
+5505|Cancellali ed esporta di nuovo.
+5506|Giorno #: versioni della timeline
+5507|Il montaggio cambierà ancora. Oggi impari a conservare quello che avevi: copie fatte apposta, copie fatte dal programma, e un modo per vedere che cosa è cambiato fra due di esse.
+5508|Una versione è una copia fatta apposta
+5509|“Puoi anche duplicare le timeline esistenti per salvare una copia prima di fare modifiche, o come punto di partenza per una versione diversa del tuo contenuto.”
+5510|“La timeline duplicata compare con “copy” aggiunto al nome.”
+5511|“Vengono esportate solo la timeline e le informazioni delle clip associate; nessuno dei file media veri è incluso.”
+5512|<1>In parole semplici:</1> Clic destro sulla timeline nel Media Pool, Duplicate Timeline, e rinominala subito con un numero e l'intenzione: story_v#_shorter. Una singola timeline può anche andare in un altro project come file .drt, senza il video.
+5513|Tenere le vecchie versioni senza pagarle
+5514|“Le timeline disabilitate non vengono mai caricate in RAM, non influiscono sulla velocità con cui un project si apre, si salva, si esporta o si carica, e non influiscono sulle prestazioni del programma.”
+5515|“Una timeline disabilitata non si può aprire in nessuna pagina di DaVinci Resolve.”
+5516|<1>In parole semplici:</1> Dieci versioni possono rallentare un computer piccolo. Disabilita quelle vecchie: restano nel Media Pool e si svegliano con Enable Timeline.
+5517|Le reti di sicurezza che lavorano da sole
+5518|“Attivo per impostazione predefinita, Live Save è un meccanismo di salvataggio automatico progressivo, veloce e sempre acceso che “salva mentre lavori”.”
+5519|“Per impostazione predefinita, viene salvato un nuovo backup ogni # minuti, per un totale di sei backup nell'ultima ora.”
+5520|“Ripristinare un backup di timeline non sovrascrive la tua timeline attuale.”
+5521|“Aprire un backup di project non sovrascrive il project originale; i backup di project si aprono sempre come project indipendenti.”
+5522|<1>In parole semplici:</1> Live Save conserva il <2>presente</2>: sovrascrive il passato. I backup conservano il <3>passato</3>. Attiva Timeline Backups e Project Backups nelle User Preferences. Per impostazione predefinita vengono scritti sullo scratch disk, quindi non ti proteggono da un disco rotto: quello è il compito dell'archivio su un altro disco (giorno #).
+5523|Vedere che cosa è cambiato
+5524|“Clic destro su una seconda timeline nel Media Pool e scegli Compare With Current Timeline.”
+5525|“Questo ti permette di avere aperte due (o più) timeline insieme, rendendo facile montare clip da una timeline a un'altra.”
+5526|<1>In parole semplici:</1> La finestra di confronto segna le parti diverse. Le tab e le timeline impilate (Timeline View Options) mostrano due montaggi uno sopra l'altro, così puoi trascinare un momento dal vecchio al nuovo.
+5527|Duplicare
+5528|Clic destro sulla timeline, Duplicate Timeline
+5529|Mettere a dormire una vecchia versione
+5530|Clic destro, Disable Timeline
+5531|Attivare le copie automatiche
+5532|User Preferences, Project Save and Load: Timeline Backups e Project Backups
+5533|Tornare a una copia automatica
+5534|Clic destro sulla timeline, Restore Timeline Backup
+5535|Confrontare due versioni
+5536|Clic destro sull'altra, Compare With Current Timeline
+5537|Esportare una sola timeline
+5538|File, Export, Export AAF, XML, DRT
+5539|Duplica la timeline della storia e rinomina entrambe.
+5540|Cambia l'apertura in quella nuova.
+5541|Confronta le due.
+5542|Accendi i due tipi di backup.
+5543|Dopo dieci minuti di lavoro, ripristinane uno e controlla che compaia come nuova timeline.
+5544|Un solo schema di nomi: story_v#, story_v#.
+5545|Una riga per versione su che cosa hai provato.
+5546|Non fare mai una modifica rischiosa sull'unica copia.
+5547|Su un duplicato, accorcia la storia del # per cento. Confrontala con la versione precedente e scrivi quale tieni e perché.
+5548|<1>Finito quando:</1> sai tornare a qualunque stato precedente senza paura.
+5549|Qual è la differenza fra Live Save e un backup?
+5550|Che cosa sovrascrive il ripristino di un backup di timeline?
+5551|Che cosa non contiene un file .drt?
+5552|Versioni
+5553|Apposta
+5554|Un nome con l'intenzione
+5555|Disabilita le vecchie
+5556|Automatiche
+5557|Live Save
+5558|Timeline Backups
+5559|Project Backups
+5560|Finestra di confronto
+5561|Timeline impilate
+5562|Spostare
+5563|.drt
+5564|Schema: come crescono le versioni
+5565|Dal primo assembly al montaggio bloccato
+5566|story_v#: primo assembly
+5567|story_v#: apertura più corta
+5568|story_v#: nuovo finale
+5569|story_LOCK (giorno #)
+5570|Strumento: quale rete di sicurezza?
+5571|<1># / #:</1> Vuoi provare un altro finale e tenere questo
+5572|Restore backup
+5573|Export .drt
+5574|Duplicate Timeline
+5575|<1># / #:</1> Hai cancellato una scena un'ora fa e hai continuato a lavorare
+5576|<1>No, è «Duplicate».</1> Fai la copia prima di toccare qualsiasi cosa.
+5577|<1># / #:</1> Solo questa timeline deve andare in un altro project
+5578|<1>No, è «Restore backup».</1> Con i backup attivi, torna come nuova timeline.
+5579|<1># / #:</1> Il film è finito e deve passare su un altro disco con il suo video
+5580|<1>Giusto.</1> Le informazioni delle clip viaggiano, i media no.
+5581|<1># / #:</1> Prima di applicare una sola modifica a trenta clip
+5582|<1>No, è «Archive».</1> Giorno #: project e media insieme.
+5583|<1>No, è «Duplicate».</1> Economico, istantaneo, sicuro.
+5584|<1>Giusto.</1> Con i backup attivi, torna come nuova timeline.
+5585|<1>No, è «Export .drt».</1> Le informazioni delle clip viaggiano, i media no.
+5586|<1>Giusto.</1> Fai la copia prima di toccare qualsiasi cosa.
+5587|<1>Giusto.</1> Giorno #: project e media insieme.
+5588|<1>Giusto.</1> Economico, istantaneo, sicuro.
+5589|una versione che fai apposta.
+5590|Restore Timeline Backup
+5591|crea una nuova timeline, non sovrascrive nulla.
+5592|una sola timeline, niente media.
+5593|Giorno #: titoli, generatori e still
+5594|Il giorno # hai aggiunto un titolo semplice. Oggi ne controlli l'aspetto, lo tieni dentro la safe area, riusi uno stile e aggiungi due sorgenti che la tua camera non ha registrato: generatori e immagini fisse.
+5595|Quale titolo, e i suoi controlli
+5596|“Titoli e generatori si possono modificare in gran parte come qualsiasi altra clip.”
+5597|“Il pannello Title contiene tutti i controlli di scrittura, stile e dimensione usati per modificare contenuto e aspetto di un titolo nel tuo project, compresi i parametri Rich Text, Drop Shadow, Stroke e Background.”
+5598|“Un generatore di titoli avanzato basato sugli strumenti per la creazione di titoli della Fusion page.”
+5599|<1>In parole semplici:</1> Per questo film bastano <2>Text</2> e <3>Lower #rd</3> (la riga del nome, sottopancia). Con il rich text selezioni alcune lettere e dai lo stile solo a quelle. Ombra, contorno e sfondo rendono leggibili le parole su un'immagine affollata. <4>Text+</4> e i Fusion titles sono modelli costruiti in Fusion: usali così come sono dall'Effects Library; questo corso non costruisce nodi Fusion per il testo.
+5600|Safe area: la regola che mancava
+5601|“scegli View > Safe Area > On.”
+5602|“Un contorno che mostra l'area action safe del frame, al #% esterno.”
+5603|“Un contorno che mostra l'area title safe del frame, al #% esterno.”
+5604|“I valori predefiniti sono #% per l'Action Area e #% per la Title Area.”
+5605|<1>In parole semplici:</1> Il giorno # non era ancora stata letta nessuna regola del produttore. Eccola. Tieni il testo dentro la cornice interna. L'ultima citazione riguarda l'overlay personalizzato che puoi attivare nelle preferenze, che ha i suoi valori di partenza.
+5606|Riusare uno stile, e i generatori
+5607|“puoi trascinare qualsiasi titolo dalla Timeline al Media Pool, e verrà salvato come clip separata.”
+5608|“I generatori, con l'eccezione di Solid Color, non hanno parametri modificabili oltre a quelli Composite, Transform, Cropping e Dynamic Zoom che sono standard per ogni clip.”
+5609|<1>In parole semplici:</1> Crea la riga del nome una volta, salvala, usala per tutte le persone: l'aria di famiglia viene gratis. Un generatore è un'immagine che Resolve crea. Solid Color è uno sfondo per un titolo o una pausa nera; le rampe di grigio e le barre colore sono immagini con valori noti, utili più avanti per imparare gli scope.
+5610|Immagini fisse
+5611|“Per impostazione predefinita, gli still importati durano # secondi, ma puoi estendere il punto Out di un'immagine fissa fino a una durata massima di # ore e # minuti”
+5612|“le clip di immagini fisse hanno gli stessi attributi Composite, Transform, Cropping, Retime e Scaling di qualsiasi altra clip.”
+5613|La tabella dei formati per immagini fisse indica la trasparenza (canale alpha) come presente in .png e .tif e assente in .jpg.
+5614|<1>In parole semplici:</1> Una foto, un disegno, un logo. Un PNG con trasparenza si appoggia sopra la tua immagine; un JPG porta il suo rettangolo intero. Uno still può muoversi: conosci Dynamic Zoom (giorno #) e i keyframe (giorno #).
+5615|Cambiare l'aspetto di un titolo
+5616|Inspector, Video, pannello Title
+5617|Mostrare le safe area
+5618|View, Safe Area, On
+5619|Conservare uno stile di titolo
+5620|Trascina il titolo dalla timeline al Media Pool
+5621|Aggiungere un generatore
+5622|Effects Library, Toolbox, Generators
+5623|Aggiungere uno still
+5624|Importalo come una clip e montalo
+5625|Aggiungi un lower third e scrivi un nome.
+5626|Mostra le safe area e porta il testo dentro la cornice interna.
+5627|Aggiungi un'ombra morbida.
+5628|Trascina il titolo nel Media Pool e riusalo.
+5629|Metti un Solid Color sotto un titolo.
+5630|Importa un PNG e un JPG e confrontali sopra un'inquadratura.
+5631|Una sola famiglia di font per tutto il film.
+5632|I titoli su una loro traccia in cima, chiamata “titles”.
+5633|Leggi ad alta voce ogni testo una volta: gli errori di ortografia li vedono tutti.
+5634|Fai il titolo di apertura e una riga con un nome per la tua storia in un unico stile, entrambi dentro la title safe. Aggiungi uno still di cui la storia ha bisogno, con un movimento lento.
+5635|<1>Finito quando:</1> i due titoli sembrano della stessa famiglia e stanno dentro la safe area.
+5636|In che cosa Text+ è diverso da Text?
+5637|Quale parte del frame è title safe nell'overlay standard?
+5638|Quale formato di immagine fissa conserva la trasparenza?
+5639|Testo e immagini
+5640|Lower #rd
+5641|Scroll
+5642|Text+
+5643|Font
+5644|Stroke
+5645|Background
+5646|Safe area
+5647|Action #%
+5648|Title #%
+5649|Altre sorgenti
+5650|Generatori
+5651|Still
+5652|Schema: due cornici interne
+5653|Un frame con l'area action safe al # per cento e l'area title safe al # per cento
+5654|title safe #%
+5655|il testo va dentro
+5656|Strumento: il testo è al sicuro?
+5657|Bordo sinistro del testo (% della larghezza)
+5658|Cima del testo (% dell'altezza)
+5659|Larghezza del testo (% del frame)
+5660|Frame con le aree action safe e title safe e un riquadro di testo
+5661|A rischio: fuori dall'action safe
+5662|Linea esterna: il frame. Linea di mezzo: #%. Linea interna: #%.
+5663|Title safe (overlay standard)
+5664|Dentro la title safe
+5665|il #% interno del frame.
+5666|PNG
+5667|può portare la trasparenza.
+5668|Durata predefinita di uno still importato
+5669|# secondi.
+5670|Giorno #: la Cut page in profondità e Quick Export
+5671|Il giorno # hai incontrato la Cut page: Source Tape e Append. Oggi ci fai il trim, usi i suoi pulsanti di transizione su un jump cut e fai una copia veloce da guardare.
+5672|Fare il trim nella Cut page
+5673|“Quando fai il trim sulla traccia principale (track #) nella Cut page, puoi disattivare il ripple automatico delle clip su quella traccia.”
+5674|“Spostare o ridimensionare clip sulla Track # e superiori sposta o ridimensiona solo quella clip; le altre clip nella Timeline non vengono riorganizzate e la Timeline non subisce ripple quando lo fai.”
+5675|“Puoi fare doppio clic su qualsiasi punto di montaggio fra due clip nella Timeline o nella Upper Timeline per aprire il Trim Editor”
+5676|<1>In parole semplici:</1> Sulla traccia # la Cut page chiude e apre lo spazio da sola: fa ripple (giorno #). Sopra la traccia # no. Il pulsante Ripple On lo disattiva, oppure tieni premuto Option (Alt) mentre trascini. Il Trim Editor mostra i due lati di un taglio come due strisce di frame.
+5677|Il jump cut e Smooth Cut
+5678|“Gli Smooth Cut sono transizioni speciali pensate per rendere impercettibili i brevi jump cut nel mezzo di una clip.”
+5679|“Più movimento c'è nello sfondo dell'inquadratura, e più chi parla cambia posizione, più sarà difficile ottenere un risultato utile con Smooth Cut.”
+5680|“Le transizioni Smooth Cut da # a # frame funzionano spesso meglio per mascherare i jump cut.”
+5681|<1>In parole semplici:</1> Togli un'esitazione a una persona che parla in camera e la testa fa un salto. Smooth Cut calcola immagini intermedie a partire dai due lati. Può funzionare con uno sfondo fermo e un cambiamento piccolo. Altrimenti copri il taglio con B-roll (giorno #).
+5682|Quick Export
+5683|“Puoi scegliere File > Quick Export per usare uno di una serie di preset di esportazione ed esportare il tuo programma da qualsiasi pagina di DaVinci Resolve.”
+5684|“Se non sono stati impostati punti In o Out sulla timeline, viene esportata l'intera timeline.”
+5685|“Per usare opzioni di esportazione personalizzate, puoi usare la Deliver page.”
+5686|<1>In parole semplici:</1> Per una copia da guardare sul telefono o da mandare per avere commenti. Il master con le tue impostazioni esce comunque dalla Deliver page (giorno #).
+5687|Fermare il ripple automatico
+5688|Pulsante Ripple On, oppure tieni Option (Alt) durante il trim
+5689|Trim fine di un taglio
+5690|Doppio clic sul punto di montaggio per aprire il Trim Editor
+5691|Tagliare al playhead
+5692|Command (Ctrl) Backslash
+5693|Dissolve o Smooth Cut
+5694|I pulsanti sotto il Media Pool
+5695|Copia veloce
+5696|File, Quick Export
+5697|Apri la Cut page su una timeline duplicata.
+5698|Accorcia una clip sulla traccia # e guarda il resto spostarsi.
+5699|Ripeti tenendo premuto Option (Alt).
+5700|Doppio clic su un taglio e fai il trim nel Trim Editor.
+5701|Togli un'esitazione e prova uno Smooth Cut di # frame.
+5702|Fai Quick Export e guarda il file su un altro schermo.
+5703|Cut page per i movimenti grandi, Edit page quando più tracce richiedono attenzione.
+5704|Giudica il file esportato, non solo la timeline.
+5705|Su un duplicato, togli due esitazioni o momenti morti. Risolvine uno con Smooth Cut e uno con B-roll o un cambio di inquadratura. Fai Quick Export, guarda sul telefono, scrivi quale soluzione si vede.
+5706|<1>Finito quando:</1> sai prevedere quando uno Smooth Cut fallirà, e hai guardato un file fuori da Resolve.
+5707|Quale traccia fa ripple da sola nella Cut page?
+5708|Perché uno sfondo in movimento mette in crisi Smooth Cut?
+5709|Quando usi Quick Export e quando la Deliver page?
+5710|Cut page, di più
+5711|Ripple sulla traccia #
+5712|Trim Editor
+5713|Split audio
+5714|Giunzioni
+5715|Smooth Cut
+5716|Uscita
+5717|Schema: la traccia # chiude lo spazio
+5718|Accorciando la clip B sulla traccia # la clip C viene tirata a sinistra
+5719|prima
+5720|dopo
+5721|Strumento: Smooth Cut o qualcos'altro?
+5722|<1># / #:</1> Una persona seduta che parla, sfondo fermo, un “ehm” tolto
+5723|Smooth Cut può funzionare
+5724|Usa un'altra soluzione
+5725|Cut page, traccia #
+5726|<1># / #:</1> Chi parla ha girato del tutto la testa durante la parte tolta
+5727|<1>No, è «Smooth Cut può funzionare».</1> Cambiamento piccolo, sfondo calmo.
+5728|<1># / #:</1> Dietro chi parla passano delle auto
+5729|<1>No, è «Usa un'altra soluzione».</1> Le due posizioni sono troppo diverse.
+5730|<1># / #:</1> Primo piano stretto della testa, stessa posizione prima e dopo
+5731|<1>No, è «Usa un'altra soluzione».</1> Movimento nello sfondo.
+5732|<1># / #:</1> Due angoli di camera diversi di una stessa azione
+5733|<1>No, è «Smooth Cut può funzionare».</1> Il caso descritto dal manuale.
+5734|<1># / #:</1> Una persona che cammina, filmata a mano
+5735|<1>Giusto.</1> Quello è un normale stacco, sull'azione.
+5736|<1>No, è «Usa un'altra soluzione».</1> Si muove tutto.
+5737|<1>No, è «Usa un'altra soluzione».</1> Quello è un normale stacco, sull'azione.
+5738|<1>Giusto.</1> Si muove tutto.
+5739|<1>Giusto.</1> Movimento nello sfondo.
+5740|<1>Giusto.</1> Il caso descritto dal manuale.
+5741|<1>Giusto.</1> Le due posizioni sono troppo diverse.
+5742|<1>Giusto.</1> Cambiamento piccolo, sfondo calmo.
+5743|il trim fa ripple da solo.
+5744|Durata di Smooth Cut
+5745|spesso rende meglio da # a # frame.
+5746|Quick Export senza In e Out
+5747|esporta l'intera timeline.
+5748|Giorno #: interfaccia, preferenze e scorciatoie da tastiera
+5749|Dopo tredici settimane sai che cosa usi ogni giorno. Oggi modelli il programma intorno a questo: pannelli e layout, preferenze, scorciatoie e nomi che si scrivono da soli.
+5750|Pannelli, focus e layout
+5751|“cliccare un elemento o un controllo dentro un certo pannello rende quel pannello il pannello attivo, e questo serve a indirizzare al pannello che stai usando le scorciatoie da tastiera condivise fra molti pannelli.”
+5752|“Quando è attivo, una linea rossa in cima al pannello attivo indica che ha il focus.”
+5753|“scegli Workspace > Layout Presets > Save Layout As Preset.”
+5754|“Se il layout attuale non ti piace e vuoi tornare a quello predefinito, scegli Workspace > Reset UI Layout.”
+5755|<1>In parole semplici:</1> Una scorciatoia che sembra morta di solito è andata a un altro pannello. Attiva l'indicatore di focus nelle UI Settings delle User Preferences. Disponi i pannelli come ti piace e salvali; Reset riporta l'originale.
+5756|Le Preferences non sono i Project Settings
+5757|“La finestra DaVinci Resolve Preferences contiene le impostazioni specifiche della postazione per personalizzare il funzionamento di DaVinci Resolve, divise nei pannelli System e User”
+5758|“Questa preferenza limita la quantità totale di memoria di sistema che Resolve usa, lasciando memoria disponibile per le altre applicazioni.”
+5759|“Se hai aggiornato certe System Preferences, ti verrà chiesto di riavviare DaVinci Resolve”
+5760|<1>In parole semplici:</1> Le <2>Preferences</2> dicono come lavora il programma su questo computer (System) e per te (User): memoria, dischi, salvataggio, valori di montaggio predefiniti. I <3>Project Settings</3> (giorno #) dicono come si comporta questo film: frame rate, risoluzione. Cerca nella finestra giusta.
+5761|Keyboard Customization
+5762|“Questa finestra ti permette di scegliere quale set di scorciatoie da tastiera usare, scoprire quali scorciatoie sono disponibili o creare le tue mappature personali”
+5763|“Per vedere a quale comando è associato un certo tasto, puoi cliccare qualsiasi combinazione di modificatori e altri tasti sulla tastiera virtuale in cima a questa finestra.”
+5764|“le scorciatoie da tastiera si possono riassegnare solo a comandi che esistono funzionalmente dentro DaVinci Resolve”
+5765|“Tutte le scorciatoie che usano il tasto Option su macOS usano il tasto ALT su Windows e Linux, e tutte le scorciatoie che usano il tasto Command su macOS usano il tasto Control su Windows e Linux.”
+5766|<1>In parole semplici:</1> Risponde a due domande: che cosa fa questo tasto, e quale tasto fa questo comando? Puoi caricare un set che imita un altro programma di montaggio, o salvare il tuo. Mentre studi, tieni quello predefinito di DaVinci Resolve, perché ogni lezione usa quello.
+5767|Nomi che si scrivono da soli
+5768|“puoi usare le “metadata variables”, che puoi aggiungere nei campi di testo che le supportano e che ti permettono di richiamare altri metadata di quella clip.”
+5769|“Scrivi il segno di percentuale (%) e compare un elenco a scorrimento con tutte le variabili disponibili.”
+5770|“per le clip in cui un campo metadata richiamato è vuoto, non compare nessun carattere per il tag della variabile corrispondente”
+5771|<1>In parole semplici:</1> Metti le variabili di scena, shot e take nel nome della clip e il Media Pool legge #_A_# invece di C#. Lo stesso vale per il nome del file nella Deliver page. Funziona solo se i campi sono compilati (giorno #).
+5772|Salvare un layout
+5773|Workspace, Layout Presets, Save Layout As Preset
+5774|Layout originale
+5775|Workspace, Reset UI Layout
+5776|Aprire le preferenze
+5777|DaVinci Resolve, Preferences, oppure Command (Ctrl) virgola
+5778|Aprire l'editor delle scorciatoie
+5779|DaVinci Resolve, Keyboard Customization
+5780|Inserire una variabile
+5781|Scrivi % in un campo che accetta variabili
+5782|Attiva l'indicatore di focus.
+5783|Disponi la Edit page e salva il layout come “edit”.
+5784|Fai reset, poi carica il tuo preset.
+5785|In Keyboard Customization cerca “ripple” e leggi l'elenco.
+5786|Dai a cinque clip un nome fatto con le variabili di scena, shot e take.
+5787|Impara il tasto la terza volta che apri lo stesso menu.
+5788|Salva un tuo preset invece di cambiare quello predefinito.
+5789|Se cambi computer, esporta il layout e i tasti.
+5790|Scrivi a memoria le quindici scorciatoie che usi di più. Controllale in Keyboard Customization, correggile, ripeti domani.
+5791|<1>Finito quando:</1> quindici scorciatoie senza guardare.
+5792|Perché una scorciatoia può non fare nulla?
+5793|Quale finestra contiene il frame rate, e quale il limite di memoria?
+5794|Che cosa compare se una variabile punta a un campo vuoto?
+5795|Il tuo spazio di lavoro
+5796|Pannelli
+5797|Layout preset
+5798|Preferences
+5799|System
+5800|User
+5801|Preset tuo
+5802|Cerca
+5803|Nomi
+5804|%Scene
+5805|%Shot
+5806|%Take
+5807|Schema: dove va la pressione di un tasto
+5808|Il pannello con il focus riceve la scorciatoia
+5809|Premi un tasto
+5810|Quale pannello ha il focus?
+5811|Parte il comando di quel pannello
+5812|Non succede niente? Prima clicca il pannello giusto
+5813|Strumento: ricorda le scorciatoie
+5814|Tasti Windows. Su Mac leggi Command al posto di Ctrl.
+5815|<1># / #:</1> Aggiungi la transizione standard
+5816|Ctrl N
+5817|Ctrl T
+5818|Shift #
+5819|Shift R
+5820|Command (Ctrl) virgola
+5821|<1># / #:</1> Retime Controls
+5822|Ctrl R
+5823|<1>Giusto.</1> Aggiungi la transizione standard: Ctrl T
+5824|<1># / #:</1> Trim edit mode
+5825|Shift C
+5826|O
+5827|<1>Giusto.</1> Retime Controls: Ctrl R
+5828|<1># / #:</1> Insert
+5829|<1>No.</1> Trim edit mode: T
+5830|<1># / #:</1> Dynamic Trim
+5831|Shift Z
+5832|<1>Giusto.</1> Insert: F#
+5833|<1># / #:</1> Snapping acceso o spento
+5834|<1>Giusto.</1> Dynamic Trim: W
+5835|<1># / #:</1> Mark Out
+5836|<1>No.</1> Snapping acceso o spento: N
+5837|<1># / #:</1> Preferences
+5838|Ctrl virgola
+5839|<1>No.</1> Mark Out: O
+5840|<1># / #:</1> Aggiungi un marker
+5841|<1>No.</1> Preferences: Ctrl virgola
+5842|<1># / #:</1> Curve Editor
+5843|<1>No.</1> Aggiungi un marker: M
+5844|<1># / #:</1> Project Settings
+5845|<1>No.</1> Curve Editor: Shift C
+5846|<1># / #:</1> Nuova timeline
+5847|<1>No.</1> Project Settings: Shift #
+5848|<1># / #:</1> Adatta la timeline alla finestra
+5849|<1>No.</1> Nuova timeline: Ctrl N
+5850|<1># / #:</1> Overwrite
+5851|<1>Giusto.</1> Adatta la timeline alla finestra: Shift Z
+5852|<1># / #:</1> Mark In
+5853|<1>No.</1> Overwrite: F#
+5854|<1># / #:</1> Freeze Frame
+5855|<1>No.</1> Mark In: I
+5856|<1>No.</1> Freeze Frame: Shift R
+5857|<1>Giusto.</1> Aggiungi un marker: M
+5858|<1>No.</1> Insert: F#
+5859|<1>Giusto.</1> Mark Out: O
+5860|<1>No.</1> Aggiungi la transizione standard: Ctrl T
+5861|<1>No.</1> Dynamic Trim: W
+5862|<1>No.</1> Retime Controls: Ctrl R
+5863|<1>Giusto.</1> Mark In: I
+5864|<1>Giusto.</1> Curve Editor: Shift C
+5865|<1>No.</1> Adatta la timeline alla finestra: Shift Z
+5866|<1>Giusto.</1> Freeze Frame: Shift R
+5867|<1>Giusto.</1> Project Settings: Shift #
+5868|<1>Giusto.</1> Trim edit mode: T
+5869|<1>Giusto.</1> Nuova timeline: Ctrl N
+5870|<1>Giusto.</1> Overwrite: F#
+5871|apre le Preferences.
+5872|il pannello che riceve le scorciatoie.
+5873|% in un campo di testo
+5874|inserisce una variabile di metadata.
+5875|Giorno #: picture lock della storia
+5876|Tre passaggi di visione con appunti
+5877|Ultime correzioni e titoli
+5878|Blocca, esporta, archivia, invia
+5879|Tredici settimane. La tua storia è stata pianificata, girata, catalogata, assemblata, rimontata e modellata. Oggi decidi che l'immagine è finita. Colore e suono si costruiranno sopra di essa.
+5880|Che cosa significa picture lock
+5881|L'immagine è “bloccata” (locked), il che “significa che non si possono più fare modifiche di montaggio.”
+5882|Guida del settore
+5883|Colore, suono e finitura partono dall'immagine bloccata; le modifiche successive possono “causare ogni sorta di problemi (e costi extra).”
+5884|<1>In parole semplici:</1> È una decisione, non un pulsante. Da ora ogni frame resta dov'è, perché un suono sotto un gesto e un grade su un'inquadratura sono legati a frame precisi. Se più tardi tagli due secondi, tutto quello che viene dopo va ricontrollato.
+5885|Tre passaggi di visione
+5886|Nell'ordine di Murch, emozione e storia pesano molto più della geometria.
+5887|“L'ultima cosa che la maggior parte dei montatori vuole è attirare l'attenzione sul montaggio stesso.”
+5888|<1>In parole semplici:</1> <2>Primo</2>, da spettatore, senza fermarti: l'ho sentita e capita? <3>Secondo</3>, senza suono: le immagini da sole mi guidano? <4>Terzo</4>, tecnico: buchi e flash di un frame, media offline, clip lasciate disabilitate, numeri rossi di sync (giorno #), ortografia e safe area dei testi. Un passaggio, una domanda: non si può cercare tutto insieme.
+5889|Mettere al sicuro la versione bloccata
+5890|<1>In parole semplici:</1> Duplica e chiamala story_LOCK. Disabilita le versioni precedenti. Esporta la timeline come .drt. Cancella In e Out, poi fai Quick Export di un file di riferimento: registra l'aspetto e il suono del film bloccato. Archivia project e media su un secondo disco (giorno #).
+5891|Congelare la versione
+5892|Duplicate Timeline e chiamala story_LOCK
+5893|Tenere da parte le decisioni
+5894|File di riferimento
+5895|Project e media insieme
+5896|Project Manager, clic destro sul project, Archive
+5897|Guarda una volta senza fermarti e scrivi al massimo cinque note.
+5898|Guarda una volta senza suono.
+5899|Fai il passaggio tecnico.
+5900|Correggi, poi duplica e dai un nome alla timeline bloccata.
+5901|Esporta, archivia e metti i nuovi desideri in una lista invece che nella timeline.
+5902|Dormici sopra fra l'ultima modifica e il lock.
+5903|Dopo il lock, scrivi le idee; non realizzarle.
+5904|Checklist usate dalle strutture professionali prima di un picture lock: non lette.
+5905|Consegna del mese #. Consegna: story_LOCK in MP#, uno screenshot della timeline, l'elenco delle versioni con una riga ciascuna, e tre cose che cambieresti ancora con il motivo per cui le accetti. Valuto prima la chiarezza della storia, poi le scelte di montaggio, poi il passaggio tecnico.
+5906|<1>Finito quando:</1> esistono una timeline bloccata, un file di riferimento e un archivio.
+5907|Perché bloccare prima di colore e suono?
+5908|Che cosa c'è in un .drt e che cosa in un archivio?
+5909|Quali delle tue note hai rifiutato, e perché?
+5910|Picture lock
+5911|Guardare
+5912|Da spettatore
+5913|Senza suono
+5914|Buchi
+5915|Mettere al sicuro
+5916|Timeline LOCK
+5917|Schema: che cosa viene dopo
+5918|Ogni passo si appoggia su quello precedente
+5919|Immagine bloccata
+5920|Mix del suono
+5921|Strumento: controllo del picture lock
+5922|Guardato una volta senza suono
+5923|Niente buchi, flash frame o media offline
+5924|Niente numeri rossi di sync o clip disabilitate dimenticate
+5925|Testi scritti giusti e dentro la title safe
+5926|Timeline story_LOCK creata
+5927|File di riferimento guardato fuori da Resolve
+5928|Archivio su un secondo disco
+5929|niente più modifiche di montaggio.
+5930|Tre passaggi
+5931|spettatore, muto, tecnico.
+5932|Dopo il lock
+5933|scrivi le modifiche, non farle.

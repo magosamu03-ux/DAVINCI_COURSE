@@ -1,0 +1,16 @@
+5934|compound e nested timeline, versioni e backup, controlli dei titoli e safe area, still, trim nella Cut page, Quick Export, layout e scorciatoie, picture lock
+5935|titoli, Source Tape, Take Selector, archivio, Rule of Six
+5936|Settimana # · Organizzare e chiudere il montaggio
+5937|Compound clip e nested timeline.
+5938|Versioni, backup e confronto.
+5939|Titoli, safe area, generatori, still.
+5940|Trim nella Cut page, Smooth Cut, Quick Export.
+5941|Layout, preferenze, scorciatoie, variabili.
+5942|<1>Obiettivo della settimana:</1> Organizzare e finire il montaggio<2/><3>Strumenti:</3> Compound clip, versioni della timeline, titoli, Cut page, preferenze, tastiera<4/><5>Pratica:</5> Picture lock della storia di due minuti<6/><7>Consegna:</7> Picture lock della storia
+5943|Compound clip e nested timeline
+5944|Versioni della timeline
+5945|Titoli, generatori e still
+5946|La Cut page in profondità e Quick Export
+5947|Interfaccia, preferenze e scorciatoie da tastiera
+5948|<1>Consegna:</1> Picture lock della storia
+5949|Picture lock della storia
