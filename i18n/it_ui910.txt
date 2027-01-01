@@ -1,0 +1,38 @@
+4446|Primo assembly, #-# s.
+4447|pianificazione, multicam, montaggio nella Edit page, Cut page
+4448|generi di montaggio, color management, node tree, secondarie, look
+4449|matching, finitura colore, montaggio in Fairlight, riparazione, sound design
+4450|mix, consegna, Fusion, compositing
+4451|il cortometraggio: pianificazione, riprese, montaggio, finitura, esame aperto
+4452|W09  pianifica → gira → cataloga⏎ └► W10  due angoli → take → primo assembly⏎     └► W11  ogni tipo di edit → tracce → relink → rimontaggio⏎         └► W12  transizioni → inquadratura → livelli → velocità → keyframe⏎             └► W13  contenitori → versioni → testo → picture lock
+4453|breakdown, shot list, continuità, piano di lavorazione, audio in presa diretta
+4454|regola dei # gradi, metadata, room tone
+4455|multicam, Dynamic Trim, Take Selector
+4456|ripple, roll, slip, slide, J K L, sync sulle waveform, regola dei # gradi
+4457|Settimana # · Storia di due minuti: pianificare e girare
+4458|Storia, breakdown e shot list.
+4459|Registro di continuità e linea d'azione.
+4460|Prova della distanza del microfono.
+4461|Piano delle riprese e call sheet.
+4462|Cataloga clip di prova con scena, shot e take.
+4463|Settimana # · Primo assembly della storia
+4464|Crea e controlla una multicam clip.
+4465|Cambia angolo dal vivo, poi fai il trim.
+4466|Dynamic Trim su cinque tagli.
+4467|Tre take in un Take Selector.
+4468|Due dispositivi, una scena.
+4469|<1>Obiettivo della settimana:</1> Pianificare prima di girare<2/><3>Strumenti:</3> Shot list, scheda di breakdown, metadata, bin<4/><5>Pratica:</5> Pianifica e gira una storia di due minuti<6/><7>Consegna:</7> Breakdown e catalogo della tua storia
+4470|Shot list e script breakdown
+4471|Continuità sul set
+4472|Registrare un buon audio
+4473|Catalogare il girato
+4474|<1>Consegna:</1> Breakdown e catalogo della tua storia
+4475|<1>Obiettivo della settimana:</1> Montare una scena coperta da due camere<2/><3>Strumenti:</3> Multicam clip, multiview, Dynamic Trim<4/><5>Pratica:</5> Filma la stessa azione con camera e telefono<6/><7>Consegna:</7> Primo assembly
+4476|Multicam clip
+4477|Cambiare angolo sulla timeline
+4478|Scelta del take
+4479|Due camere insieme
+4480|<1>Consegna:</1> Primo assembly
+4481|Giro # · Compositing e cortometraggio completo
+4482|Tenere uno still della hero accanto alla clip attuale: si studia nella settimana # (Gallery, still e wipe).
+4483|Breakdown e catalogo della tua storia

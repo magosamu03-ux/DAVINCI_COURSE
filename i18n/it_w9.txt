@@ -1,0 +1,366 @@
+3704|Giorno #: shot list e spoglio della sceneggiatura
+3705|Storia di due minuti: pianificare e girare
+3706|(storia di due minuti: pianificare e girare)
+3707|<1>Prerequisiti:</1> Mese # finito. Un aiutante, uno o due luoghi, la camera, il telefono come registratore.
+3708|Una shot list e un ordine di ripresa programmato rendono efficiente la produzione.
+3709|Lo spoglio della sceneggiatura elenca ciò che serve a ogni scena.
+3710|La continuità ha cinque tipi collegati.
+3711|Raddoppiando la distanza, in campo libero l'intensità del suono si riduce a un quarto.
+3712|Una luce mista che cambia fra due take non sempre si può pareggiare in un file a # bit: gira le inquadrature di una scena a poca distanza di tempo l'una dall'altra.
+3713|UNVERIFIED · domanda: una fonte sul pareggiare la luce diurna che cambia nel girato a # bit
+3714|Una voce registrata da lontano si porta dentro la stanza.
+3715|Esercizio di recupero (stress drill)
+3716|Dai la shot list al tuo aiutante e chiedigli di dire che cosa vedrà. Correggi ogni riga che non riesce a immaginare.
+3717|Il mese # si è chiuso con un video di un minuto costruito con quello che avevi. Da questa settimana prima pianifichi e poi giri. L'obiettivo della settimana è una storia di due minuti: sulla carta, poi sulla scheda, poi in ordine dentro Resolve.
+3718|Perché pianificare
+3719|“La preproduzione procede più lentamente del tempo reale.”
+3720|“Una production bible descrive in dettaglio molti aspetti del progetto video.”
+3721|<1>In parole semplici:</1> Le riprese avvengono in tempo reale: la luce si sposta e il tuo aiutante si stanca. Decidere sulla carta costa minuti e si cambia con una matita. Decidere mentre la camera è montata costa l'intera preparazione. La production bible è la cartella dove stanno quelle decisioni; la tua sarà di poche pagine.
+3722|Lo spoglio della sceneggiatura (script breakdown)
+3723|“Lo spoglio della sceneggiatura, per quanto possa spaventare, è una parte essenziale per tenere tutto sotto controllo.”
+3724|“L'organizzazione che lo spoglio porta ti aiuterà nella pianificazione e nel budget.”
+3725|<1>In parole semplici:</1> Leggi la storia scena per scena e scrivi che cosa serve a ognuna: chi c'è, quali oggetti tocca, che cosa indossa, dove si svolge, quali suoni contano. Trasforma una storia in una lista della spesa, e mostra quali scene hanno in comune un luogo o un oggetto.
+3726|La shot list
+3727|“Un elenco delle inquadrature necessarie e un ordine di ripresa programmato creano efficienza in produzione.”
+3728|<1>In parole semplici:</1> Una riga per ogni inquadratura: scena, numero, shot size (campo largo, medio, primo piano), angolo, che cosa succede, che cosa si sente. Sul set non devi mai chiederti che cosa viene dopo, e vedi subito che cosa manca ancora.
+3729|Numerala in un modo che Resolve sappia leggere
+3730|“Come minimo, ti sarà utile usare il Metadata Editor, disponibile nella pagina Media o nella pagina Edit, per aggiungere a ogni clip informazioni come Description, Shot e Scene, informazioni sul Take ed eventualmente alcune keyword utili”
+3731|<1>In parole semplici:</1> Resolve ha campi chiamati Scene, Shot e Take. Se la tua lista usa già queste tre parole, inserirle dopo è solo copiare, e trovare un'inquadratura richiede pochi secondi.
+3732|Assegnare scena, shot e take a una clip
+3733|Metadata Editor, gruppo Shot & Scene
+3734|Scrivi la storia in otto-dodici righe.
+3735|Dividila in scene e numerale.
+3736|Per ogni scena elenca cast, oggetti di scena, costumi, location e suono.
+3737|Scrivi le righe delle inquadrature e numerale dentro ogni scena.
+3738|Limita la storia a due persone e a uno o due luoghi.
+3739|Dai a ogni inquadratura un numero che puoi dire ad alta voce prima di registrarla.
+3740|Scrivi una storia di due minuti con un inizio, un cambiamento e una fine. Fai la tabella dello spoglio e una shot list da # a # inquadrature. Mandami entrambe in chat.
+3741|<1>Finito quando:</1> ogni inquadratura appartiene a una scena e sai dire perché la storia ne ha bisogno.
+3742|Che cosa entra in uno spoglio?
+3743|Perché numerare le inquadrature?
+3744|Che cosa fa risparmiare la shot list sul set?
+3745|Pianificazione
+3746|Spoglio
+3747|Cast
+3748|Oggetti di scena
+3749|Costumi
+3750|Location
+3751|Shot list
+3752|Scena
+3753|Numero inquadratura
+3754|Campo e angolo
+3755|Perché
+3756|Niente di dimenticato
+3757|Schema: da una storia a un elenco
+3758|Storia, scene, spoglio, shot list, calendario
+3759|Una storia in poche righe
+3760|Scene
+3761|Spoglio di ogni scena
+3762|Piano di ripresa
+3763|Strumento: in quale colonna va?
+3764|Fai lo spoglio della scena.
+3765|<1># / #:</1> Gli occhiali da lettura che lei prende in mano.
+3766|Oggetto di scena
+3767|<1>Sintomo:</1> una tazza è piena in un'inquadratura e vuota nella successiva.
+3768|<1># / #:</1> Un vicino che bussa alla porta.
+3769|<1>No, è «Oggetto di scena».</1> Un oggetto maneggiato nella scena.
+3770|<1># / #:</1> Il grembiule blu indossato nelle scene # e #.
+3771|<1>No, è «Cast».</1> Una persona che compare.
+3772|<1># / #:</1> La cucina con la finestra rivolta a est.
+3773|<1>No, è «Costumi».</1> Abiti che devono essere uguali in entrambe le scene.
+3774|<1># / #:</1> Il bollitore che scatta appena prima di una battuta.
+3775|<1>No, è «Location».</1> Il luogo, con la sua luce.
+3776|<1>No, è «Suono».</1> Un suono da cui la scena dipende.
+3777|<1>Giusto.</1> Un oggetto maneggiato nella scena.
+3778|<1>Giusto.</1> Il luogo, con la sua luce.
+3779|<1>Giusto.</1> Una persona che compare.
+3780|<1>Giusto.</1> Abiti che devono essere uguali in entrambe le scene.
+3781|<1>Giusto.</1> Un suono da cui la scena dipende.
+3782|un elenco, scena per scena, di ciò che serve a ognuna.
+3783|una riga per ogni inquadratura da registrare.
+3784|Campi di Resolve per il numero di inquadratura
+3785|Scene, Shot e Take.
+3786|La continuità degli oggetti non è stata annotata.
+3787|Fotografa il set prima di ogni angolo.
+3788|<1>Sintomo:</1> una persona che cammina verso destra, dopo il taglio cammina verso sinistra.
+3789|La camera ha attraversato la linea d'azione.
+3790|Tieni tutte le posizioni dallo stesso lato della linea.
+3791|<1>Sintomo:</1> la voce è lontana e la stanza è rumorosa.
+3792|Il microfono era troppo lontano dalla bocca.
+3793|Avvicina il registratore, appena fuori inquadratura.
+3794|<1>Sintomo:</1> non trovi il take buono.
+3795|Nessuna scena, shot e take sulle clip.
+3796|Compila i campi e crea le Smart Bin.
+3797|<1>Sintomo:</1> la giornata finisce e mancano metà delle inquadrature.
+3798|Troppi setup per il tempo disponibile.
+3799|Raggruppa per setup e stima i tempi prima di girare.
+3800|Giorno #: continuità sul set
+3801|Conosci la regola dei # gradi dalla settimana #. Oggi la allarghi: continuità è tutto ciò che deve restare uguale quando una scena viene registrata a pezzi.
+3802|Cinque tipi di continuità
+3803|“L'informazione è solo il primo di cinque tipi di continuità collegati.”
+3804|<1>In parole semplici:</1> L'articolo ne nomina cinque: informazione, azione, aspetto, movimento e convenzione. Ognuno è una promessa allo spettatore che i pezzi appartengono a un unico momento.
+3805|Azione e aspetto
+3806|“Come le caratteristiche fisiche, le attività di una scena devono corrispondere da un'inquadratura all'altra.”
+3807|“Anche quando non si muovono, i soggetti devono mantenere una continuità di aspetto.”
+3808|<1>In parole semplici:</1> Se nel campo largo la tazza è nella sua mano destra ed è piena a metà, nel primo piano è nella sua mano destra ed è piena a metà. Lo stesso per capelli, colletto, occhiali e maniche. Il primo piano lo registri minuti dopo e non ti ricorderai: annotalo o fotografalo.
+3809|Direzione sullo schermo (screen direction)
+3810|“Metti John e Marsha in movimento e la continuità di direzione sullo schermo si complica.”
+3811|“Ma se sposti la camera oltre la linea magica, il soggetto cambierà all'istante direzione sullo schermo,”
+3812|“Se questa relazione spaziale si rompe, il pubblico può confondersi.”
+3813|<1>In parole semplici:</1> Traccia una linea lungo la direzione dell'azione e tieni la camera da un solo lato. Così una persona che cammina verso destra continua a camminare verso destra in ogni inquadratura.
+3814|Perché conta
+3815|“Perché ogni errore ricorda al pubblico che quello che sta guardando non è vero.”
+3816|<1>In parole semplici:</1> Uno spettatore magari non sa dire che cosa era sbagliato. Smette per un attimo di credere alla scena, e la storia deve riconquistarlo.
+3817|Nessun comando nuovo oggi: riusi quelli che conosci.
+3818|Prima del primo take, fotografa l'inquadratura e il tavolo.
+3819|Annota quale mano, quale lato e dove si trova ogni oggetto.
+3820|Disegna su un foglio la linea d'azione, con le posizioni della camera.
+3821|Controlla la foto prima di ogni nuovo angolo.
+3822|Fai l'azione sulla stessa parola della battuta in ogni angolo.
+3823|Quando qualcuno esce dall'inquadratura da un lato, fallo entrare nella successiva dal lato opposto.
+3824|Riprendi tre volte la stessa breve azione: prendere una tazza, bere, posarla. Largo, medio, primo piano. Monta le tre insieme e annota ogni discordanza che trovi.
+3825|<1>Finito quando:</1> i tre angoli si montano insieme senza salti visibili di mano, tazza o direzione.
+3826|Quali cinque tipi di continuità vengono nominati?
+3827|Che cosa succede quando la camera attraversa la linea?
+3828|Come ti ricordi una posizione fra due setup?
+3829|Continuità
+3830|Ciò che lo spettatore sa
+3831|Stesso gesto
+3832|Stessa mano
+3833|Abiti
+3834|Capelli
+3835|Oggetti
+3836|Linea d'azione
+3837|Convenzione
+3838|Ciò che il pubblico si aspetta
+3839|Schema: cinque promesse
+3840|Informazione, azione, aspetto, movimento, convenzione
+3841|Strumento: la linea d'azione
+3842|Continuità d'azione
+3843|l'attività corrisponde da un'inquadratura all'altra.
+3844|Attraversare la linea
+3845|la direzione sullo schermo si inverte.
+3846|Lo strumento di continuità più economico
+3847|una foto scattata prima del take.
+3848|Giorno #: registrare un buon audio
+3849|Uno spettatore perdona un'immagine morbida prima di una voce che non riesce a seguire. Questa è la mia esperienza, non una regola citata. Oggi impari che cosa decide la qualità di una registrazione in location, prima di qualunque strumento di Fairlight.
+3850|Prima vacci
+3851|“Quando si registra audio sul campo, è meglio visitare il luogo prima del giorno delle riprese.”
+3852|“Si chiama sopralluogo (site survey) e permette di valutare con precisione i problemi che potrebbero presentarsi.”
+3853|<1>In parole semplici:</1> Mettiti nel luogo alla stessa ora delle riprese, chiudi gli occhi per un minuto e scrivi ogni rumore: frigorifero, strada, orologio, vicini. Alcuni puoi spegnerli; altri decidono l'ora in cui giri.
+3854|La distanza è il controllo più forte
+3855|“Ogni volta che la distanza raddoppia, l'intensità si riduce di un fattore quattro.”
+3856|“Troppo vicino alla bocca può esserci distorsione, troppo lontano la registrazione sarà troppo debole.”
+3857|<1>In parole semplici:</1> Spostare il microfono da # cm a # cm toglie circa # dB alla voce, mentre il rumore della stanza non cambia. La settimana # ha mostrato che la riduzione del rumore danneggia la voce: un microfono vicino evita di averne bisogno. In interni le pareti riflettono il suono, quindi il valore reale è più piccolo di quello in campo libero.
+3858|“È buona pratica registrare il room tone in ogni location.”
+3859|<1>In parole semplici:</1> Trenta secondi della stanza senza nessuno che parla. Lo stendi sotto i tagli perché lo sfondo non crolli nel nulla, e la riduzione del rumore può imparare da lui.
+3860|Ascolta prima di fidarti
+3861|“Fatto questo, ferma la registrazione e riascoltala.”
+3862|“Fai una registrazione di prova e ascoltala prima di registrare davvero l'intervista.”
+3863|“Quando si registra, tutti quelli intorno al set devono avere il telefono in modalità aereo o spento.”
+3864|<1>In parole semplici:</1> Un indicatore di livello che si muove non significa che il suono è buono. Registra dieci secondi, riascoltali in cuffia, poi comincia. I telefoni vicino al registratore possono aggiungere un disturbo che nessuno strumento toglie bene.
+3865|Visita il luogo ed elenca i rumori.
+3866|Metti il registratore del telefono vicino alla bocca, appena fuori inquadratura.
+3867|Registra dieci secondi e riascoltali in cuffia.
+3868|Batti le mani una volta in campo all'inizio di ogni take.
+3869|Registra trenta secondi di room tone.
+3870|Spegni ciò che si può spegnere, e annotalo per riaccenderlo.
+3871|Una persona tiene l'orecchio alle cuffie mentre tu manovri.
+3872|Quanto il tuo microfono economico raccolga dai lati e da dietro: non misurato.
+3873|Registra la stessa frase con il microfono a #, #, # e # cm, senza toccare il livello. Importa i quattro file e confronta gli indicatori. Annota la differenza a ogni raddoppio.
+3874|<1>Finito quando:</1> sai dire quanti dB perdi a ogni raddoppio nella tua stanza e dove metterai il microfono.
+3875|Perché la distanza conta più di qualunque plug-in?
+3876|A che cosa serve il room tone?
+3877|Perché fare prima una registrazione di prova?
+3878|Audio in location
+3879|Sopralluogo
+3880|Elencare i rumori
+3881|Telefoni spenti
+3882|Durante
+3883|Cuffie
+3884|Riascoltare
+3885|Schema: che cosa sente il microfono
+3886|Un microfono vicino sente soprattutto voce, uno lontano sente molta stanza
+3887|stanza
+3888|Lontano
+3889|Strumento: distanza e livello
+3890|Distanza dalla bocca al microfono (cm)
+3891|Una bocca a sinistra e un microfono alla distanza scelta
+3892|bocca
+3893|mic
+3894|# dB
+3895|Livello della voce rispetto a # cm. Il rumore della stanza resta dov'era.
+3896|Vicino: la voce sta ben sopra la stanza.
+3897|Calcolo in campo libero dalla legge dell'inverso del quadrato, rispetto a # cm. In interni le riflessioni delle pareti rendono la perdita reale più piccola.
+3898|Raddoppiando la distanza
+3899|-# dB
+3900|Lontano: la voce è debole e la stanza è rumorosa.
+3901|+# dB
+3902|Molto vicino: controlla distorsione e colpi d'aria (pop).
+3903|La stanza comincia a sentirsi.
+3904|circa # dB di voce in meno in campo libero.
+3905|il suono del luogo senza nessuno che parla.
+3906|Prima di registrare davvero
+3907|registra una prova e ascoltala.
+3908|Giorno #: piano di ripresa
+3909|Hai una shot list in ordine di storia. Oggi la trasformi nell'ordine in cui girerai davvero.
+3910|Girare fuori dall'ordine della storia
+3911|“In genere i film non vengono girati nell'ordine della storia, perché in molti casi seguire l'ordine della sceneggiatura sarebbe troppo scomodo.”
+3912|<1>In parole semplici:</1> Se le scene # e # avvengono allo stesso tavolo, le giri entrambe finché camera e luce sono lì. L'ordine sullo schermo si crea dopo, sulla timeline.
+3913|Raggruppa per setup
+3914|<1>In parole semplici:</1> Un setup è una posizione di camera e luce. Cambiarlo costa molto più tempo che registrare un altro take. Metti insieme tutte le inquadrature che usano lo stesso setup.
+3915|Il call sheet (ordine del giorno)
+3916|“I call sheet sono istruzioni organizzate, inviate a ogni membro di troupe e cast, sulle riprese del giorno successivo.”
+3917|<1>In parole semplici:</1> Per te e un'altra persona è una sola pagina: orario e luogo, che cosa indossare, quali inquadrature in quale ordine, che cosa portare. Mandarlo il giorno prima evita il messaggio sulla porta: “quale maglietta?”.
+3918|Segna per ogni inquadratura il luogo e il setup.
+3919|Ordina la lista per luogo, poi per setup.
+3920|Stima il tempo con lo strumento qui sotto.
+3921|Scrivi il call sheet.
+3922|Carica le batterie; libera la scheda solo dopo aver copiato i suoi file.
+3923|Dentro un setup, registra prima il campo largo: fissa le posizioni per quelli più stretti.
+3924|Annota il tempo reale richiesto da ogni setup: la prossima stima sarà migliore.
+3925|Fai il piano di ripresa e il call sheet per la tua storia. Mandali entrambi con la stima.
+3926|<1>Finito quando:</1> il piano sta nel tempo che hai, con un margine.
+3927|Perché non girare nell'ordine della storia?
+3928|Che cos'è un setup?
+3929|Che cosa c'è in un call sheet?
+3930|Per luogo
+3931|Per setup
+3932|Call sheet
+3933|Inquadrature
+3934|Margine
+3935|Imprevisti
+3936|Take rifatti
+3937|Schema: ordine della storia e ordine di ripresa
+3938|Le scene si girano raggruppate per luogo, non in ordine di storia
+3939|Schermo
+3940|cucina #
+3941|porta #
+3942|Strumento: quanto tempo ci vorrà?
+3943|Setup di camera
+3944|Inquadrature in lista
+3945|Minuti per preparare un setup
+3946|Minuti per inquadratura, ripetizioni comprese
+3947|setup #
+3948|inquadrature #
+3949|margine
+3950|# h # min
+3951|Mezza giornata. Prevedi una pausa.
+3952|Semplice aritmetica con un quarto in più per gli imprevisti. I tuoi numeri saranno diversi: annota quelli reali.
+3953|Setup
+3954|Troppo lungo per una sola sessione: taglia inquadrature o dividi in più giorni.
+3955|Sta in una sessione di due ore.
+3956|una posizione di camera e luce.
+3957|Ordine di ripresa
+3958|raggruppato per luogo e setup.
+3959|le istruzioni per il prossimo giorno di riprese.
+3960|Giorno #: catalogare il girato
+3961|Catalogare è quello che fai fra le riprese e il montaggio. Hai incontrato metadata e Smart Bin nella settimana #; oggi li applichi a un girato con scene e take.
+3962|Annota finché ricordi
+3963|“dopo aver aggiunto le clip al Media Pool, ti converrà prenderti il tempo di rivedere le clip e aggiungere i metadata.”
+3964|<1>In parole semplici:</1> Il giorno delle riprese sai quale take era buono e perché. Una settimana dopo devi riguardare tutto. Dieci minuti di appunti adesso risparmiano un'ora di ricerca dopo.
+3965|Le bin sono cartelle che riempi tu
+3966|“Puoi organizzare facilmente le clip in bin diverse nel Media Pool.”
+3967|“Per aggiungere una bin al Media Pool: clic destro nell'elenco delle bin e scegli Add Bin.”
+3968|<1>In parole semplici:</1> Una bin per ogni scena, una per l'audio, una per le timeline. Una clip sta in una sola bin, quella dove la metti.
+3969|“Le Smart Bin sono sempre aggiornate in modo dinamico e includono qualunque nuovo media aggiunto al Media Pool.”
+3970|“più tempo dedichi a inserire metadata aggiuntivi nel Metadata Editor per preparare il progetto a montaggio e grading, più potenti possono essere le Smart Bin”
+3971|<1>In parole semplici:</1> Una Smart Bin è una ricerca salvata, non una cartella. “Scena #” o “keyword good” si riempie da sola, e una clip può comparire in più Smart Bin contemporaneamente.
+3972|“Seleziona più clip nel Media Pool con Shift-clic, Command-clic o trascinando un riquadro intorno a esse.”
+3973|“Quando hai finito, clicca il pulsante Save in fondo al Metadata Editor.”
+3974|<1>In parole semplici:</1> Tutti i take di un'inquadratura condividono scena e numero di shot: selezionali insieme e scrivili una volta sola. Il manuale indica i tasti Mac; su Windows il tasto Command è di norma Ctrl (nota mia, non del manuale).
+3975|Aggiungere una bin
+3976|Clic destro nell'elenco delle bin, Add Bin
+3977|Modificare i metadata di più clip
+3978|Selezionale, modifica nel Metadata Editor, Save
+3979|Creare una Smart Bin
+3980|Clic destro nell'area Smart Bin, Create Smart Bin
+3981|Copia la scheda nella cartella del progetto e su un secondo disco.
+3982|Importa e crea una bin per scena.
+3983|Compila Scene, Shot e Take.
+3984|Aggiungi la keyword “good” ai take che ti piacciono.
+3985|Crea una Smart Bin per scena e una per “good”.
+3986|Non rinominare nulla sul disco dopo l'importazione.
+3987|Scrivi una riga in Description per i take con un problema.
+3988|Registra dieci brevi clip di prova fingendo che siano tre scene. Catalogale del tutto e crea le Smart Bin.
+3989|<1>Finito quando:</1> trovi in pochi secondi qualunque inquadratura dal suo numero in lista.
+3990|Quali tre campi numerano un'inquadratura?
+3991|Perché annotare il giorno stesso?
+3992|Catalogo
+3993|Per scena
+3994|Shot
+3995|Take
+3996|Smart Bin
+3997|Ricerca salvata
+3998|Schema: una clip, più viste
+3999|Scheda, due copie, import, metadata, Smart Bin
+4000|Scheda
+4001|Copiare due volte
+4002|Importare nelle bin
+4003|Scene, Shot, Take
+4004|Strumento: quale campo?
+4005|Dove lo scrivi?
+4006|<1># / #:</1> La discussione in cucina, la seconda scena.
+4007|Keyword
+4008|<1># / #:</1> Il primo piano delle mani, terza riga di quella scena.
+4009|<1>No, è «Scene».</1> La parte della storia.
+4010|<1># / #:</1> La seconda volta che hai registrato quel primo piano.
+4011|<1>No, è «Shot».</1> La riga della shot list.
+4012|<1># / #:</1> Notte, interno.
+4013|<1>Giusto.</1> Il tentativo.
+4014|<1>No, è «Keyword».</1> Una descrizione che potresti voler cercare.
+4015|<1>No, è «Take».</1> Il tentativo.
+4016|<1>Giusto.</1> La parte della storia.
+4017|<1>Giusto.</1> La riga della shot list.
+4018|<1>Giusto.</1> Una descrizione che potresti voler cercare.
+4019|una cartella che riempi a mano.
+4020|una ricerca salvata sui metadata.
+4021|Dopo aver modificato più clip
+4022|premi Save nel Metadata Editor.
+4023|Giorno #: spoglio e catalogo della tua storia
+4024|Piano di lavoro del giorno # (# min)
+4025|Prepara il primo gruppo di inquadrature, prova l'audio
+4026|Registra nell'ordine pianificato, con il room tone
+4027|Copia la scheda due volte, importa e cataloga
+4028|Giorno # della settimana #. Giri la tua storia di due minuti seguendo il tuo piano, e la porti catalogata dentro Resolve. Il montaggio comincia la settimana prossima.
+4029|Gira ciò che dice la lista
+4030|<1>In parole semplici:</1> Spunta ogni inquadratura quando ne hai un take buono. Se inventi un'inquadratura nuova sul momento, aggiungi una riga, così la lista descrive ancora ciò che c'è sulla scheda.
+4031|Cataloga ciò che hai girato
+4032|“Tieni presente che più metadata associ a ogni clip, più metodi hai a disposizione per creare Smart Bin personalizzate”
+4033|<1>In parole semplici:</1> La consegna di oggi non è un film. È materiale che un'altra persona potrebbe montare: numerato, etichettato, con audio e room tone accanto.
+4034|Prima di liberare la scheda
+4035|<1>In parole semplici:</1> Copia la scheda in due posti, controlla che i file si aprano, e solo dopo formattala. Dalla settimana # sai archiviare il progetto una volta che esiste.
+4036|Gira seguendo il piano, con il room tone in ogni luogo.
+4037|Copia la scheda in due posti.
+4038|Import, bin, metadata, Smart Bin.
+4039|Spunta la shot list e scrivi che cosa manca.
+4040|Guarda qualche secondo di ogni setup sulla camera prima di spostarla.
+4041|Consegna lo spoglio, la shot list con le spunte, il call sheet, uno screenshot del Media Pool con bin e Smart Bin, e cinque righe su che cosa è cambiato rispetto al piano. Lo valuterò come concordato: pianificazione, copertura, continuità, audio e ordine.
+4042|<1>Finito quando:</1> ogni riga della lista ha una clip o il motivo per cui non ce l'ha.
+4043|Quale inquadratura hai mancato e perché?
+4044|Quale rumore non avevi previsto?
+4045|Che cosa pianificheresti in modo diverso?
+4046|Una storia catalogata
+4047|Carta
+4048|Due copie
+4049|Resolve
+4050|Schema: la giornata
+4051|Preparare, girare, copiare, catalogare, controllare
+4052|Preparare il primo gruppo
+4053|Registrare e spuntare
+4054|Copiare la scheda due volte
+4055|Confrontare con la lista
+4056|Storia scritta
+4057|Spoglio per ogni scena
+4058|Shot list numerata
+4059|Piano di ripresa e call sheet
+4060|Room tone registrato in ogni luogo
+4061|Ogni inquadratura spuntata o spiegata
+4062|Scheda copiata in due posti
+4063|Bin, metadata e Smart Bin fatti
+4064|Consegna della settimana #
+4065|materiale che un'altra persona potrebbe montare.
+4066|Formatta la scheda quando…
+4067|esistono due copie e si aprono.
+4068|Un'inquadratura inventata sul momento
+4069|ha una riga sua nella lista.

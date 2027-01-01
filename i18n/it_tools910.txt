@@ -1,0 +1,18 @@
+4484|Mettere una clip sulla timeline in tutti i modi che Resolve offre
+4485|Compositing e cortometraggio completo
+4486|Consegnare correttamente e tenere al sicuro il progetto
+4487|Capire il compositing con i nodi
+4488|Titoli, tracking, paint e clonazione
+4489|Inserire un soggetto in un nuovo sfondo
+4490|Giorno #: in quale colonna va?
+4491|Giorno #: la linea d'azione
+4492|Giorno #: distanza e livello
+4493|Giorno #: quanto ci vorrà?
+4494|Giorno #: quale campo?
+4495|Giorno #: quale metodo di sync?
+4496|Giorno #: simulatore di taglio e cambio
+4497|Giorno #: quale tasto?
+4498|Giorno #: quale take terresti?
+4499|Giorno #: prima di premere rec
+4500|<1># di #</1> · La settimana # è pronta da inviare per la valutazione.
+4501|<1># di #</1> · Registra.
