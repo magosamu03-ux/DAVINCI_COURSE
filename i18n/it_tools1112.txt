@@ -1,0 +1,12 @@
+5388|Cambiare come un'immagine appare e si muove nella Edit page
+5389|Pianificare il cortometraggio per intero
+5390|Giorno #: sette edit, una timeline (oggi usa i primi cinque pulsanti)
+5391|Giorno #: sette edit, una timeline (oggi usa gli ultimi tre pulsanti)
+5392|Giorno #: ripple delete e le tracce
+5393|Giorno #: quale comando lo trova?
+5394|Giorno #: quale riparazione?
+5395|Giorno #: la transizione ci sta?
+5396|Giorno #: zoom, posizione e pixel veri
+5397|Giorno #: composite mode su due gradienti
+5398|Giorno #: quali frame vengono mostrati?
+5399|Giorno #: lineare o con ease?

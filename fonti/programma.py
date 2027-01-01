@@ -224,12 +224,12 @@ def main():
      'Generato da `fonti/programma.py`: è l’unica fonte dei titoli dei giorni. Non si modifica a mano.','',
      'Base: i libri di formazione ufficiali Blackmagic (Beginner’s 18, Colorist 20, Fairlight 17, Visual Effects 20, argomenti dell’Editor’s Guide 20) e tutti i capitoli del Reference Manual 18.',
      'Indice dei codici: `fonti/indici.tsv`. B = Beginner’s, C = Colorist, F = Fairlight, V = Visual Effects, E = Editor’s, R = capitolo del manuale.','',
-     f'**{len(weeks)} settimane, {len(weeks)*6} giorni.** Settimane 1–10 scritte.','',
+     f'**{len(weeks)} settimane, {len(weeks)*6} giorni.** Settimane 1–13 scritte.','',
      'Limiti noti: l’indice dell’Editor’s Guide non è scaricabile, quindi per il montaggio valgono i suoi argomenti dichiarati e i capitoli R33–R54. Il Colorist Guide è indicizzato per lezione e argomento, non per singolo paragrafo. Le versioni dei libri non sono tutte la 20: nelle lezioni le differenze vanno segnalate.','']
     for w in sorted(weeks):
         for a,b,title,_ in GIRI:
             if w==a: md+=['## '+title,'']
-        md+=[f'### Settimana {w}'+(' (scritta)' if w<=10 else ''),'','| Giorno | Argomento | Fonti |','|---|---|---|']
+        md+=[f'### Settimana {w}'+(' (scritta)' if w<=13 else ''),'','| Giorno | Argomento | Fonti |','|---|---|---|']
         for d,(title,codes) in enumerate(weeks[w],1):
             md.append(f'| {(w-1)*6+d} | {title} | {codes or "applicazione"} |')
         md.append('')
@@ -242,7 +242,7 @@ def main():
     newW=',\n'.join(q('|'.join(t for t,_ in weeks[w])) for w in sorted(weeks))
     plan=re.sub(r'const W=\[\n.*?\n\]\.map',lambda m:'const W=[\n'+newW+'\n].map',plan,count=1,flags=re.S)
     m=re.search(r'const P=\[null,\n(.*?)\n\];',plan,re.S)
-    keep=m.group(1).split('\n')[:10]
+    keep=m.group(1).split('\n')[:9]  # weeks 2-10: P[w-1] is week w
     keep=[l.rstrip(',') for l in keep]
     newP=',\n'.join(keep+[f'[{q(g)},{q(t)},{q(p)}]' for w,(g,t,p,_) in sorted(NEW.items())])
     plan=plan[:m.start()]+'const P=[null,\n'+newP+'\n];'+plan[m.end():]

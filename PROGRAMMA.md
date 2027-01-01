@@ -5,7 +5,7 @@ Generato da `fonti/programma.py`: è l’unica fonte dei titoli dei giorni. Non 
 Base: i libri di formazione ufficiali Blackmagic (Beginner’s 18, Colorist 20, Fairlight 17, Visual Effects 20, argomenti dell’Editor’s Guide 20) e tutti i capitoli del Reference Manual 18.
 Indice dei codici: `fonti/indici.tsv`. B = Beginner’s, C = Colorist, F = Fairlight, V = Visual Effects, E = Editor’s, R = capitolo del manuale.
 
-**32 settimane, 192 giorni.** Settimane 1–10 scritte.
+**32 settimane, 192 giorni.** Settimane 1–13 scritte.
 
 Limiti noti: l’indice dell’Editor’s Guide non è scaricabile, quindi per il montaggio valgono i suoi argomenti dichiarati e i capitoli R33–R54. Il Colorist Guide è indicizzato per lezione e argomento, non per singolo paragrafo. Le versioni dei libri non sono tutte la 20: nelle lezioni le differenze vanno segnalate.
 
@@ -125,7 +125,7 @@ Limiti noti: l’indice dell’Editor’s Guide non è scaricabile, quindi per i
 | 59 | Two cameras together | applicazione |
 | 60 | First assembly | applicazione |
 
-### Settimana 11
+### Settimana 11 (scritta)
 
 | Giorno | Argomento | Fonti |
 |---|---|---|
@@ -136,7 +136,7 @@ Limiti noti: l’indice dell’Editor’s Guide non è scaricabile, quindi per i
 | 65 | Relinking, clip attributes and scene detection | B1.1 R20 R22 R23 C7.1 |
 | 66 | Re-edit one scene using every edit type | applicazione |
 
-### Settimana 12
+### Settimana 12 (scritta)
 
 | Giorno | Argomento | Fonti |
 |---|---|---|
@@ -147,7 +147,7 @@ Limiti noti: l’indice dell’Editor’s Guide non è scaricabile, quindi per i
 | 71 | Keyframes on the Edit page | R53 |
 | 72 | Filters, effects and adjustment clips | B2.9 R46 R149 E6 |
 
-### Settimana 13
+### Settimana 13 (scritta)
 
 | Giorno | Argomento | Fonti |
 |---|---|---|

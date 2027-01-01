@@ -1,0 +1,31 @@
+5357|place on top, shuffle, montaggio a tre e quattro punti, controlli di traccia, Edit Index, relink
+5358|insert, overwrite, append, marker, linked selection
+5359|transizioni, transform e crop, composite mode, velocità, keyframe, adjustment clip
+5360|montaggio a tre punti, shot size, regola dei # gradi, # fps
+5361|Settimana # · Tutti i modi di mettere una clip sulla timeline
+5362|Controlli di destinazione, insert, overwrite, append, place on top, shuffle.
+5363|Edit a tre e quattro punti, replace, fit to fill.
+5364|Tracce, Auto Select, lock, linked selection.
+5365|Marker, Match Frame, Edit Index.
+5366|Relink, clip attributes, scene detection.
+5367|Settimana # · Modellare l'immagine nella Edit page
+5368|Aggiungi, allinea e regola le transizioni.
+5369|Reframing, crop e Dynamic Zoom.
+5370|Opacity, composite mode, split screen.
+5371|Velocità costante e variabile.
+5372|Keyframe ed ease.
+5373|<1>Obiettivo della settimana:</1> Mettere una clip sulla timeline in tutti i modi che Resolve offre<2/><3>Strumenti:</3> Tipi di edit, montaggio a tre e quattro punti, controlli di traccia, marker, relink<4/><5>Pratica:</5> Rimonta una scena usando ogni tipo di edit<6/><7>Consegna:</7> Rimonta una scena usando ogni tipo di edit
+5374|Insert, overwrite, append e place on top
+5375|Replace, fit to fill, montaggio a tre e quattro punti
+5376|Controlli di traccia: destinazione, lock, linked selection, snapping
+5377|Marker, match frame e l'Edit Index
+5378|Relink, clip attributes e scene detection
+5379|<1>Consegna:</1> Rimonta una scena usando ogni tipo di edit
+5380|<1>Obiettivo della settimana:</1> Cambiare come un'immagine appare e si muove nella Edit page<2/><3>Strumenti:</3> Transizioni, Inspector, compositing, velocità, keyframe, effetti<4/><5>Pratica:</5> Una sequenza che usa ogni effetto una volta, con un motivo<6/><7>Consegna:</7> Filtri, effetti e adjustment clip
+5381|Transform, crop e reframing
+5382|Opacity, composite mode e split screen
+5383|Retime e velocità
+5384|Keyframe nella Edit page
+5385|<1>Consegna:</1> Filtri, effetti e adjustment clip
+5386|Rimontare una scena usando ogni tipo di edit
+5387|Filtri, effetti e adjustment clip

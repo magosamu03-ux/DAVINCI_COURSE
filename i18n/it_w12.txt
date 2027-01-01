@@ -1,0 +1,418 @@
+4939|Giorno #: transizioni
+4940|Modellare l'immagine nella Edit page
+4941|(trasformare l’immagine nella pagina Edit)
+4942|<1>Prerequisiti:</1> un montaggio della scena che funziona senza nessun effetto (settimana #).
+4943|Una transizione ha bisogno di handles: immagine di scorta oltre il taglio.
+4944|Un composite mode è un'operazione sui valori dei pixel, con nero # e bianco #.
+4945|I transform partono dalla risoluzione sorgente, quindi una clip #K ha margine su una timeline full HD.
+4946|Due keyframe definiscono un movimento e il software calcola i frame intermedi.
+4947|Ingrandire oltre i pixel della sorgente ammorbidisce l'immagine, e con essa si ingrandiscono i difetti di compressione del file a # bit.
+4948|UNVERIFIED · domanda: una fonte sull'ingrandimento di girato compresso a # bit
+4949|Frame Blend e Optical Flow creano immagini che la camera non ha mai registrato: controlla i bordi in movimento.
+4950|Senza appunti, su un'inquadratura di dieci secondi: una spinta con ease fino a #, metà velocità nel mezzo, un dissolve nell'inquadratura successiva. Poi togli tutto con i pulsanti di reset.
+4951|La settimana # parlava di dove vanno le clip. Questa parla di che cosa fa l'immagine: come un'immagine cede il posto alla successiva, come è inquadrata, mescolata, rallentata e animata. Cominci dalle transizioni.
+4952|Una transizione dice qualcosa, un taglio non dice niente
+4953|“Le transizioni si applicano ai punti di montaggio e compaiono come oggetti modificabili nella Timeline.”
+4954|“Un dissolve nel linguaggio visivo del cinema indica in genere un passaggio di tempo o di luogo.”
+4955|<1>In parole semplici:</1> Lo stacco netto è il modo normale di cambiare inquadratura, e lo usi da dieci settimane. Un dissolve chiede allo spettatore di notare il cambio. Usalo quando cambiano il tempo o il luogo e la storia ha bisogno che tu lo dica. Fra due inquadrature della stessa conversazione si legge come un errore.
+4956|Handles: il materiale nascosto che serve a una transizione
+4957|“Se fra le teste e le code delle due clip non c'è sovrapposizione, potresti non riuscire ad aggiungere una transizione dove vuoi.”
+4958|“Puoi fare automaticamente il trim dei lati in uscita e in entrata di ogni punto di montaggio selezionato, per creare la sovrapposizione necessaria ad aggiungere la transizione standard.”
+4959|<1>In parole semplici:</1> Durante un dissolve entrambe le inquadrature sono sullo schermo. A ha bisogno di immagine dopo il suo Out, B di immagine prima del suo In: questi frame di scorta sono gli handles (code di sicurezza). Per una transizione centrata di # s a # fps, a ogni lato ne serve circa la metà: # o # frame (calcolo mio). Per questo si inizia a registrare presto e si ferma tardi.
+4960|Aggiungere, allineare, cambiare
+4961|“premi Command-T (Timeline > Add Transition) per aggiungere la transizione standard.”
+4962|“Le scelte sono “Start on Edit”, “Center on Edit” ed “End on Edit”.”
+4963|“Video: un semplice dissolve lineare; la clip in uscita sfuma mentre quella in entrata compare.”
+4964|<1>In parole semplici:</1> Ctrl T (Command T su Mac) aggiunge la transizione standard, di un secondo se non la cambi nelle User Preferences. Doppio clic per aprire l'Inspector: durata, allineamento, stile, ease. Option (Alt) T aggiunge solo quella video, Shift T solo il crossfade del suono.
+4965|Aggiungere la transizione standard
+4966|Seleziona il punto di montaggio, Command (Ctrl) T
+4967|Solo video, o solo audio
+4968|Option (Alt) T, oppure Shift T
+4969|Cambiarne la durata
+4970|Doppio clic e usa l'Inspector, o trascinane il bordo
+4971|Rimuoverla
+4972|Selezionala, Delete
+4973|Scegli un taglio in cui entrambe le clip sono state tagliate ben dentro la registrazione.
+4974|Aggiungi un Cross Dissolve.
+4975|Prova i tre allineamenti.
+4976|Provane una su una clip usata fin dal suo primissimo frame e leggi il messaggio.
+4977|Cancella tutte quelle che non sai giustificare.
+4978|Dai un motivo a ogni transizione. Senza motivo, stacco netto.
+4979|Una sola famiglia di transizioni in un film.
+4980|Metti un dissolve dove nella tua storia passa del tempo e un fade al nero alla fine. Riproducili entrambi con il suono. Toglili e confronta.
+4981|<1>Finito quando:</1> sai spiegare che cosa dice allo spettatore ogni transizione, e sai perché una può rifiutarsi di essere aggiunta.
+4982|Che cosa sono gli handles?
+4983|Perché un dissolve ne ha bisogno da entrambi i lati?
+4984|Quando il dissolve è la scelta sbagliata?
+4985|Transizioni
+4986|Passa del tempo
+4987|Handles di A
+4988|Handles di B
+4989|Controllo
+4990|Durata
+4991|Allineamento
+4992|Ease
+4993|Schema: due inquadrature insieme
+4994|Durante il dissolve la coda di A e la testa di B si sovrappongono
+4995|parte usata di A
+4996|handle
+4997|parte usata di B
+4998|Strumento: la transizione ci sta?
+4999|Durata della transizione (frame)
+5000|Frame di scorta di A dopo il suo Out
+5001|Frame di scorta di B prima del suo In
+5002|Center on Edit
+5003|Start on Edit
+5004|End on Edit
+5005|A: ne servono #, ne ha #
+5006|A dopo il taglio
+5007|B: ne servono #, ne ha #
+5008|B prima del taglio
+5009|Handles insufficienti
+5010|# s a # fps. Fai il trim delle clip, scegli un altro allineamento o accorcia la transizione.
+5011|<1>Sintomo:</1> Resolve non aggiunge la transizione.
+5012|Ci sta
+5013|# s a # fps.
+5014|frame di scorta oltre il taglio, necessari a una transizione.
+5015|Command (Ctrl) T
+5016|aggiunge la transizione standard.
+5017|Dissolve
+5018|di solito un passaggio di tempo o di luogo.
+5019|Niente handles: la clip è usata fino alla sua fine.
+5020|Fai il trim delle clip, cambia l'allineamento o accorciala.
+5021|<1>Sintomo:</1> l'immagine diventa morbida dopo il reframing.
+5022|Lo zoom va oltre i pixel della sorgente.
+5023|Abbassa lo zoom, oppure usa una sorgente #K.
+5024|<1>Sintomo:</1> i volti sembrano larghi o stretti.
+5025|Zoom X e Y erano scollegati.
+5026|Resetta lo zoom e tieni collegati i due.
+5027|<1>Sintomo:</1> dopo un cambio di velocità il suono è sparito.
+5028|La velocità variabile silenzia l'audio della clip.
+5029|Prepara un nuovo suono, oppure usa una velocità costante.
+5030|<1>Sintomo:</1> lo slow motion si muove a scatti.
+5031|I frame vengono ripetuti.
+5032|Gira a # fps, oppure prova Optical Flow e controllalo.
+5033|<1>Sintomo:</1> ogni modifica che fai crea un movimento.
+5034|L'impostazione ha già un keyframe, quindi ogni nuovo valore ne aggiunge un altro.
+5035|Resetta quell'impostazione e rimetti i keyframe.
+5036|<1>Sintomo:</1> nell'export compare un watermark.
+5037|C'è un effetto Studio su una clip o su un adjustment clip.
+5038|Trovalo e rimuovilo.
+5039|Giorno #: Transform, crop e reframing
+5040|Oggi cambi l'inquadratura dopo le riprese: ingrandisci, sposti, ruoti, ritagli. È utile e ha un prezzo in pixel, che imparerai a calcolare.
+5041|I controlli Transform
+5042|“Zoom X e Y: ti permette di ingrandire o rimpicciolire l'immagine. I parametri X e Y si possono collegare per bloccare le proporzioni dell'immagine”
+5043|“Position X e Y: sposta l'immagine dentro l'inquadratura, permettendo regolazioni di pan and scan.”
+5044|“Anchor Point X e Y: definisce la coordinata di quella clip intorno alla quale sono centrate tutte le trasformazioni.”
+5045|<1>In parole semplici:</1> Sono nel pannello Video dell'Inspector. Tieni X e Y collegati, o i volti diventano più larghi o più alti. L'anchor point è la puntina intorno a cui l'immagine cresce e gira: spostalo su un volto e lo zoom va verso il volto.
+5046|Quanto costa lo zoom
+5047|“la risoluzione finale usa correttamente la trasformazione geometrica più pulita, basata sulla massima risoluzione disponibile per ogni clip sorgente.”
+5048|<1>In parole semplici:</1> Resolve parte dal file originale, non dall'immagine ridotta che vedi. Una clip #K è larga # pixel e una timeline Full HD #: puoi zoomare fino a # e avere ancora un pixel vero per ogni pixel dello schermo. Una clip HD sulla stessa timeline non ha nulla di scorta: ogni zoom sopra # inventa pixel (calcolo dalle due dimensioni).
+5049|Crop, Dynamic Zoom, e che cosa è Studio
+5050|“Ritagliare una clip crea trasparenza, così si vede quello che c'è sotto.”
+5051|“In questa modalità il riquadro verde mostra dimensione e posizione iniziali del transform animato, mentre il riquadro rosso mostra dimensione e posizione finali.”
+5052|“Smart Reframe (solo versione Studio)”
+5053|<1>In parole semplici:</1> Crop taglia via i bordi e lascia comparire la traccia sotto: lo usi domani. Dynamic Zoom fa una spinta lenta o una panoramica con due riquadri, verde all'inizio e rosso alla fine. <2>[STUDIO-ONLY]</2> Smart Reframe: nella versione gratuita rifai l'inquadratura a mano con Zoom e Position.
+5054|Zoom, spostamento, rotazione
+5055|Inspector, Video, Transform
+5056|Tagliare i bordi
+5057|Inspector, Video, Cropping
+5058|Spinta lenta o panoramica
+5059|Attiva Dynamic Zoom, trascina i riquadri verde e rosso
+5060|Resettare un gruppo
+5061|Pulsante di reset a destra del suo titolo
+5062|Fai zoom su una clip #K fino a # e porta il volto su un terzo dell'inquadratura.
+5063|Confronta con una clip HD allo stesso zoom, a schermo intero.
+5064|Attiva Dynamic Zoom e fai una spinta lenta.
+5065|Premi Swap e guarda il contrario.
+5066|Resetta e tieni solo la versione che preferisci.
+5067|Rifai l'inquadratura per riparare una composizione o per ricavare una seconda shot size, non per nascondere che eri indeciso.
+5068|Controlla il fuoco al # per cento dopo uno zoom.
+5069|Da un'inquadratura #K ricava una versione larga e una più stretta e fai un taglio fra le due. Di' se il taglio funziona, e perché (pensa alla shot size e alla regola dei # gradi).
+5070|<1>Finito quando:</1> sai fino a dove ogni tua clip si può ingrandire senza perdere pixel veri.
+5071|Perché una clip #K si può zoomare a # su una timeline Full HD?
+5072|Che cosa fa l'anchor point?
+5073|Quale strumento di reframing richiede Studio?
+5074|Inquadratura
+5075|Transform
+5076|Zoom
+5077|Rotazione
+5078|Anchor
+5079|Bordi
+5080|Crop
+5081|Softness
+5082|Movimento
+5083|Dynamic Zoom: dal verde al rosso
+5084|Limite
+5085|Pixel della sorgente
+5086|Schema: margine per lo zoom
+5087|Un frame #K contiene il doppio della larghezza di un frame full HD
+5088|Clip #K
+5089|# pixel
+5090|Strumento: zoom, posizione e pixel veri
+5091|Position X
+5092|Position Y
+5093|Clip #K, larga #
+5094|Clip HD, larga #
+5095|Il frame di una timeline da # e dietro la clip zoomata
+5096|Su una timeline larga # lo schermo mostra <1>#</1> pixel della larghezza sorgente. Nessun ingrandimento dei pixel veri.
+5097|Limite di zoom, #K su HD
+5098|Su una timeline larga # lo schermo mostra <1>#</1> pixel della larghezza sorgente. <2>Meno di #: l'immagine viene ingrandita e si ammorbidisce.</2>
+5099|Su una timeline larga # lo schermo mostra <1>#</1> pixel della larghezza sorgente. Nessun ingrandimento dei pixel veri. La clip non copre più il frame: intorno si vede il nero.
+5100|#, prima che i pixel vengano ingranditi.
+5101|Dynamic Zoom
+5102|il riquadro verde è l'inizio, il rosso la fine.
+5103|Smart Reframe
+5104|Solo Studio.
+5105|Giorno #: opacità, composite mode e split screen
+5106|Finora la traccia superiore nascondeva semplicemente quella inferiore. Oggi si possono vedere entrambe: in trasparenza, tramite un composite mode o affiancate.
+5107|Opacity e composite mode
+5108|“I composite mode sono effetti che usano varie operazioni matematiche per combinare una clip sovrapposta con un'altra”
+5109|“i pixel neri hanno valore #, i pixel bianchi hanno valore #”
+5110|“Tutti i composite mode interagiscono con lo slider Opacity”
+5111|<1>In parole semplici:</1> Metti la seconda clip su V#. Opacity la rende trasparente. Un composite mode fa un calcolo fra le due immagini, pixel per pixel. Con nero # e bianco # puoi prevederlo: moltiplicare per # dà #, per # dà lo stesso valore.
+5112|Tre famiglie che userai
+5113|“le zone nere di una delle due immagini si conservano (# * n = #), mentre le zone bianche di una delle due non hanno effetto sull'immagine in uscita (# * n = n).”
+5114|“Screen è l'inverso di Multiply, perché conserva le parti più chiare di entrambe le immagini”
+5115|“Overlay combina aspetti utili dei composite mode Screen e Multiply”
+5116|<1>In parole semplici:</1> <2>Darken</2> (Multiply): il bianco del livello superiore scompare, buono per scritte scure su carta bianca. <3>Lighten</3> (Screen): il nero scompare, buono per light leak, polvere, fumo filmati su nero. <4>Contrast</4> (Overlay): grana o texture sopra un'immagine. Il tuo telo nero è utile con la seconda famiglia.
+5117|Split screen e picture in picture
+5118|“Video Collage è pensato per rendere più facile creare layout a griglia di più livelli video, per realizzare diversi tipi di effetti split screen”
+5119|<1>In parole semplici:</1> A mano: due tracce, ritaglia ognuna a metà e spostala al suo posto. Con più immagini, l'effetto Video Collage costruisce la griglia. L'elenco Studio non nomina Video Collage: è un'assenza in un elenco, non una promessa, quindi controlla che il tuo non mostri badge Studio o watermark. Un'immagine piccola dentro una grande è solo Zoom e Position su V#.
+5120|Mescolare due clip
+5121|Clip superiore, Inspector, Composite Mode
+5122|Renderla trasparente
+5123|Inspector, Opacity
+5124|Due immagini affiancate
+5125|Crop e Position su due tracce, oppure Effects, Video Collage
+5126|Metti una clip su V# e un'altra su V#.
+5127|Abbassa l'opacità a #.
+5128|Prova Multiply, Screen, Overlay, poi rimetti Normal.
+5129|Filma una lampada o un po' di vapore davanti al telo nero e mettilo sopra un'inquadratura con Screen.
+5130|Costruisci uno split screen in due parti con il crop.
+5131|Un composite deve servire la storia, altrimenti distrae.
+5132|Dai un nome alle tracce: V# overlay.
+5133|Fai uno split screen di due azioni che avvengono nello stesso momento nella tua storia, o una telefonata con entrambe le persone. Poi un overlay di luce o vapore con Screen.
+5134|<1>Finito quando:</1> sai scegliere un mode chiedendoti quali parti dell'immagine superiore devono scomparire.
+5135|Quale mode fa scomparire il nero?
+5136|Quale fa scomparire il bianco?
+5137|Perché Difference aiuta a confrontare due versioni?
+5138|Mescolare livelli
+5139|Opacity
+5140|Trasparenza
+5141|Darken
+5142|Multiply
+5143|Il bianco scompare
+5144|Lighten
+5145|Il nero scompare
+5146|Layout
+5147|Video Collage
+5148|Schema: sopra e sotto
+5149|Due tracce danno un'immagine
+5150|V#: la clip superiore
+5151|Composite Mode e Opacity decidono il calcolo
+5152|V#: la clip inferiore
+5153|Un'immagine nel viewer
+5154|Strumento: composite mode su due gradienti
+5155|Composite Mode
+5156|Normal
+5157|Overlay
+5158|Difference
+5159|Opacity della clip superiore (%)
+5160|Clip inferiore: un gradiente dal nero (a sinistra) al bianco (a destra). Clip superiore: un gradiente dal nero (in alto) al bianco (in basso).
+5161|<1>Normal:</1> la clip superiore nasconde quella inferiore. Usa Opacity per vedere attraverso.
+5162|<1>Add:</1> il nero non aggiunge nulla, le parti chiare si bruciano.
+5163|<1>Lighten:</1> vince il valore più chiaro.
+5164|<1>Difference:</1> i pixel uguali diventano neri: una prova per due versioni della stessa immagine.
+5165|<1>Darken:</1> vince il valore più scuro.
+5166|<1>Multiply:</1> il nero resta nero, il bianco lascia invariata l'altra immagine.
+5167|<1>Overlay:</1> le parti scure del livello sotto vengono moltiplicate, quelle chiare passano in screen.
+5168|<1>Screen:</1> l'inverso di Multiply: il nero scompare, la luce resta.
+5169|il nero scompare, la luce resta.
+5170|il bianco scompare, lo scuro resta.
+5171|Split screen a mano
+5172|crop e position su due tracce.
+5173|Giorno #: retime e velocità
+5174|La velocità è uno strumento di racconto: un gesto lento, un rapido passaggio di tempo, un istante congelato. Il giorno # hai reinterpretato una clip da # fps. Oggi usi i controlli di velocità, e vedi quali frame vengono davvero mostrati.
+5175|Velocità costante e freeze
+5176|“Cambia la velocità della clip selezionata della percentuale, del frame rate o della durata che preferisci.”
+5177|“posiziona il playhead sul frame che vuoi come freeze frame e scegli Clip > Freeze Frame, oppure premi Shift-R.”
+5178|“Se vuoi che il cambio di velocità che stai per fare faccia ripple sulla Timeline”
+5179|<1>In parole semplici:</1> Clic destro, Change Clip Speed. Decidi se il resto della timeline deve spostarsi (Ripple Sequence). Una clip più lenta è più lunga: senza ripple vedi meno azione nello stesso spazio.
+5180|Velocità variabile: i retime controls
+5181|“Seleziona una clip e scegli Clip > Retime Controls (Command-R).”
+5182|“l'audio che accompagna gli effetti di velocità variabile verrà silenziato.”
+5183|“cinque segmenti di velocità che partono dal #% e salgono progressivamente a #%, #%, #% e poi #%.”
+5184|<1>In parole semplici:</1> Ctrl R (Command R) mostra una barra sopra la clip. Aggiungi speed point e dai a ogni segmento la sua velocità: normale, lenta sull'azione, di nuovo normale. Una speed ramp rende il cambio graduale. Prepara un nuovo suono, perché l'audio della clip tace.
+5185|Come vengono creati i frame mancanti
+5186|“Nearest: il metodo di elaborazione più leggero per il processore e meno sofisticato; i frame vengono eliminati per il fast motion o duplicati per lo slow motion.”
+5187|“Frame Blend: anche questo leggero per il processore, ma può dare risultati più fluidi”
+5188|“due elementi in movimento che si incrociano in direzioni diverse o movimenti imprevedibili della camera possono causare artefatti indesiderati.”
+5189|<1>In parole semplici:</1> Una clip da # fps a metà velocità ha solo la metà delle immagini necessarie. Retime Process, nell'Inspector, decide che cosa riempie il vuoto: ripetere (Nearest), mescolare i vicini (Frame Blend) o inventare nuovi frame (Optical Flow, il migliore quando il movimento è semplice, forme strane quando non lo è). Una clip da # fps a metà velocità non ha bisogno di inventare niente. L'elenco Studio indica Speed Warp, non Optical Flow.
+5190|Cambiare velocità
+5191|Clic destro, Change Clip Speed
+5192|Velocità variabile
+5193|Clip, Retime Controls, Command (Ctrl) R
+5194|Congelare un frame
+5195|Clip, Freeze Frame, Shift R
+5196|Scegliere il metodo
+5197|Inspector, Retime and Scaling, Retime Process
+5198|Porta una clip da # fps al # per cento e guarda una mano in movimento.
+5199|Cambia il Retime Process e confronta.
+5200|Fai lo stesso con una clip da # fps.
+5201|Fai una ramp su un gesto.
+5202|Congela l'ultimo frame di un'inquadratura.
+5203|Decidi lo slow motion prima di girare e registra a # fps per quello.
+5204|Rallenta un momento, non tutta la scena.
+5205|Rendi lento un gesto della tua storia con una ramp in entrata e in uscita. Esportalo due volte, con Nearest e con Optical Flow, e scrivi quale tieni e perché.
+5206|<1>Finito quando:</1> sai dire, data una clip e una velocità, se i frame vengono ripetuti, saltati o usati tutti una volta.
+5207|Perché # fps al # per cento è più fluido di # fps al # per cento?
+5208|Che cosa succede al suono in un effetto di velocità variabile?
+5209|Quando fallisce Optical Flow?
+5210|Costante
+5211|Change Clip Speed
+5212|Freeze
+5213|Reverse
+5214|Variabile
+5215|Retime Controls
+5216|Ramp
+5217|Frame
+5218|Nearest
+5219|Frame Blend
+5220|Optical Flow
+5221|Schema: metà velocità
+5222|A metà velocità ogni frame sorgente di una clip da # fps riempie due frame della timeline
+5223|Strumento: quali frame vengono mostrati?
+5224|Frame rate della clip
+5225|Velocità (%)
+5226|Frame sorgente mostrato in ognuno dei primi # frame della timeline (Nearest):
+5227|<1>I frame vengono ripetuti:</1> il movimento va a scatti. Un pezzo di sorgente di # s dura # s.
+5228|Command (Ctrl) R
+5229|Ogni frame sorgente una volta: il caso più fluido. Un pezzo di sorgente di # s dura # s.
+5230|I frame vengono saltati, nessuno ripetuto. Un pezzo di sorgente di # s dura # s.
+5231|Retime Controls.
+5232|ripete o elimina frame.
+5233|inventa frame dal movimento.
+5234|Giorno #: keyframe nella Edit page
+5235|Ieri la velocità cambiava lungo la clip. La stessa idea vale per quasi ogni impostazione: fissi un valore in un momento e un altro valore più tardi, e Resolve riempie il percorso in mezzo.
+5236|Due keyframe fanno un movimento
+5237|“La maggior parte dei parametri nell'Inspector della Edit page si può mettere in keyframe, per creare effetti animati”
+5238|“Servono come minimo due keyframe per creare un effetto animato.”
+5239|“Una volta aggiunto almeno un keyframe a un parametro, tutte le altre modifiche che fai ai parametri nell'Inspector”
+5240|<1>In parole semplici:</1> Un keyframe (fotogramma chiave) è un valore fissato a un frame. Clicca il rombo accanto a Zoom all'inizio, sposta il playhead, cambia lo zoom: il secondo keyframe compare da solo. Rombo arancione: sei su un keyframe.
+5241|La forma del movimento
+5242|“I keyframe con ease creano cambiamenti animati che iniziano lentamente e accelerano fino alla piena velocità, oppure rallentano gradualmente fino a fermarsi.”
+5243|“clic destro sul pulsante arancione del keyframe e scegli Ease In, Ease Out o Ease In and Out”
+5244|<1>In parole semplici:</1> Linear si muove a una sola velocità e si ferma di colpo, come una macchina. Una camera o una mano vera partono e si fermano con dolcezza: questo è l'ease. Lo scegli sul keyframe stesso.
+5245|Vederli e modificarli sulla timeline
+5246|“quella clip mostra una coppia di piccoli pulsanti all'estrema destra della sua barra del nome nella Timeline, un pulsante Curve e un pulsante Keyframe.”
+5247|“un motion path compare quando attivi i controlli di trasformazione sullo schermo”
+5248|<1>In parole semplici:</1> Il pulsante Keyframe apre una traccia dove puoi far scorrere i keyframe per cambiare i tempi. Il pulsante Curve mostra il valore come una linea: più la linea è ripida, più il cambiamento è veloce. Una posizione in keyframe disegna il suo percorso sul viewer.
+5249|Mettere un keyframe
+5250|Pulsante a rombo accanto all'impostazione
+5251|Saltare fra keyframe
+5252|Le due frecce accanto al rombo, o i tasti parentesi quadre
+5253|Ammorbidire un movimento
+5254|Clic destro sul rombo arancione, Ease In and Out
+5255|Aprire le curve
+5256|Clip, Show Curve Editor, Shift C
+5257|Anima lo Zoom da # a # lungo un'intera inquadratura.
+5258|Guardalo lineare, poi con ease.
+5259|Anima Position per seguire un volto.
+5260|Apri il curve editor e sposta un keyframe.
+5261|Resetta e rifai con metà del movimento.
+5262|Un movimento che lo spettatore nota di solito è troppo grande o troppo veloce.
+5263|Prima due keyframe; aggiungine un terzo solo se serve.
+5264|Dai a un'inquadratura fissa della tua storia una lenta spinta con ease verso la cosa che conta. Poi anima l'opacità di un titolo o di un overlay in entrata e in uscita.
+5265|<1>Finito quando:</1> il movimento parte e si ferma con dolcezza e sai cambiarne la durata senza rifarlo.
+5266|Perché servono due keyframe?
+5267|Che cosa cambia l'ease?
+5268|Che cosa significa una curva ripida?
+5269|Keyframe
+5270|Rombo dell'Inspector
+5271|Il secondo è automatico
+5272|Forma
+5273|Linear
+5274|Ease In
+5275|Ease Out
+5276|Traccia dei keyframe
+5277|Curve editor
+5278|Motion path
+5279|Schema: due valori nel tempo
+5280|Un valore all'inizio, un valore più tardi, i frame in mezzo
+5281|Keyframe #: Zoom #
+5282|Resolve calcola ogni frame in mezzo
+5283|L'ease decide come parte e come si ferma
+5284|Strumento: lineare o con ease?
+5285|Partenza lenta
+5286|Arrivo lento
+5287|Partenza e arrivo lenti
+5288|Tempo fra i due keyframe (%)
+5289|Curva del valore nel tempo
+5290|Al #% del tempo l'oggetto è al #% del percorso.
+5291|In Resolve imposti Ease In, Ease Out o Ease In and Out su ogni keyframe. Quale serve dipende dal keyframe su cui sei: controlla il risultato nel Curve Editor.
+5292|Keyframe minimi
+5293|due.
+5294|Ease In and Out
+5295|partenza dolce e arrivo dolce.
+5296|Shift C.
+5297|Giorno #: filtri, effetti e adjustment clip
+5298|Pianifica una sequenza da # a # secondi con un motivo per ogni effetto
+5299|Costruiscila su una copia della tua timeline
+5300|Esporta, fai lo screenshot, scrivi i motivi
+5301|Giorno # della settimana #. Ultima famiglia: gli effetti della libreria, e l'adjustment clip che li applica a molte inquadrature insieme. Poi usi ogni strumento della settimana una volta, con un motivo.
+5302|I filtri e il loro ordine
+5303|“Tutti gli effetti che puoi aggiungere al tuo montaggio, compresi filtri, transizioni, titoli e generatori, si trovano nel pannello Effects.”
+5304|“Per riordinare più filtri video applicati a una clip: clicca i pulsanti move up o move down nella barra del titolo di un filtro qualsiasi”
+5305|<1>In parole semplici:</1> Trascina un filtro su una clip, regolalo nella scheda Effects dell'Inspector, spegnilo per confrontare. Due filtri lavorano nell'ordine mostrato, quindi cambiare l'ordine può cambiare l'immagine.
+5306|Una modifica, molte clip
+5307|“qualunque filtro o altro effetto applicato all'Adjustment clip viene applicato anche a tutte le clip sotto di essa.”
+5308|“scegli Edit > Paste Attributes (Option-V)”
+5309|“crea un file media completamente nuovo che sostituisce la clip originale sulla Timeline.”
+5310|<1>In parole semplici:</1> Un adjustment clip sulla traccia in cima modifica tutto quello che sta sotto, e lo togli in una sola mossa. Paste Attributes copia le impostazioni scelte da una clip ad altre. Render in Place trasforma una clip pesante in un nuovo file leggero, e Decompose to Original riporta le impostazioni.
+5311|Che cosa non ha la versione gratuita
+5312|L'elenco delle differenze indica come Studio molti Resolve FX, fra cui Film Grain, Lens Blur, Lens Flare, Motion Blur, Noise Reduction, Sharpen, Soften and Sharpen e Stylize.
+5313|<1>In parole semplici:</1> <2>[STUDIO-ONLY]</2> questi effetti. Spesso li trovi comunque nella libreria: un watermark o un badge Studio te lo dicono. Le alternative gratuite arrivano nelle settimane di colore (palette blur e sharpen, settimana #).
+5314|Applicare un effetto
+5315|Trascinalo dall'Effects Library sulla clip
+5316|Un effetto su molte clip
+5317|Effects, Adjustment Clip, sulla traccia sopra
+5318|Copiare le impostazioni
+5319|Command (Ctrl) C, poi Option (Alt) V
+5320|Fare il render di una clip pesante
+5321|Clic destro, Render in Place
+5322|Aggiungi un filtro, poi spegnilo e riaccendilo.
+5323|Metti un adjustment clip sopra tre inquadrature e rifai un po' l'inquadratura di tutte.
+5324|Incolla le impostazioni Transform di un'inquadratura su un'altra.
+5325|Fai Render in Place di una clip con retime, poi decomponila.
+5326|Rimuovi ogni effetto che non ha uno scopo.
+5327|Scrivi sulla timeline, con un marker, perché c'è un effetto.
+5328|Gli effetti dopo che il montaggio è stabile.
+5329|Consegna: una sequenza da # a # secondi che usa una volta ciascuno: una transizione, un reframing, un composite a due livelli o uno split screen, un cambio di velocità, un movimento con keyframe e un adjustment clip. Consegna l'export, uno screenshot della timeline e una riga di motivazione per effetto. Valuto prima i motivi.
+5330|<1>Finito quando:</1> ognuno dei sei strumenti compare una volta e sai difenderlo.
+5331|Quale effetto toglieresti per primo, e perché?
+5332|Quando un adjustment clip è meglio di Paste Attributes?
+5333|Quali effetti dell'elenco sono Studio?
+5334|Effects Library
+5335|Inspector
+5336|Molte clip
+5337|Adjustment clip
+5338|Paste Attributes
+5339|Prestazioni
+5340|Render in Place
+5341|Resolve FX Studio
+5342|Schema: un adjustment clip
+5343|Una clip sulla traccia superiore modifica le tre sotto
+5344|adjustment clip
+5345|Una transizione con il suo motivo
+5346|Un reframing controllato per i pixel
+5347|Un composite o split screen
+5348|Un cambio di velocità con il metodo scelto
+5349|Un movimento con keyframe ed ease
+5350|Un adjustment clip
+5351|Nessun effetto Studio né watermark
+5352|i suoi effetti si applicano a tutto quello che sta sotto.
+5353|Option (Alt) V
+5354|Paste Attributes.
+5355|Effetti Studio
+5356|per esempio Film Grain e Noise Reduction.

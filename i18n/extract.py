@@ -39,7 +39,7 @@ PLAY='''async()=>{
  }
 }'''
 # the one state that sliders moved one at a time do not reach: a matched clip
-MATCH='''async()=>{const b=document.querySelector('[data-x] [data-c]');if(!b)return;const box=b.closest('[data-x]');b.click();
+MATCH='''async()=>{const box=[...document.querySelectorAll('[data-x]')].find(x=>x.querySelector('[data-c]')&&x.querySelector('[data-s="off"]'));if(!box)return;box.querySelector('[data-c]').click();
  const H=[0.62,0.5,0.4],C=[0.45,0.33,0.24];let best=[9];
  for(let o=-0.3;o<=0.3;o+=0.01)for(let g=0.6;g<=1.6;g+=0.01)for(let t=-0.4;t<=0.4;t+=0.01){const d=Math.max(...C.map((k,j)=>Math.abs(Math.min(1,Math.max(0,(k+o)*g*(j===0?1+t:j===2?1-t:1)))-H[j])));if(d<best[0])best=[d,o,g,t]}
  ['off','gain','temp'].forEach((n,i)=>{const r=box.querySelector('[data-s="'+n+'"]');r.value=best[i+1].toFixed(2);r.dispatchEvent(new Event('input',{bubbles:true}))});await new Promise(r=>setTimeout(r,20))}'''

@@ -1,0 +1,437 @@
+4502|Giorno #: Insert, overwrite, append e place on top
+4503|Tutti i modi di mettere una clip sulla timeline
+4504|(tutti i modi di montare una clip in timeline)
+4505|<1>Prerequisiti:</1> un primo assembly della storia (settimana #) e il tuo elenco di note.
+4506|Un insert fa ripple sulla timeline, un overwrite no.
+4507|Bastano tre punti In e Out: il quarto viene calcolato.
+4508|Auto Select e Lock decidono quali tracce un comando modifica.
+4509|Un project si collega ai file: i file spostati si ricollegano, non si importano di nuovo.
+4510|Cambiare la velocità con Fit to Fill non aggiunge nuove immagini: il file ha i frame che ha.
+4511|UNVERIFIED · domanda: una fonte sui limiti del cambio di velocità per girato # fps a # bit
+4512|Scene cut detection sulla timeline è una funzione Studio: usa la versione della Media page.
+4513|Nascondi a te stesso i pulsanti della toolbar: fai dieci edit usando solo la tastiera, nominandoli a voce alta prima di premere.
+4514|Il giorno # hai imparato tre modi per aggiungere una clip, e da allora li usi. Questa settimana completa il quadro: tutti i modi che Resolve ha per mettere una clip sulla timeline, e che cosa muove ciascuno. Oggi: dove va una clip, e quattro modi per mandarcela.
+4515|Due domande prima di ogni edit: quale traccia, quale frame
+4516|“I controlli di destinazione arancioni, nell'area dell'intestazione della Timeline, ti permettono di specificare su quali tracce video e audio vuoi montare le clip in arrivo quando usi metodi di montaggio diversi dal trascinamento.”
+4517|“Porta il playhead sul frame della Timeline in cui vuoi inserire una clip.”
+4518|<1>In parole semplici:</1> Il controllo arancione a sinistra di una traccia dice <2>quale traccia</2> riceve la clip. Il playhead, o un punto In sulla timeline, dice <3>quale frame</3>. Una clip finita nel posto sbagliato ha quasi sempre una risposta sbagliata a una delle due. Il trascinamento con il mouse è l'eccezione: lì la traccia è quella su cui rilasci.
+4519|Che cosa fa l'insert alle altre tracce
+4520|“Gli edit Overwrite non fanno ripple sulla Timeline.”
+4521|“Un edit insert taglia qualunque media già presente sulla Timeline nella posizione del playhead, e spinge quel media verso destra per fare posto alla clip in arrivo.”
+4522|“le clip di qualsiasi traccia della Timeline che si sovrappongono a sinistra del punto di insert non subiscono il ripple, e restano al loro posto.”
+4523|<1>In parole semplici:</1> Conosci insert e overwrite dal giorno #. La parte nuova è l'ultima frase. Una traccia musicale iniziata prima del tuo punto di montaggio non si muove, mentre le inquadrature dopo il punto sì. Quindi dopo un insert un taglio che cadeva su un beat non ci cade più. Overwrite lascia ogni beat al suo posto, perché non si muove niente.
+4524|Append e Place on Top ignorano apposta qualcosa
+4525|“Append to end mette sempre la clip montata in fondo alla Timeline corrente.”
+4526|“Gli edit Place on top sovrappongono automaticamente le clip sulla prima traccia vuota sopra (per le clip video) o sotto (per quelle audio) rispetto alle altre clip della Timeline che incrociano il playhead o cadono fra i punti In e Out impostati sulla Timeline, indipendentemente dalla traccia indicata dai controlli di destinazione.”
+4527|<1>In parole semplici:</1> Append ignora il playhead: è utile per mettere in fila i take uno dopo l'altro. Place on Top ignora il controllo di destinazione: trova la prima traccia libera sopra, quindi non può mai distruggere quello che sta sotto. È adatto a B-roll, titoli e prove che forse vorrai togliere.
+4528|Shuffle insert: cambia l'ordine, non le clip
+4529|“Un edit Shuffle Insert (a volte chiamato Swap Insert) ti permette di riordinare rapidamente una o più clip selezionate sulla Timeline semplicemente trascinandole a sinistra o a destra con Command-Shift.”
+4530|“Attiva lo snapping.”
+4531|<1>In parole semplici:</1> Tieni premuti i due tasti e trascina una clip oltre la vicina: si scambiano di posto, senza buchi e senza sovrascrivere nulla. È il modo veloce per provare un altro ordine. Con lo snapping spento la clip trascinata può invece finire in mezzo a un'altra e spezzarla. Su Windows Command è di norma Ctrl (nota mia).
+4532|Scegliere la traccia di destinazione
+4533|Clicca il controllo di destinazione arancione, o trascinalo su un'altra traccia
+4534|Aggiungere dopo l'ultima clip
+4535|Edit, Append to End of Timeline, Shift F#
+4536|Aggiungere sulla traccia libera sopra
+4537|Edit, Place on Top, F#
+4538|Scambiare l'ordine delle clip
+4539|Command (Ctrl) Shift e trascina nella Timeline
+4540|Crea una timeline con tre inquadrature e la musica su A#.
+4541|Metti il playhead a metà della seconda inquadratura.
+4542|Fai un Insert, guarda la musica, annulla.
+4543|Fai lo stesso con Overwrite, poi con Place on Top.
+4544|Scambia la prima e la terza inquadratura con Command (Ctrl) Shift e trascinamento.
+4545|Guarda i controlli arancioni prima di premere un tasto di edit.
+4546|Dopo un insert, controlla la musica e gli effetti che non si sono mossi.
+4547|Con la stessa clip sorgente e la stessa posizione del playhead, fai quattro copie di una timeline breve e usa su ognuna un edit diverso: insert, overwrite, append, place on top. Annota ogni volta la durata della timeline.
+4548|<1>Finito quando:</1> prima di premere il tasto sai dire se la timeline si allungherà e che cosa si muoverà.
+4549|Quali due cose decidono dove va una clip?
+4550|Perché un insert può rovinare il sync con la musica?
+4551|Quale dei quattro edit non può sovrascrivere niente?
+4552|Aggiungere clip
+4553|Controllo di destinazione
+4554|Playhead o In
+4555|Muove il resto
+4556|Shuffle
+4557|Non muove niente
+4558|Place on Top
+4559|Fine
+4560|Schema: chi si muove
+4561|Insert spinge le clip a destra, overwrite le copre
+4562|Over
+4563|Strumento: sette edit, una timeline (oggi usa i primi cinque pulsanti)
+4564|Insert (F#)
+4565|Overwrite (F#)
+4566|Append to End (Shift F#)
+4567|Place on Top (F#)
+4568|Replace (F#)
+4569|Fit to Fill (Shift F#)
+4570|Ripple Overwrite (Shift F#)
+4571|V#
+4572|A# musica
+4573|Tre inquadrature di # s, musica su A# dall'inizio. Il playhead è a metà di B, a # s. La nuova clip X è marcata per # s (il file ne ha di più).
+4574|Durata del video: # s.
+4575|Insert sposta le clip…
+4576|<1>Sintomo:</1> dopo un insert, un taglio non cade più sulla musica.
+4577|B viene spezzata, X entra, tutto ciò che sta a destra su V# si sposta di # s. La musica è iniziata prima del punto di montaggio, quindi resta: ora l'immagine dura # s, la musica #.
+4578|X #%
+4579|I # s marcati di X vengono allungati per riempire i # s di B: velocità # per cento. Quattro punti, e la velocità cambia.
+4580|Senza In né Out sulla timeline, Replace prende la durata della clip sotto il playhead: B se ne va, arrivano # s di X, i frame sotto i due playhead, sorgente e timeline, si incontrano.
+4581|X copre # s di B. Non si muove niente, il totale resta # s.
+4582|V# non è toccata: X sta sulla traccia sopra, quindi vedi X per # s e puoi toglierla quando vuoi.
+4583|X va dopo l'ultima clip, ovunque sia il playhead.
+4584|B se ne va del tutto e i # s di X prendono il suo posto. C si sposta a sinistra: il totale diventa # s.
+4585|a destra del punto di montaggio; una traccia che si sovrappone a sinistra resta.
+4586|Place on Top va…
+4587|sulla prima traccia vuota sopra, qualunque cosa dica il controllo di destinazione.
+4588|Shuffle insert
+4589|Command (Ctrl) Shift e trascina: le clip si scambiano di posto.
+4590|La musica era iniziata prima del punto di montaggio e non ha fatto ripple.
+4591|Usa Overwrite, oppure sposta la musica e ricontrolla i tagli.
+4592|<1>Sintomo:</1> la nuova clip è finita sulla traccia sbagliata.
+4593|Il controllo di destinazione era su un'altra traccia.
+4594|Imposta il controllo arancione prima dell'edit.
+4595|<1>Sintomo:</1> un ripple delete ha tolto un pezzo di musica.
+4596|La traccia musicale aveva Auto Select acceso.
+4597|Annulla, spegni Auto Select o blocca la traccia.
+4598|<1>Sintomo:</1> compare un numero rosso su una clip.
+4599|Immagine e suono di quella clip sono fuori sync.
+4600|Clic destro sul numero: Slip into place o Move into place.
+4601|<1>Sintomo:</1> le clip mostrano Media Offline.
+4602|I file sono stati spostati o rinominati dopo l'importazione.
+4603|Relink Selected Clips, scegliendo la nuova cartella.
+4604|Giorno #: Replace, fit to fill, montaggio a tre e quattro punti
+4605|Ieri hai messo clip al playhead. Oggi decidi anche le due estremità: con tre punti Resolve calcola il quarto. Poi due edit che fanno combaciare due momenti o riempiono un buco.
+4606|Bastano tre punti
+4607|“L'idea è che basta impostare una combinazione qualsiasi di tre punti In e Out fra clip sorgente e Timeline per montare una clip nel programma in un momento preciso, e DaVinci Resolve ricava da solo il quarto punto necessario per eseguire l'edit.”
+4608|“Se sulla Timeline non ci sono punti In o Out: il playhead farà da punto In della Timeline.”
+4609|<1>In parole semplici:</1> Esempio a # fotogrammi al secondo. Sulla timeline marchi In e Out intorno a un buco di # s. Nella sorgente marchi solo l'In, dove inizia l'azione. Sono tre punti: Resolve prende esattamente # s dal tuo In. Non conti mai tu la durata.
+4610|Contare dalla fine: backtiming
+4611|“Se imposti un punto Out sulla Timeline ma nessun punto In: la clip sorgente in arrivo viene montata a ritroso, così il punto Out della sorgente si allinea al punto Out della Timeline.”
+4612|<1>In parole semplici:</1> Usalo quando il momento importante è alla fine: una porta che deve chiudersi esattamente dove comincia la battuta successiva. Marca il frame della chiusura come Out nella sorgente e l'inizio della battuta come Out sulla timeline. La clip viene stesa all'indietro da lì.
+4613|Replace: due frame che devono incontrarsi
+4614|“Gli edit Replace sono un tipo particolare di montaggio a tre punti che allinea il frame sotto il playhead del Source Viewer con il frame sotto il playhead della Timeline quando l'edit viene eseguito.”
+4615|“Gli edit Replace non fanno ripple sulla Timeline.”
+4616|<1>In parole semplici:</1> Qui non servono In né Out. Metti il playhead della timeline sul momento (la tazza tocca il tavolo), il playhead della sorgente sullo stesso momento di un altro take, premi F#. Il nuovo take arriva con la durata del vecchio e l'azione resta in sync.
+4617|Quattro punti: Fit to Fill e Ripple Overwrite
+4618|“a meno che tu non faccia un edit Fit to Fill o ripple overwrite, che si possono entrambi fare come edit a quattro punti.”
+4619|“Impostando punti In e Out nella clip sorgente in arrivo, e un'altra coppia di punti In e Out sulla Timeline, puoi allungare o comprimere la durata dell'intervallo di sorgente indicato per coprire l'intero intervallo indicato sulla Timeline.”
+4620|<1>In parole semplici:</1> Con quattro punti le due durate non coincidono. <2>Fit to Fill</2> tiene la timeline e cambia la velocità: velocità = durata sorgente ÷ durata del buco, quindi # s in un buco di # s vanno al # per cento. <3>Ripple Overwrite</3> tiene la velocità e cambia la durata della timeline. Lo stesso capitolo definisce anche Fit to Fill l'unico edit che usa tutti e quattro i punti, cosa che il suo stesso testo su Ripple Overwrite smentisce: la frase citata sopra è quella completa.
+4621|Sostituire ai playhead
+4622|Edit, Replace, F#
+4623|Riempire un intervallo cambiando velocità
+4624|Edit, Fit to Fill, Shift F#
+4625|Sostituire e chiudere o aprire lo spazio
+4626|Edit, Ripple Overwrite, Shift F#
+4627|Cancellare In e Out della timeline
+4628|Option (Alt) X
+4629|Marca un buco di # s sulla timeline, poi solo un In nella sorgente, e fai overwrite.
+4630|Ripeti con solo un Out sulla timeline e guarda dove inizia la clip.
+4631|Allinea un'azione con Replace.
+4632|Marca # s di sorgente su un buco di # s e usa Fit to Fill.
+4633|Leggi l'indicatore di velocità sulla clip.
+4634|Premi Option (Alt) X prima di un nuovo edit: un vecchio In o Out sulla timeline cambia il risultato.
+4635|Dopo Fit to Fill, guarda il movimento: i frame ripetuti si vedono su camminate e mani.
+4636|Fai un edit di ogni tipo: tre punti dall'inizio, tre punti con backtiming, Replace, Fit to Fill, Ripple Overwrite. Scrivi per ognuno una riga su quando lo useresti.
+4637|<1>Finito quando:</1> per ogni edit sai dire quali punti hai impostato e quale ha calcolato Resolve.
+4638|Qual è il quarto punto?
+4639|Quando si usa il backtiming?
+4640|Che cosa cambia Fit to Fill che Ripple Overwrite non cambia?
+4641|Punti
+4642|Tre
+4643|Due in sorgente, uno in timeline
+4644|O il contrario
+4645|Il quarto è calcolato
+4646|Dall'In
+4647|A ritroso dall'Out
+4648|Playhead
+4649|Replace
+4650|Quattro
+4651|Fit to Fill: velocità
+4652|Ripple Overwrite: durata
+4653|Schema: backtiming
+4654|L'Out della sorgente è allineato all'Out della timeline e la clip si estende verso sinistra
+4655|Battuta
+4656|battuta seguente
+4657|Porta
+4658|la porta si chiude →
+4659|Strumento: sette edit, una timeline (oggi usa gli ultimi tre pulsanti)
+4660|Montaggio a tre punti
+4661|imposta tre qualsiasi dei quattro punti.
+4662|i frame sotto i due playhead si incontrano.
+4663|Velocità di Fit to Fill
+4664|durata sorgente divisa per durata del buco.
+4665|Giorno #: controlli di traccia: destinazione, lock, linked selection, snapping
+4666|Ogni edit degli ultimi due giorni dipendeva dalle impostazioni delle tracce. Oggi le prendi in mano, così un comando tocca quello che vuoi e nient'altro.
+4667|Creare, nominare e rimuovere tracce
+4668|“Per aggiungere una traccia alla Timeline: clic destro sull'intestazione di una traccia e scegli Add Track.”
+4669|“Se sulla traccia che rimuovi ci sono clip, vengono cancellate dalla Timeline.”
+4670|<1>In parole semplici:</1> Dai a ogni traccia un solo compito e scrivilo nel nome: V# storia, V# B-roll, A# voce, A# effetti, A# musica. Una nuova traccia video compare sopra quella cliccata, una nuova traccia audio sotto. Il pannello Index ha una scheda Tracks con gli stessi controlli in un unico elenco.
+4671|Auto Select: quali tracce guarda un comando
+4672|“ti permettono di specificare quali tracce saranno interessate o considerate quando esegui un'operazione su più clip sovrapposte su più tracce della Timeline.”
+4673|“le selezioni manuali che fai evidenziando clip precise sulla Timeline hanno sempre la precedenza su qualunque impostazione del controllo Auto Select di una traccia.”
+4674|“I buchi non vengono rimossi se una o più clip audio continue li attraversano.”
+4675|<1>In parole semplici:</1> Auto Select conta quando hai marcato un intervallo e non hai cliccato nessuna clip: delete, copia, Mark Clip, il ripple di un insert ed Edit, Delete Gaps gli obbediscono tutti. Una traccia con Auto Select spento viene lasciata stare, e quindi non si muove con le altre. Delete Gaps ha anche una sua protezione: lascia un buco sotto un suono continuo.
+4676|Lock e Position Lock
+4677|“Le clip sulle tracce bloccate non possono essere spostate, cancellate, tagliate o toccate in altro modo dalle operazioni di montaggio.”
+4678|“attivare il position lock impedisce di spostare le clip a sinistra o a destra, e impedisce tutte le operazioni di ripple.”
+4679|<1>In parole semplici:</1> Lock protegge del tutto una traccia finita. Position Lock è più fine: le clip non possono scorrere, ma puoi ancora fare slip, roll, replace e cambiarne le impostazioni. È fatto per la fine del lavoro, quando spostare di un frame romperebbe il sync di tutto quello che è già mixato.
+4680|Linked selection, e come riparare un sync rotto
+4681|“vedrai indicatori rossi di “fuori sync” a sinistra della barra del nome di ogni clip”
+4682|“Slip into place: fa scorrere il contenuto della clip selezionata, senza spostare la clip, così che torni in sync con gli altri elementi collegati a quella clip.”
+4683|“clic destro e scegli Link dal menu contestuale (oppure premi Option-Command-L)”
+4684|<1>In parole semplici:</1> Dal giorno # spegni Linked Selection per fare J cut e L cut (pulsante, o Shift Command L). Se per errore immagine e suono di una clip finiscono sfalsati, un numero rosso mostra di quanti frame: clic destro sul numero e scegli Slip into place o Move into place. Link, nel menu della clip, rompe o crea la coppia in modo definitivo.
+4685|Lift: cancellare lasciando un buco
+4686|Delete o Backspace
+4687|Forward Delete (il giorno # dava Shift Backspace, dalla Beginner's Guide)
+4688|Chiudere tutti i buchi
+4689|Edit, Delete Gaps
+4690|Isolare un solo Auto Select
+4691|Option (Alt) clic sul suo pulsante
+4692|Spegnere una clip senza rimuoverla
+4693|Selezionala, D
+4694|Scollegare o collegare immagine e suono
+4695|Clic destro, Link, oppure Option (Alt) Command (Ctrl) L
+4696|Dai un nome alle tracce.
+4697|Marca un intervallo e cancellalo con tutti gli Auto Select accesi, annulla.
+4698|Ripeti con l'Auto Select della musica spento.
+4699|Blocca la musica e ripeti.
+4700|Trascina solo il suono di una clip, leggi il numero rosso, riparalo.
+4701|Prima di un ripple su una timeline lunga, chiediti quali tracce devono muoversi insieme.
+4702|Blocca la musica quando l'immagine la segue.
+4703|Gioca con lo strumento qui sotto finché sai prevedere ogni risultato, poi fai lo stesso su una vera copia del tuo assembly.
+4704|<1>Finito quando:</1> sai togliere un'inquadratura dal mezzo della storia con voce, titolo e musica che si comportano come hai deciso.
+4705|Che cosa decide Auto Select?
+4706|Lock o Position Lock alla fine del montaggio, e perché?
+4707|Che cosa cambia Slip into place?
+4708|Controlli di traccia
+4709|Destinazione
+4710|Dove vanno le nuove clip
+4711|Auto Select
+4712|Che cosa vedono i comandi
+4713|Lock
+4714|Non cambia niente
+4715|Position: nulla scorre
+4716|Link
+4717|Selezione
+4718|Numero rosso di sfasamento
+4719|Schema: tre interruttori, tre domande
+4720|Destinazione, Auto Select, Lock
+4721|Destinazione: dove atterra una nuova clip?
+4722|Auto Select: quali tracce tocca un comando?
+4723|Lock: quali tracce non devono cambiare?
+4724|Strumento: ripple delete e le tracce
+4725|V# titolo
+4726|titolo
+4727|A# voce
+4728|a
+4729|b
+4730|c
+4731|Ripple delete dell'intervallo
+4732|Intervallo marcato: secondi da # a #, l'inquadratura B. Scegli che cosa fa ogni traccia, poi cancella.
+4733|Auto Select spento
+4734|Annulla
+4735|V# era protetta, quindi l'inquadratura B è ancora lì.
+4736|<1>Sync perso:</1> l'immagine ha chiuso il buco, la voce no.
+4737|la traccia è ignorata e non fa ripple.
+4738|Position Lock
+4739|niente scorrimento e niente ripple, i trim dentro la clip funzionano ancora.
+4740|Numero rosso su una clip
+4741|immagine e suono sono fuori sync di quel valore.
+4742|Giorno #: marker, match frame e l'Edit Index
+4743|Le tue timeline si allungano. Oggi si tratta di trovare le cose: un momento, l'originale di un'inquadratura, ogni clip con un problema.
+4744|Marker con una durata
+4745|“Puoi anche creare marker con durata per tenere traccia di qualunque zona di una clip o di una timeline che hai definito con punti In e Out.”
+4746|“In questo modo puoi annotare più zone all'interno di una sola clip per usarle in futuro.”
+4747|<1>In parole semplici:</1> Hai incontrato i marker il giorno # come un punto. Un marker può anche coprire un tratto: marca In e Out nella sorgente, clic destro sulla jog bar, Convert In and Out to Duration Marker. Un take lungo può così contenere più parti con un nome, e la ricerca del Media Pool le trova per nome o nota.
+4748|L'elenco dei marker, e i capitoli
+4749|“Il Marker Index si trova cliccando sul pannello Index e selezionando la scheda Markers.”
+4750|“I punti capitolo in DaVinci Resolve si impostano con i marker di timeline.”
+4751|“A tutti i marker di capitolo va assegnato lo stesso colore.”
+4752|<1>In parole semplici:</1> Guarda il tuo montaggio e premi M a ogni problema, senza fermarti. Poi apri l'elenco: è il tuo piano di lavoro, e un doppio clic ti porta a ogni punto. Gli stessi marker possono diventare capitoli in un export QuickTime o MP#: un colore per i capitoli, altri colori per le tue note.
+4753|Match Frame: dal taglio al file
+4754|“usa il comando Match Frame per caricare automaticamente nel Source Viewer il media originale di quella clip, impostando punti In e Out sorgente che corrispondono a quelli della clip sulla Timeline”
+4755|“Premi il tasto F, o clicca il pulsante Match Frame in basso a destra nel Timeline Viewer”
+4756|<1>In parole semplici:</1> Playhead su un'inquadratura, premi F: l'intero originale compare nel Source Viewer sullo stesso frame. Ora puoi cercare una versione più lunga, prendere il suono che avevi lasciato fuori o vedere che cos'altro c'è in quel take. F nel Source Viewer fa l'inverso e trova il frame nella timeline.
+4757|L'Edit Index
+4758|“Clicca un evento qualsiasi nell'Edit Index per portare il playhead su quella clip della Timeline.”
+4759|“Clicca il menu Option dell'Edit Index e scegli Show Offline Clips Only.”
+4760|<1>In parole semplici:</1> È la timeline scritta come tabella, una riga per clip. Puoi cercarci dentro, filtrarla per marker o flag, o per le clip il cui file manca. Per fare il salto opposto, da un'inquadratura al suo posto nelle bin, clic destro e scegli Find in Media Pool.
+4761|Aggiungere un marker
+4762|M (due volte per scrivere subito un nome)
+4763|Marker successivo o precedente
+4764|Shift freccia giù o Shift freccia su
+4765|Aprire l'originale di un'inquadratura
+4766|F (Match Frame)
+4767|Trovare un'inquadratura nelle bin
+4768|Clic destro, Find in Media Pool
+4769|Vedere solo i file mancanti
+4770|Menu opzioni dell'Edit Index, Show Offline Clips Only
+4771|Riproduci il tuo assembly e aggiungi un marker a ogni problema.
+4772|Apri il Marker Index e risolvili in ordine.
+4773|Premi F su un'inquadratura e guarda il resto del take.
+4774|Crea due duration marker su un take lungo.
+4775|Apri l'Edit Index e cerca una clip per nome.
+4776|Scegli un significato per ogni colore e mantienilo, per esempio rosso per i problemi.
+4777|Cancella un marker quando il problema è risolto.
+4778|Guarda l'assembly della settimana # una volta senza fermarti, segnando almeno cinque problemi. Esporta uno screenshot del Marker Index: è la tua lista per il giorno #.
+4779|<1>Finito quando:</1> ogni marker ha un nome e sai saltare a ognuno dall'elenco.
+4780|Che cosa sa fare un duration marker che un punto non fa?
+4781|Che cosa ti dà F che la clip in timeline non ti dà?
+4782|Come si elencano solo le clip offline?
+4783|Trovare
+4784|Punto
+4785|Index
+4786|Capitoli
+4787|Match Frame
+4788|Dalla timeline alla sorgente
+4789|Dalla sorgente alla timeline
+4790|Edit Index
+4791|Saltare
+4792|Filtrare
+4793|Offline
+4794|Media Pool
+4795|Find in Media Pool
+4796|Schema: un passaggio con i marker
+4797|Guarda, marca, elenca, correggi
+4798|Guarda senza fermarti
+4799|Premi M a ogni problema
+4800|Apri il Marker Index
+4801|Correggi uno alla volta, cancella il marker
+4802|Strumento: quale comando lo trova?
+4803|Scegli lo strumento giusto.
+4804|<1># / #:</1> Vuoi sentire il secondo prima che inizi l'inquadratura, dal file originale.
+4805|Marker Index
+4806|F
+4807|<1># / #:</1> Vuoi l'elenco delle note che hai scritto guardando.
+4808|<1>No, è «Match Frame».</1> F carica l'originale sullo stesso frame.
+4809|<1># / #:</1> Vuoi tutte le clip il cui file manca.
+4810|<1>No, è «Marker Index».</1> I tuoi marker sono elencati lì.
+4811|<1># / #:</1> Vuoi sapere in quale bin sta un'inquadratura.
+4812|<1>Giusto.</1> Show Offline Clips Only.
+4813|<1>No, è «Find in Media Pool».</1> Evidenzia la clip nel Media Pool.
+4814|<1>No, è «Edit Index».</1> Show Offline Clips Only.
+4815|<1>Giusto.</1> F carica l'originale sullo stesso frame.
+4816|<1>Giusto.</1> I tuoi marker sono elencati lì.
+4817|<1>Giusto.</1> Evidenzia la clip nel Media Pool.
+4818|Match Frame.
+4819|Capitoli dai marker
+4820|stesso colore, solo QuickTime o MP#.
+4821|la timeline come elenco in cui cercare.
+4822|Giorno #: relink, clip attributes e scene detection
+4823|Prima o poi compare un “Media Offline” rosso, o un file si comporta in modo strano. Oggi impari le tre riparazioni che non toccano i tuoi file, e come dividere un unico file che contiene molte inquadrature.
+4824|Perché i media vanno offline
+4825|“DaVinci Resolve tiene traccia del rapporto fra le clip del tuo project e i rispettivi file sorgente su disco.”
+4826|“un'icona Relink Media nel Media Pool delle pagine Cut ed Edit si illumina di arancione.”
+4827|<1>In parole semplici:</1> Il giorno # hai imparato che un project si collega ai file. Se rinomini una cartella, sposti i file o stacchi un disco, il collegamento punta nel vuoto. Il tuo montaggio è intatto: è sbagliato solo l'indirizzo.
+4828|Indica a Resolve il nuovo indirizzo
+4829|“usando nome del file e timecode come criteri principali per stabilire la corrispondenza fra ogni clip e il relativo file media su disco.”
+4830|“per ricollegare rapidamente le clip selezionate nel Media Pool al nuovo percorso dei media su disco, usando come guida i percorsi originali.”
+4831|<1>In parole semplici:</1> <2>Relink Selected Clips</2>: scegli una cartella e Resolve cerca lì dentro per nome e timecode, anche nelle sottocartelle dopo avertelo chiesto. <3>Change Source Folder</3>: più veloce quando la struttura delle cartelle è la stessa ed è cambiata solo la posizione. L'icona Relink Media apre l'elenco dei file mancanti.
+4832|Clip attributes: quando il file viene letto nel modo sbagliato
+4833|“puoi cambiare quello che DaVinci Resolve considera il frame rate della clip sorgente”
+4834|“Cambiare il Video Frame Rate di una clip ne cambia la durata e la velocità di riproduzione relativa in DaVinci Resolve.”
+4835|<1>In parole semplici:</1> È anche uno strumento creativo. Una clip registrata a # fotogrammi al secondo va a velocità normale nel tuo project a # fps. Dichiarala a # in Clip Attributes e tutti i # frame di ogni secondo vengono mostrati in # secondi: slow motion fluido. L'audio della clip non viene toccato, quindi non corrisponde più.
+4836|Dividere un unico file in inquadrature
+4837|“usa la finestra Scene Detect di DaVinci Resolve per trovare automaticamente i punti di taglio e dividerlo in clip singole”
+4838|“Non aggiungere prima al Media Pool la clip su cui vuoi usare lo scene detection.”
+4839|“Scene Cut Detection on the Timeline (solo versione Studio)”
+4840|<1>In parole semplici:</1> <2>[STUDIO-ONLY]</2> il comando sulla timeline. La via gratuita è quella più vecchia nella Media page: clic destro sul file nel Media Storage, Scene Cut Detection, Auto Scene Detect, controlla l'elenco dei tagli, mandalo al Media Pool. Utile per un tuo vecchio export di cui hai perso il project.
+4841|Ricollegare le clip mancanti
+4842|Clic destro nel Media Pool, Relink Selected Clips
+4843|Nuova posizione, stessa struttura
+4844|Clic destro, Change Source Folder
+4845|Reinterpretare una clip
+4846|Clic destro, Clip Attributes
+4847|Dividere un file in inquadrature (gratis)
+4848|Media page, clic destro nel Media Storage, Scene Cut Detection
+4849|Copia altrove la cartella di prova del tuo project e rinomina quella vecchia.
+4850|Apri il project e leggi l'avviso di offline.
+4851|Ricollega con Relink Selected Clips.
+4852|Rimetti a posto la cartella e usa Change Source Folder.
+4853|Interpreta una clip da # fps come # e riproducila.
+4854|Non rinominare né spostare i media dopo l'importazione. Se devi, sposta l'intera cartella.
+4855|Non correggere mai una clip offline importando il file una seconda volta: fai il relink, così trim e grade restano.
+4856|Se la tua camera registra # fps nel formato che hai scelto: controlla nel suo menu e nella guida prima di pianificare uno slow motion.
+4857|Rompi apposta il collegamento di un project di prova e riparalo in entrambi i modi. Poi esporta un breve montaggio come un unico file e dividilo di nuovo con lo scene detection.
+4858|<1>Finito quando:</1> sai riportare online ogni clip senza perdere un taglio.
+4859|Che cosa si perde quando un file va offline?
+4860|Relink o Change Source Folder: qual è la differenza?
+4861|Perché una clip da # fps dichiarata a # va in slow motion?
+4862|Riparazioni
+4863|Relink
+4864|Change Source Folder
+4865|Lettura sbagliata
+4866|Clip Attributes
+4867|Un solo file
+4868|Scene Detect
+4869|Media page
+4870|Schema: collegamento e file
+4871|Il project conserva un indirizzo, il file resta sul disco
+4872|Project: tagli, grade, indirizzi
+4873|File spostato: indirizzo sbagliato
+4874|Relink: nuovo indirizzo
+4875|Stessi tagli, stessi grade
+4876|Strumento: quale riparazione?
+4877|Scegli la riparazione.
+4878|<1># / #:</1> Hai spostato l'intera cartella del project su un altro disco, struttura invariata.
+4879|Relink Selected Clips
+4880|<1># / #:</1> Ora i file sono sparsi in diverse sottocartelle di una directory.
+4881|<1>Giusto.</1> Stessa struttura, posto nuovo.
+4882|<1># / #:</1> Una clip ha il frame rate sbagliato.
+4883|<1>No, è «Relink Selected Clips».</1> Cerca per nome e timecode.
+4884|<1># / #:</1> Hai solo un video esportato con venti inquadrature dentro.
+4885|<1>Giusto.</1> Reinterpretala, il file non viene toccato.
+4886|<1>No, è «Scene Detect».</1> Trova i tagli e dividilo.
+4887|<1>No, è «Change Source Folder».</1> Stessa struttura, posto nuovo.
+4888|<1>No, è «Clip Attributes».</1> Reinterpretala, il file non viene toccato.
+4889|<1>Giusto.</1> Cerca per nome e timecode.
+4890|<1>Giusto.</1> Trova i tagli e dividilo.
+4891|l'indirizzo è sbagliato, il montaggio è al sicuro.
+4892|cambia il modo in cui Resolve legge un file.
+4893|Scene detection sulla timeline
+4894|solo Studio; la versione della Media page è gratuita.
+4895|Giorno #: rimontare una scena usando ogni tipo di edit
+4896|Leggi l'elenco dei marker e pianifica un edit per ogni problema
+4897|Rimonta la scena su assembly_v#
+4898|Controlla tracce e sync, esporta, scrivi l'elenco
+4899|Giorno # della settimana #. Hai l'elenco dei marker del giorno #. Oggi rimonti una scena e usi ogni edit della settimana dove è quello giusto.
+4900|Scegli l'edit partendo dal risultato che vuoi
+4901|“Il montaggio a tre punti è un metodo standard condiviso con molte altre applicazioni di post-produzione”
+4902|<1>In parole semplici:</1> Chiediti in quest'ordine. La durata della timeline deve restare? Overwrite, Replace, Fit to Fill. Può cambiare? Insert, Ripple Overwrite, Append. Quello che sta sotto deve sopravvivere? Place on Top. È sbagliato solo l'ordine? Shuffle. La stessa logica vale negli altri programmi di montaggio.
+4903|Duplica la timeline dell'assembly e chiamala assembly_v#.
+4904|Proteggi la musica: bloccala o spegni il suo Auto Select.
+4905|Risolvi ogni marker con un edit e scrivi quale.
+4906|Chiudi i buchi, poi controlla che non ci siano numeri rossi di sync.
+4907|Guarda dall'inizio alla fine.
+4908|Un problema, un edit, poi cancella il marker.
+4909|Se due edit lo risolvono, prendi quello che muove meno.
+4910|Consegna: l'export di assembly_v#, uno screenshot della timeline con le tracce nominate e un elenco con almeno sei edit: marker, edit usato, perché. Valuto la scelta dell'edit, il sync e le tracce.
+4911|<1>Finito quando:</1> non resta nessun marker, nessun buco accidentale, nessun numero rosso di sync.
+4912|Quale edit hai usato di più, e perché?
+4913|Dove hai dovuto proteggere una traccia?
+4914|Quale problema nessun edit poteva risolvere?
+4915|Scegliere un edit
+4916|La durata resta
+4917|Fit to Fill
+4918|La durata cambia
+4919|Tenere sotto
+4920|Schema: percorso di decisione
+4921|Chiediti della durata, poi di quello che sta sotto, poi dell'ordine
+4922|La durata deve restare?
+4923|L'inquadratura sotto deve sopravvivere?
+4924|È sbagliato solo l'ordine?
+4925|Scegli l'edit
+4926|Tracce nominate
+4927|Usati almeno sei edit diversi
+4928|Nessun buco accidentale
+4929|Nessun numero rosso di sync
+4930|Musica protetta e ininterrotta
+4931|Marker risolti e cancellati
+4932|Esportato e guardato una volta
+4933|La durata deve restare
+4934|overwrite, replace o fit to fill.
+4935|Tenere ciò che sta sotto
+4936|Place on Top.
+4937|Solo l'ordine è sbagliato
+4938|shuffle insert.
