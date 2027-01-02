@@ -9,7 +9,7 @@ const model=s=>'<p class="mute">Simplified model: '+s+'</p>';
 const DIAG=[
 [1,'The picture jumps at the cut.','Two shots of the same subject from almost the same angle.','Change the angle by 30° or more, or cut to a different subject.','V:pur'],
 [1,'Movement stutters in the timeline.','Clip frame rate and timeline frame rate do not match.','Decide the timeline frame rate before importing media.','V:fio'],
-[1,'“Media Offline” appears.','The project only links to files, and the files were moved or renamed.','Keep files where you imported them from. The relink command is not verified yet.','V:bm'],
+[1,'“Media Offline” appears.','The project only links to files, and the files were moved or renamed.','Keep files where you imported them from. If they were moved, use Relink Selected Clips and choose the new folder (day 65).','V:rm18r'],
 [1,'The voice is hard to hear.','Dialogue level too low.','Aim for dialogue around -12 dB on the meter.','V:bm'],
 [1,'A white wall is flat white and stays flat when darkened.','Clipped at capture: the file holds no detail there.','Expose again on set. Grading cannot bring it back.','V:bm'],
 [2,'A sound feels detached from the action.','The sound does not match what the viewer sees.','Replace or add a sound that fits the movement, then compare.','U'],

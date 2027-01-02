@@ -34,7 +34,7 @@ Il vecchio piano lasciava fuori parti dell’app: tutti i tipi di montaggio sull
 
 ## Da fare
 
-1. Controllo di tutto il corso e dei PDF (richiesto il 31/12): buchi di nozioni, contraddizioni, rimandi. **In corso.**
+1. Controllo di tutto il corso e dei PDF (richiesto il 31/12): **fatto il 02/01**. PDF del mese 1 rigenerati (cambiati: settimane 2, 3, 4 e scheda di riferimento).
 2. PDF dei mesi 2 e 3: solo quando li chiedi.
 3. Mesi 4–8: quando li chiedi.
 
@@ -43,8 +43,7 @@ Il vecchio piano lasciava fuori parti dell’app: tutti i tipi di montaggio sull
 | Dove | Cosa |
 |---|---|
 | Cut page | Il manuale dice che alcuni pulsanti hanno scorciatoie ma nei passi letti ne nomina solo una (F10, Overwrite). L’elenco completo resta non verificato. |
-| PDF mese 1 | Rigenerare: contengono il vecchio piano dei mesi successivi e il rimando alla “settimana 12” per la gestione colore (ora 15). |
-| Editor’s Guide | L’indice non è scaricabile: per il montaggio valgono i suoi argomenti dichiarati e i capitoli R33–R54. Riprovare. |
+| Editor’s Guide | L’indice non è scaricabile: per il montaggio valgono i suoi argomenti dichiarati e i capitoli R33–R54. Riprovato il 02/01: il sito dei documenti non risponde; gli argomenti E1–E8 corrispondono alla descrizione ufficiale del libro. |
 
 ## Come si ricostruisce il materiale di lavoro
 

@@ -34,6 +34,7 @@ Object.assign(IT,{"1kkx9d":"La riduzione del rumore video non c’è nella versi
 "1trkmst":"“scegli un volume abbastanza grande da contenere tutti i media del progetto…”",
 "v697a3":"Menu delle opzioni di Render Settings, Save as New Preset",
 "h77538":"Render Settings, Video, Restrict to (Automatic oppure un massimo in Kb/s)",
+"7pfkrv":"Lascia i file dove erano quando li hai importati. Se sono stati spostati, usa Relink Selected Clips e scegli la nuova cartella (giorno #).",
 "5wd17m":"Cambiare come un'immagine appare e si muove nella Edit page",
 "1tuhejp":"Pianificare il cortometraggio per intero",
 "141raf0":"Giorno #: sette edit, una timeline (oggi usa i primi cinque pulsanti)",

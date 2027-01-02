@@ -29,3 +29,4 @@
 5984|“scegli un volume abbastanza grande da contenere tutti i media del progetto…”
 5985|Menu delle opzioni di Render Settings, Save as New Preset
 5986|Render Settings, Video, Restrict to (Automatic oppure un massimo in Kb/s)
+5987|Lascia i file dove erano quando li hai importati. Se sono stati spostati, usa Relink Selected Clips e scegli la nuova cartella (giorno #).
