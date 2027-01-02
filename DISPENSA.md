@@ -673,7 +673,7 @@ You finished your first 30 second film. This week you make a second one with les
 
 > “DaVinci Resolve is completely non-destructive; it simply links to the unaltered files” (Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17)
 
-In plain words: A project is a list of instructions: which file, from which frame to which frame, with which color and volume. The video itself stays in its folder. That gives two consequences. First, you can cut and recolor as much as you like and the camera file is never damaged. Second, if you move or rename a file after importing it, the instruction points at nothing. So you choose the final folder first and import afterwards.
+In plain words: A project is a list of instructions: which file, from which frame to which frame, with which color and volume. The video itself stays in its folder. That gives two consequences. First, you can cut and recolor as much as you like and the camera file is never damaged. Second, if you move or rename a file after importing it, the instruction points at nothing. So you choose the final folder first and import afterwards. Day 65 shows how to point Resolve at a moved file (relink).
 
 **The first window**
 
@@ -730,10 +730,6 @@ Not verified: craft habits
 - Use manual focus with focus magnification, and check focus at full size.
 - Clean the subject: at this distance dust and fingerprints are large.
 
-Looked for, not verified
-
-- The exact steps to relink media that went offline: I have no passage I read, so they are not taught yet.
-
 #### 3. Practice
 
 Shoot 8 close-ups of one theme (coffee beans, a pour, steam, hands, a texture). For each, start with the object moving or changing, and record 5 seconds before and after. Then import and put every clip in a bin.
@@ -777,7 +773,9 @@ Your clips are organised. Today you learn to choose moments with one hand on the
 
 > Summary: Holding K while pressing J plays backward at half speed. (Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17)
 
-In plain words: J, K and L are next to each other under your right hand. You watch, stop and go back without touching the mouse, so your eyes stay on the picture. Slow playback helps you find the exact frame where a drop lands.
+> “Increases forward play speed each time you press L,” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 35, Preparing Clips for Editing and Viewer Playback (mirrored copy))
+
+In plain words: J, K and L are next to each other under your right hand. You watch, stop and go back without touching the mouse, so your eyes stay on the picture. Slow playback helps you find the exact frame where a drop lands. Press L again, or J again, to go faster in that direction.
 
 **Mark while you watch**
 
@@ -810,6 +808,7 @@ In plain words: Snapping is a magnet: the playhead sticks to cut points, so you 
 | To do this | Command or effect | Source |
 | --- | --- | --- |
 | Play, stop, reverse | L forward, K stop, J backward | Manufacturer |
+| Play faster | Press L or J repeatedly | Manufacturer, v18 |
 | Mark In / Out | I / O | Manufacturer |
 | Insert | F9 | Manufacturer |
 | Overwrite | F10 | Manufacturer |
@@ -829,10 +828,6 @@ Not verified: craft habits
 - Keep left hand on I and O, right hand on J K L.
 - Do a first pass for order only, and trim later. Two short passes beat one slow one.
 
-Looked for, not verified
-
-- Pressing L or J several times to go faster: not in a passage I read.
-
 #### 3. Practice
 
 Make timeline w02_v01 from your 8 close-ups using only I, O and the add commands. Time it. Delete it, do it again, and time it again. Write both times in your notes.
@@ -850,6 +845,7 @@ Answer without looking back, then send your answers in chat.
 #### Sources for this day
 
 - Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 35, Preparing Clips for Editing and Viewer Playback (mirrored copy)
 
 #### Lab for this day
 
@@ -1867,7 +1863,9 @@ In plain words: In a real conversation you hear the other person begin before yo
 
 > “Even though you selected only the video track, both the video and audio tracks are selected.” (Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17)
 
-In plain words: By default a click takes picture and sound together, which protects sync. For a J or L cut you release the link for a moment, move only one edge, then link again.
+> “Click the Link Audio/Video button (or press Shift-Command-L).” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 36, Editing Basics (mirrored copy))
+
+In plain words: By default a click takes picture and sound together, which protects sync. For a J or L cut you release the link for a moment, move only one edge, then link again. The manual names Mac keys: on Windows Command is Ctrl (my note).
 
 **The listener carries meaning**
 
@@ -1880,6 +1878,7 @@ In plain words: With an L-cut you choose what the viewer sees while hearing a se
 | To do this | Command or effect | Source |
 | --- | --- | --- |
 | Selection of picture and sound | Linked selection takes both | Manufacturer |
+| Turn Linked Selection off or on | Link Audio/Video button, or Shift Command L (Ctrl Shift L) | Manufacturer, v18 |
 | Trim mode | T: trims ripple instead of leaving gaps | Manufacturer |
 
 Not verified: step by step
@@ -1894,10 +1893,6 @@ Not verified: craft habits
 
 - Make all the straight cuts first, then split the ones that feel abrupt.
 - Start with half a second and judge by ear.
-
-Looked for, not verified
-
-- The exact button and modifier key for unlinking: not in a passage I read.
 
 #### 3. Practice
 
@@ -1918,6 +1913,7 @@ Answer without looking back, then send your answers in chat.
 - Ohio State open textbook, introduction to film, sound and editing
 - Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17
 - R. Sharman, Moving Pictures, chapter on sound
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 36, Editing Basics (mirrored copy)
 - R. Sharman, Moving Pictures: An Introduction to Cinema, Editing
 
 #### Lab for this day
@@ -2206,7 +2202,7 @@ In plain words: Draw an imaginary line through the two people. Keep the camera o
 
 > “Every space, interior or exterior, has its own unique, underlying ambient sound.” (R. Sharman, Moving Pictures, chapter on sound)
 
-In plain words: Put your microphone as close to the mouth as it can go without entering the frame. Switch off fridge, fan and phone. A cheap microphone close to the speaker beats a good one far away. Then record 30 seconds of silence in the room.
+In plain words: Put your microphone as close to the mouth as it can go without entering the frame. Switch off fridge, fan and phone. A cheap microphone close to the speaker beats a good one far away. Then record 30 seconds of silence in the room. If you record on a separate device, clap once at the start of each take: day 27 shows how to line that sound up with the picture.
 
 #### 2. Documented commands
 
@@ -2229,10 +2225,6 @@ Not verified: craft habits
 - Same lens height and distance for the two single shots.
 - Say the take number aloud before each take.
 - Keep the light and the white balance unchanged between setups.
-
-Looked for, not verified
-
-- Syncing a separately recorded voice to the camera: not taught until a passage is read.
 
 #### 3. Practice
 
@@ -2376,7 +2368,7 @@ Prerequisites (prerequisiti): Month 1 finished. Camera, tripod, phone as a recor
 
 #### Core theory and causal logic
 
-- Source Tape shows every clip of a bin as one strip. BM Reference Manual 18, ch. 4 · Source Tape · VERIFIED
+- Source Tape shows every clip of a bin as one strip. BM Reference Manual 18, part 4 (Cut page) · Source Tape · VERIFIED
 - B-roll adds meaning to what is said. Lumen Learning · B-roll · VERIFIED
 - A separate recording is matched by timecode or by waveform. BM Reference Manual 18.6, sync · Syncing audio · VERIFIED
 - Subtitles: two short lines, on screen long enough to read. UCL handout · handout · VERIFIED
@@ -2398,7 +2390,7 @@ You have edited on the Edit page for four weeks. Today you meet the Cut page, wh
 
 **A page made for speed**
 
-> “The Cut page is a focused environment for fast editing.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 4, The Cut Page (mirrored copy))
+> “The Cut page is a focused environment for fast editing.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, part 4, The Cut Page, chapters 26 to 32 (mirrored copy))
 
 > “The cut page is perfect for projects with tight deadlines that you must turn around quickly.” (Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17)
 
@@ -2406,13 +2398,13 @@ In plain words: The Edit page gives you every tool. The Cut page gives you fewer
 
 **Two timelines at once**
 
-> “the Timeline is divided into an Upper Timeline at the top, and a larger and more detailed Timeline Editor” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 4, The Cut Page (mirrored copy))
+> “the Timeline is divided into an Upper Timeline at the top, and a larger and more detailed Timeline Editor” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, part 4, The Cut Page, chapters 26 to 32 (mirrored copy))
 
 In plain words: The upper strip always shows the whole video. The lower one shows the area around the playhead, enlarged. You never have to zoom in and out: you look up to know where you are, and down to work.
 
 **Source Tape: all your footage as one strip**
 
-> Source Tape: “Using this option, every single clip in the currently open bin, and any subfolders in that bin” is shown together. (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 4, The Cut Page (mirrored copy))
+> Source Tape: “Using this option, every single clip in the currently open bin, and any subfolders in that bin” is shown together. (Blackmagic Design, DaVinci Resolve 18 Reference Manual, part 4, The Cut Page, chapters 26 to 32 (mirrored copy))
 
 > “The media pool immediately switches to a flattened view, to show you all the footage currently in your project.” (Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17)
 
@@ -2422,7 +2414,7 @@ In plain words: Normally you open one clip, look, close it, open the next. With 
 
 > “Rather than adding a clip in its entirety, you can add a specific part of a clip using In and Out points.” (Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17)
 
-> Append: “The position of the playhead is ignored; incoming clips are always placed after the last clip” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 4, The Cut Page (mirrored copy))
+> Append: “The position of the playhead is ignored; incoming clips are always placed after the last clip” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, part 4, The Cut Page, chapters 26 to 32 (mirrored copy))
 
 In plain words: In (I) is where the piece starts, Out (O) is where it ends. Append puts that piece at the end of the timeline. So the order in which you append is the order of the story, and you do not need to place the playhead anywhere.
 
@@ -2432,6 +2424,7 @@ In plain words: In (I) is where the piece starts, Out (O) is where it ends. Appe
 | --- | --- | --- |
 | Mark the start and end of a piece | I and O | Manufacturer |
 | Add the piece at the end | Append edit | Manufacturer, v18 |
+| Overwrite from the Cut page | F10 (there is no button for it) | Manufacturer, v18 |
 | Add it at the nearest cut | Smart Insert | Manufacturer, v18 |
 | Stack it above, at the playhead | Place On Top | Manufacturer, v18 |
 
@@ -2451,7 +2444,7 @@ Not verified: craft habits
 
 Looked for, not verified
 
-- Keyboard keys for the Cut page edit buttons: not read.
+- The manual says that some Cut page edit buttons have keyboard shortcuts. A full list of those keys was not found in the passages read.
 
 #### 3. Practice
 
@@ -2469,7 +2462,7 @@ Answer without looking back, then send your answers in chat.
 
 #### Sources for this day
 
-- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 4, The Cut Page (mirrored copy)
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, part 4, The Cut Page, chapters 26 to 32 (mirrored copy)
 - Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17
 
 #### Lab for this day
@@ -2507,7 +2500,7 @@ In plain words: When you remove a stumble from an interview, the two halves show
 
 **It goes on a track above**
 
-> “Tracks 2 and above are intended for “B-roll,” which is additional footage you stack on top of other clips” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 4, The Cut Page (mirrored copy))
+> “Tracks 2 and above are intended for “B-roll,” which is additional footage you stack on top of other clips” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, part 4, The Cut Page, chapters 26 to 32 (mirrored copy))
 
 > “Another use for the Place on Top edit is to add cutaways to what Chris is saying.” (Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17)
 
@@ -2561,7 +2554,7 @@ Answer without looking back, then send your answers in chat.
 - Lumen Learning, B-roll (text adapted from Wikipedia, CC BY-SA)
 - Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17
 - Purdue University course notes, montage and continuity
-- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 4, The Cut Page (mirrored copy)
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, part 4, The Cut Page, chapters 26 to 32 (mirrored copy)
 - R. Sharman, Moving Pictures: An Introduction to Cinema, Editing
 
 #### Lab for this day
@@ -2679,9 +2672,9 @@ In plain words: A title is a clip that Resolve draws for you. The basic ones are
 
 **A title is a clip on the timeline**
 
-> “You can add a title to the Timeline by opening the Titles Browser and dragging and dropping titles into the Timeline” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 4, The Cut Page (mirrored copy))
+> “You can add a title to the Timeline by opening the Titles Browser and dragging and dropping titles into the Timeline” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, part 4, The Cut Page, chapters 26 to 32 (mirrored copy))
 
-In plain words: Because it is a clip, everything you know applies: you move it, trim its length, and put it on a track above the picture so that the picture shows behind it.
+In plain words: Because it is a clip, everything you know applies: you move it, trim its length, and put it on a track above the picture so that the picture shows behind it. Day 75 gives the safe margins for text and how to show them in the viewer.
 
 **Readable before beautiful**
 
@@ -2709,10 +2702,6 @@ Not verified: craft habits
 - Keep text well inside the edges of the frame.
 - Name in the lower part of the frame, away from the face.
 
-Looked for, not verified
-
-- A manufacturer rule for safe margins of text: not read.
-
 #### 3. Practice
 
 Add an opening title of at most five words and a name line when you first appear. Show the video to someone once and ask them to repeat both.
@@ -2730,7 +2719,7 @@ Answer without looking back, then send your answers in chat.
 #### Sources for this day
 
 - Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17
-- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 4, The Cut Page (mirrored copy)
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, part 4, The Cut Page, chapters 26 to 32 (mirrored copy)
 - University College London, subtitle handout v1.3
 
 #### Lab for this day
@@ -2755,7 +2744,7 @@ Many people watch without sound, and some cannot hear it. Today you write subtit
 
 > Summary: Creating captions automatically from the audio needs DaVinci Resolve Studio. (University of Texas at Austin wiki, DaVinci Resolve Studio only: auto caption and subtitle workflow)
 
-In plain words: Subtitles live on their own kind of track, separate from the video tracks, so you can change their look all together or export them. Automatic captions are [STUDIO-ONLY]. Free workaround: type them by hand, or import a .srt text file.
+In plain words: Subtitles live on their own kind of track, separate from the video tracks, so you can change their look all together or export them. Automatic captions are [STUDIO-ONLY]. Free workaround: type them by hand, or import a .srt text file. You add the empty track yourself; final delivery of subtitles comes back on day 146.
 
 **How fast people read**
 
@@ -2783,6 +2772,7 @@ In plain words: Show the words when the voice starts them. Break where a person 
 
 | To do this | Command or effect | Source |
 | --- | --- | --- |
+| Add a subtitle track by hand | Right click a track header, Add Subtitle Track | Manufacturer, v18 |
 | Use a ready subtitle file | Import the .srt into the Media Pool, then add it to the timeline | Manufacturer, v18.6 |
 | Change the look of all subtitles | Select the subtitle track header, Inspector, Track panel | Manufacturer, v18.6 |
 | Change one subtitle | Move and resize it like other clips | Manufacturer, v18.6 |
@@ -2800,10 +2790,6 @@ Not verified: craft habits
 
 - Write what was said; remove only the stumbles.
 - Check once with the sound off.
-
-Looked for, not verified
-
-- The exact menu path for adding a subtitle track by hand: not found in a passage I read.
 
 #### 3. Practice
 
@@ -2825,6 +2811,7 @@ Answer without looking back, then send your answers in chat.
 - University of Texas at Austin wiki, DaVinci Resolve Studio only: auto caption and subtitle workflow
 - BBC, Online Subtitling Editorial Guidelines V1.1, 2009 (copy)
 - University College London, subtitle handout v1.3
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 52, Subtitles and Closed Captioning (mirrored copy)
 - Blackmagic Design, DaVinci Resolve 18.6 Reference Manual, Importing and styling subtitles (mirrored copy)
 - Blackmagic Design, DaVinci Resolve 18.6 Reference Manual, Editing subtitle clips (mirrored copy)
 
@@ -3076,6 +3063,8 @@ In plain words: It is a color wheel seen as a map. Gray, black and white sit in 
 
 > On the vectorscope, the skin tone line is “the prominent bold line at "11 O'Clock" on the graph.” (Video Production Handbook (City College of San Francisco), 16.5, Video scopes for post-production)
 
+> “Show Skin Tone Indicator checkbox shows a line at the traditional Inphase angle that is useful as a general guidepost for average skin tone hue.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 125, Viewers, Monitoring, and Video Scopes (mirrored copy))
+
 In plain words: When a face fills part of the frame, its cloud of points should lie along this line. Use it as a guide, then trust your eyes on the face: people are not identical.
 
 #### 2. Documented commands
@@ -3084,6 +3073,7 @@ In plain words: When a face fills part of the frame, its cloud of points should 
 | --- | --- | --- |
 | See the channels separately | Parade scope | Manufacturer |
 | See hue and saturation | Vectorscope | Manufacturer, v18 |
+| Show the skin line | Vectorscope settings, Show Skin Tone Indicator | Manufacturer, v18 |
 
 Not verified: step by step
 
@@ -3097,10 +3087,6 @@ Not verified: craft habits
 
 - Film a white sheet for one second at the start of each light setup.
 - Judge the parade on things you know are neutral, not on the whole picture.
-
-Looked for, not verified
-
-- The exact name of the setting that shows the skin line: not read.
 
 #### 3. Practice
 
@@ -3121,6 +3107,7 @@ Answer without looking back, then send your answers in chat.
 - Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 10, Color (mirrored copy)
 - Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17
 - Video Production Handbook (City College of San Francisco), 16.5, Video scopes for post-production
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 125, Viewers, Monitoring, and Video Scopes (mirrored copy)
 
 #### Lab for this day
 
@@ -3156,13 +3143,13 @@ In plain words: Gain is the mirror of Lift: it moves the top, hardly the bottom.
 
 **Offset: everything together**
 
-> “Acts as a global adjustment to image lightness, an operation sometimes referred to as setup.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 10, Color (mirrored copy))
+> “Acts as a global adjustment to image lightness, an operation sometimes referred to as setup…” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 10, Color (mirrored copy))
 
 In plain words: Offset slides the whole trace up or down without changing its shape. It is the first tool when the whole picture is simply too dark or too bright.
 
 **Brightness below, color inside**
 
-> “The Master Wheels located below the Color Balance controls let you precisely modify image contrast.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 10, Color (mirrored copy))
+> “The Master Wheels located below the Color Balance controls let you precisely modify image contrast…” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 10, Color (mirrored copy))
 
 In plain words: Each wheel has two parts. The circle, with its dot, pushes color. The roller under it changes brightness only. Black with Lift, white with Gain, then the middle with Gamma.
 
@@ -3227,7 +3214,7 @@ A balanced picture can still look flat. Today you control how far apart dark and
 
 **Contrast is a distance**
 
-> “This one parameter lets you increase or reduce the distance between the darkest and lightest values.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 10, Color (mirrored copy))
+> “This one parameter lets you increase or reduce the distance between the darkest and lightest values…” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 10, Color (mirrored copy))
 
 > “The contrast adjustment works by increasing the shadows and highlights by an equal amount.” (Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17)
 
@@ -3235,7 +3222,7 @@ In plain words: Raising contrast pushes dark values down and bright values up. I
 
 **The pivot is the point that stays**
 
-> “Changes the center of tonality about which dark and bright parts of the image are stretched or narrowed.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 10, Color (mirrored copy))
+> “Changes the center of tonality about which dark and bright parts of the image are stretched or narrowed…” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 10, Color (mirrored copy))
 
 In plain words: Picture a ruler held at one point and stretched. That point stays still and everything else moves away from it. Values below the pivot get darker, values above get brighter.
 
@@ -3596,7 +3583,9 @@ Yesterday you learned the regions. Today you make one region louder or quieter w
 
 > “The Fairlight page mixer includes a six-band parametric equalizer on each track,” (Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17)
 
-In plain words: An equaliser (EQ) is a set of volume controls, each for a region of frequencies. “Parametric” means that you choose for each band where it acts, how wide it is and how much it changes.
+> “Each clip also has a four-band EQ, complete with low-pass, high-pass, and parametric settings for fine tuning and problem-solving audio issues at the clip level.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 37, Using the Inspector in the Edit Page (mirrored copy))
+
+In plain words: An equaliser (EQ) is a set of volume controls, each for a region of frequencies. “Parametric” means that you choose for each band where it acts, how wide it is and how much it changes. The track equaliser changes everything on a track; each single clip also has its own, in the Inspector.
 
 **Cut before you boost**
 
@@ -3615,6 +3604,7 @@ In plain words: The midrange carries most of the voice. A small change there is 
 | To do this | Command or effect | Source |
 | --- | --- | --- |
 | Equalise a whole track | The equalizer of the track in the Fairlight mixer | Manufacturer |
+| Equalise one clip | Edit page Inspector, Audio tab, Clip Equalizer (four bands) | Manufacturer, v18 |
 
 Not verified: step by step
 
@@ -3629,10 +3619,6 @@ Not verified: craft habits
 
 - Fix the worst problem first, then stop.
 - If you cannot hear a difference, leave the band off.
-
-Looked for, not verified
-
-- The clip equaliser in the Inspector: its location was not read in a manual.
 
 #### 3. Practice
 
@@ -3651,6 +3637,7 @@ Answer without looking back, then send your answers in chat.
 #### Sources for this day
 
 - Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 37, Using the Inspector in the Edit Page (mirrored copy)
 - Blackmagic Design, DaVinci Resolve 17 Fairlight Audio Post
 - Videomaker, The audio spectrum: understanding EQ and frequency
 
@@ -4135,7 +4122,7 @@ In plain words: A .dra is a folder that holds the project and a copy of every fi
 
 **Check the space first**
 
-> “choose a volume that's large enough to accommodate the size of all the media from the project.” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter on setup and workflows (mirrored copy))
+> “choose a volume that's large enough to accommodate the size of all the media from the project…” (Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter on setup and workflows (mirrored copy))
 
 In plain words: The archive is as big as all the material together. Look at the size of your media folder before you start.
 
@@ -4316,7 +4303,7 @@ In plain words: Deliver two files: a high quality master to keep, and a lighter 
 | To do this | Command or effect | Source |
 | --- | --- | --- |
 | Start from a ready preset | Deliver page, choose a preset at the top of Render Settings | Manufacturer |
-| Keep your own | Creating a Custom Preset (Beginner's Guide, lesson 14) | Manufacturer |
+| Keep your own | Render Settings Options menu, Save as New Preset | Manufacturer, v18 |
 
 Not verified: step by step
 
@@ -4331,10 +4318,6 @@ Not verified: craft habits
 
 - Put the date and the version in the file name.
 - Watch the exported file from start to end.
-
-Looked for, not verified
-
-- The exact menu entry that saves a preset: not read.
 
 #### 3. Practice
 
@@ -4355,6 +4338,7 @@ Answer without looking back, then send your answers in chat.
 - Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17
 - YouTube Help, recommended upload encoding settings
 - MDN Web Docs, Web video codec guide
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 187, Rendering Media (mirrored copy)
 
 #### Lab for this day
 
@@ -4398,7 +4382,7 @@ In plain words: Look at smooth gradients (sky, walls), dark areas, fine texture 
 
 | To do this | Command or effect | Source |
 | --- | --- | --- |
-| Set the video bitrate | Deliver page, video settings, quality or bitrate limit | Manufacturer |
+| Set the video bitrate | Render Settings, Video, Restrict to (Automatic or a maximum in Kb/s) | Manufacturer, v18 |
 
 Not verified: step by step
 
@@ -4413,10 +4397,6 @@ Not verified: craft habits
 
 - Choose a test part that contains movement and a dark area.
 - Compare also on the phone, where most people will watch.
-
-Looked for, not verified
-
-- The exact name of the bitrate control in your version: not read.
 
 #### 3. Practice
 
@@ -4435,7 +4415,7 @@ Answer without looking back, then send your answers in chat.
 #### Sources for this day
 
 - MDN Web Docs, Web video codec guide
-- Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17
+- Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter 187, Rendering Media (mirrored copy)
 
 #### Lab for this day
 
@@ -7326,17 +7306,17 @@ In plain words: The structure answers three viewer questions in order: who is th
 
 In plain words: Plot is the chain of events, theme is the idea under them. "A man looks for his keys" is plot. "He is not ready to leave" could be the theme. When two shots are equally good, the theme helps you choose.
 
-**Leaving things out**
+**Recall: ellipsis (day 18)**
 
 > “ellipsis, an edit that slices out time or events we don't need to see to follow the story.” (R. Sharman, Moving Pictures: An Introduction to Cinema, Editing)
 
-In plain words: You do not show every step to the door. If the viewer can fill the gap, the cut is free. This is often where a slow film gets shorter without losing anything.
+In plain words: You used an ellipsis on day 18 in a very short spot. Now it works on a whole story: you do not show every step to the door. If the viewer can fill the gap, the cut is free. This is often where a slow film gets shorter without losing anything.
 
 #### 2. Documented commands
 
 | To do this | Command or effect | Source |
 | --- | --- | --- |
-| Keep a previous version | Duplicate your timeline before big changes | Manufacturer |
+| Keep a previous version (day 74) | Duplicate your timeline before big changes | Manufacturer |
 | First pass | The first timeline is called the rough cut | Manufacturer |
 
 Not verified: step by step
@@ -7345,7 +7325,7 @@ These steps were not checked against a manual. If a button is not where describe
 
 1. Watch all your selects once without cutting.
 2. Create a timeline named short_v01_story.
-3. Add the shots in story order and drop a marker (M) where each act begins.
+3. Add the shots in story order and drop a marker (M, day 64) where each act begins.
 
 Not verified: craft habits
 
@@ -7404,17 +7384,17 @@ In plain words: There is no best speed. Ask what the character feels at that poi
 
 In plain words: Cuts are only one ingredient. A long shot with fast movement and loud sound can feel quicker than three short still ones. So judge rhythm by playing the film with sound, not by looking at clip lengths.
 
-**Time to read**
+**Recall: time to read (day 3)**
 
 > “there's a scientific term for how long it takes us to register visual information: the content curve.” (R. Sharman, Moving Pictures: An Introduction to Cinema, Editing)
 
-In plain words: A new or complex picture needs more time than a simple or familiar one. If you cut before it is read you create confusion, which can be useful only when you want it.
+In plain words: You met this on day 3. Apply it to your own film: a new or complex picture needs more time than a simple or familiar one. If you cut before it is read you create confusion, which can be useful only when you want it.
 
 **Montage as feeling**
 
 > Summary: Eisenstein's Odessa Steps sequence is described as “A collage of moving images designed to create an emotional effect rather than a logical narrative sequence.” (R. Sharman, Moving Pictures: An Introduction to Cinema, Editing)
 
-In plain words: Soviet montage used the collision of images to produce a reaction. It is one school. Continuity editing, which you practised in week 4, aims at the opposite: a smooth story where the cut goes unnoticed.
+In plain words: Soviet montage used the collision of images to produce a reaction. It is one school. Continuity editing, which you have practised since week 1, aims at the opposite: a smooth story where the cut goes unnoticed.
 
 #### 2. Documented commands
 
@@ -7471,15 +7451,9 @@ Answer without looking back, then send your answers in chat.
 
 #### Where you are
 
-Creative editing means trying things that may fail. Today you learn to try without losing what already works.
+You already know how to keep a version safe. Today you use that on a film of your own: you try three changes that may fail, and each one teaches you something about the story.
 
 #### 1. Theory, and why
-
-**Versions protect your freedom**
-
-> “it's a good idea to duplicate your timeline so you can return to a previous version if necessary.” (Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17)
-
-In plain words: If the old version is safe, you can make a radical cut. Without it you protect every shot, and the edit stays timid.
 
 **Stages of an edit**
 
@@ -7491,42 +7465,31 @@ In plain words: If the old version is safe, you can make a radical cut. Without 
 
 In plain words: The stages are a way to work from large to small. First everything, then structure, then detail. Polishing a cut in a scene that may be removed wastes time. The two sources divide the early stages slightly differently, which is normal: the names are habits of the trade.
 
-**Markers as notes**
+**One version, one question**
 
-> “You can use markers to annotate clips in the source, identify a specific time in the timeline, or label a range of time.” (Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17)
+> “it's a good idea to duplicate your timeline so you can return to a previous version if necessary.” (Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17)
 
-In plain words: A note placed on the exact frame replaces "somewhere near the middle". Write what is wrong, then fix it later in one pass.
-
-**Your files stay whole**
-
-> “DaVinci Resolve is completely non-destructive; it simply links to the unaltered files” (Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17)
-
-In plain words: Ten timeline versions do not make ten copies of the video. They are ten different lists of instructions that point to the same files.
+In plain words: The tools are the ones you know: timeline versions (day 74), markers (day 64) and the Take Selector (day 57). What is new is how you use them on a whole film: before you duplicate, write the question the version answers, for example “does the film work without the first shot?”.
 
 #### 2. Documented commands
 
 | To do this | Command or effect | Source |
 | --- | --- | --- |
-| New version | Duplicate the timeline | Manufacturer |
-| Note on a frame | Marker | Manufacturer |
-| Backup of the decisions | Export Project (.drp), no media | Manufacturer |
+| New version (day 74) | Duplicate the timeline | Manufacturer |
+| Note on a frame (day 64) | Marker | Manufacturer |
 
 Not verified: step by step
 
 These steps were not checked against a manual. If a button is not where described, send me a screenshot.
 
-1. In the Media Pool right-click the timeline, Duplicate Timeline, and rename it with number and intention: short_v03_no_opening.
-2. Press M to add a marker; press M again on it to write a note.
-3. Keep old versions in a bin called OLD.
+1. Duplicate the latest timeline and name it with number and question: short_v03_no_opening.
+2. Make only the change that answers the question.
+3. Watch it whole, write the answer in a marker note, then keep or drop it.
 
 Not verified: craft habits
 
 - One version, one idea.
 - Write in a text file what each version tried and what you decided.
-
-Looked for, not verified
-
-- Timeline versions are explained on day 74 and the Take Selector on day 57: here you only use them.
 
 #### 3. Practice
 
@@ -7538,20 +7501,20 @@ Done when: all three play from start to end and your notes say what each one tea
 
 Answer without looking back, then send your answers in chat.
 
-- Why does keeping versions make you braver?
+- Which question does each of your three versions answer?
 - What is the difference between a rough cut and a fine cut?
-- Why do ten versions not take ten times the disk space of your videos?
+- Which version surprised you, and why?
 
 #### Sources for this day
 
-- Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17
 - Frame.io workflow guide, editing stages
+- Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17
 
 #### Flashcards
 
-- Why duplicate a timeline? → To be able to return to a previous version.
+- Which edit includes every line and action shot? → The assembly edit.
 - First pass of a timeline? → Rough cut.
-- Do versions copy your videos? → No, they link to the same files.
+- How many questions per version? → One.
 
 ### Giorno 184: Two versions of a scene
 
@@ -7561,13 +7524,13 @@ Today is the heart of the week. You cut the same scene twice and the viewer live
 
 #### 1. Theory, and why
 
-**Meaning comes from the pair**
+**Recall: meaning comes from the pair (days 2 and 19)**
 
 > “He had a hunch that the power of cinema was not found in any one shot, but in the juxtaposition of shots.” (R. Sharman, Moving Pictures: An Introduction to Cinema, Editing)
 
 > Summary: In Kuleshov's experiment the same actor's face seemed hungry, sad or longing depending on the image placed before it. (R. Sharman, Moving Pictures: An Introduction to Cinema, Editing)
 
-In plain words: An actor's neutral look is raw material. What it "means" is decided by the neighbour you give it. So when a performance feels wrong, try changing the shot next to it before reshooting.
+In plain words: You know the Kuleshov effect from day 2 and from the listener's face on day 19. Here it is a repair tool: an actor's neutral look is raw material, so when a performance feels wrong, try changing the shot next to it before reshooting.
 
 **Surprise or suspense**
 
@@ -7595,8 +7558,8 @@ In plain words: Alternating a person who waits with a person who is on the way l
 
 | To do this | Command or effect | Source |
 | --- | --- | --- |
-| Add a shot inside the scene | Insert (F9) makes room for it | Manufacturer |
-| Replace a shot keeping the timing | Overwrite (F10) | Manufacturer |
+| Add a shot inside the scene (day 61) | Insert (F9) makes room for it | Manufacturer |
+| Write over a shot (day 61) | Overwrite (F10) | Manufacturer |
 
 Not verified: step by step
 
@@ -7643,15 +7606,15 @@ Answer without looking back, then send your answers in chat.
 
 #### Where you are
 
-The structure holds. Now you work on the joins: what happens in the few frames around each cut.
+The structure holds. Now you work on the joins: what happens in the few frames around each cut. You have all the tools for this. Today's skill is choosing the right one for each problem.
 
 #### 1. Theory, and why
 
-**What a cut should serve**
+**Recall: what a cut should serve (day 3)**
 
 > Summary: Murch's weights: emotion 51%, story 23%, rhythm 10%, eye-trace 7%, two-dimensional plane 5%, three-dimensional space 4%. When something must be sacrificed, give up from the bottom. (Walter Murch, Rule of Six (University of Texas course page summarising the book))
 
-In plain words: In the fine cut you will find takes where one has perfect continuity and the other a true expression. In Murch's theory you take the expression.
+In plain words: You met this on day 3. In the fine cut it settles real arguments: you will find two takes where one has perfect continuity and the other a true expression. In Murch's theory you take the expression.
 
 **Invisible editing**
 
@@ -7659,46 +7622,37 @@ In plain words: In the fine cut you will find takes where one has perfect contin
 
 In plain words: This is the goal of continuity editing. When you do want the cut to be felt, as in montage, do it on purpose.
 
-**Split edits**
+**Name the problem, then take the tool**
 
 > “Often called J-cuts and L-cuts (for the shape of the edited tracks), these edits are most commonly used in dialogue scenes” (Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17)
 
-> Summary: In a J-cut the next sound starts before the picture changes. In an L-cut the previous sound continues over the new picture. (Ohio State open textbook, introduction to film, sound and editing)
-
-In plain words: Sound leads or follows the picture, so the two do not change at the same instant. The join feels less like a step. You also get to show the listener's face while the other person is still speaking.
-
-**Slip: same place, different moment**
-
 > Slip is “Slipping a clip so that you shift the range without changing the clip's duration or position in the timeline” (Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17)
 
-In plain words: Imagine a window of fixed size moving along the original recording. The timeline does not change, only which seconds you see through the window. It is how you pick a better gesture without breaking your rhythm.
+In plain words: Picture and sound change together and the join feels like a step: J or L cut (day 19). A shot runs too long: Ripple (day 20). The cut comes early or late but the scene length is right: Roll (day 20). The timing is right but you want another moment of the take: Slip (day 21). The shot should move between its neighbours: Slide (day 21). The tool below asks you the same questions.
 
 #### 2. Documented commands
 
 | To do this | Command or effect | Source |
 | --- | --- | --- |
-| Trim edit mode | T | Manufacturer |
-| Edit sound and picture separately | Linked Selection off | Manufacturer |
+| Trim edit mode (day 20) | T | Manufacturer |
+| J or L cut (day 19) | Linked Selection off, then move only the audio edit | Manufacturer |
 
 Not verified: step by step
 
 These steps were not checked against a manual. If a button is not where described, send me a screenshot.
 
-1. In Trim edit mode, drag inside the picture part of a clip to slip it.
-2. Turn Linked Selection off (chain icon in the timeline toolbar), then move only the audio edge to make a J-cut or L-cut.
+1. First pass, performance: choose the best moment in each shot.
+2. Second pass, continuity: look at position, movement and eyes across each cut.
+3. Third pass, sound: listen to every join with your eyes closed.
 
 Not verified: craft habits
 
-- One pass for each problem: first performance, then continuity, then sound.
+- One pass for each problem.
 - Stop when the changes make the film different but not better.
-
-Looked for, not verified
-
-- The slide trim: the excerpt I read did not explain it.
 
 #### 3. Practice
 
-Do a fine cut of one scene with at least one J-cut, one L-cut and one slip. Note what each one improved.
+Do a fine cut of one scene in three passes. Use a J or L cut and a slip where they help, and write what each change improved.
 
 Done when: you can watch the scene without noticing a join that you did not intend.
 
@@ -7707,72 +7661,60 @@ Done when: you can watch the scene without noticing a join that you did not inte
 Answer without looking back, then send your answers in chat.
 
 - When would you accept a continuity error?
-- What changes and what stays when you slip a clip?
-- Why does a J-cut make a join softer?
+- The timing is right but the gesture is wrong: which trim do you use?
+- Which join in your film did you change first, and why?
 
 #### Sources for this day
 
 - Walter Murch, Rule of Six (University of Texas course page summarising the book)
 - R. Sharman, Moving Pictures: An Introduction to Cinema, Editing
 - Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17
-- Ohio State open textbook, introduction to film, sound and editing
 
 #### Flashcards
 
-- Murch: first criterion? → Emotion.
-- J-cut? → The next sound starts before the picture.
-- What does slip keep? → Duration and position in the timeline.
+- What should the viewer not notice? → The editing itself.
+- Right timing, wrong moment: which trim? → Slip (day 21).
+- Cut early or late, scene length right: which trim? → Roll (day 20).
 
 ### Giorno 186: Picture lock of the short
 
 #### Where you are
 
-Sooner or later you stop editing. Today you decide that the picture is finished, so that color and sound can be built on something that will not move.
+On day 78 you locked your two minute story. Today you do the same with the short film. What is different is what follows: next week you conform, grade, mix and deliver it.
 
 #### 1. Theory, and why
 
-**What picture lock means**
+**Recall: lock the picture (day 78)**
 
 > Summary: The picture is “locked”, which “means that no more editorial changes can be made.” (Frame.io workflow guide, editing stages)
 
-In plain words: It is a decision, not a button in Resolve. From this moment the length and order are fixed.
+In plain words: Run the three passes of day 78 without shortcuts: as a viewer, with the sound off, then the technical check. Then decide. From here the length and the order of the film are fixed.
 
-**Why it matters**
+**Hand the film to next week**
 
 > Summary: Color, sound and finishing start from the locked picture; changes after that can “cause all sorts of issues (and extra costs).” (Frame.io workflow guide, editing stages)
-
-In plain words: Imagine you have placed a sound on a cup hitting the table and then remove two seconds before it. Everything after may need checking again. Alone, you pay that cost in your own evenings.
-
-**Judge as a viewer**
-
-> Summary: In Murch's order, emotion and story weigh far more than geometry. (Walter Murch, Rule of Six (University of Texas course page summarising the book))
-
-> “The last thing most editors want to do is draw attention to the editing itself.” (R. Sharman, Moving Pictures: An Introduction to Cinema, Editing)
-
-In plain words: Before locking, watch without stopping and ask only: did I feel it, did I understand it, did any cut pull me out?
-
-**Secure the locked version**
 
 > “Exporting creates only a DRP (DaVinci Resolve Project) format file, which contains only the project metadata.” (Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17)
 
 > Archiving creates “a folder with the DRA extension that includes a DRP file for the project,” (Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17)
 
-In plain words: Keep the locked timeline as its own version and save both decisions and media. If color goes wrong later, you return to a known point.
+In plain words: Day 187 starts from an exported timeline and a reference file, the picture you compare against. Prepare both today, as you did on day 78, and archive the project as on day 44. If something goes wrong in color or sound, you return to a known point.
 
 #### 2. Documented commands
 
 | To do this | Command or effect | Source |
 | --- | --- | --- |
-| Mark the final version | Duplicate the timeline and name it LOCK | Manufacturer |
-| Project file | Export Project | Manufacturer |
-| Project with media | Project archive (.dra) | Manufacturer |
+| Locked version (day 78) | Duplicate the timeline and name it short_LOCK_v01 | Manufacturer |
+| Project file only (day 44) | Export Project (.drp) | Manufacturer |
+| Project with media (day 44) | Project archive (.dra) | Manufacturer |
 
 Not verified: step by step
 
 These steps were not checked against a manual. If a button is not where described, send me a screenshot.
 
-1. Duplicate the best timeline and name it short_LOCK_v01.
-2. Export Project into the 03_export folder.
+1. Do the three passes of day 78.
+2. Duplicate the best timeline and name it short_LOCK_v01.
+3. Export the timeline and a reference file as on day 78, then archive the project.
 
 Not verified: craft habits
 
@@ -7787,25 +7729,23 @@ Looked for, not verified
 
 Assignment. Deliver short_LOCK_v01 as an MP4 and send screenshots of the timeline and your version notes in chat.
 
-Done when: you have one locked timeline, one exported file and one project backup.
+Done when: you have one locked timeline, one reference file and one project archive.
 
 #### Explain it in your own words
 
 Answer without looking back, then send your answers in chat.
 
-- Why is picture lock a decision and not a command?
-- What happens to the sound work if you cut after the lock?
+- What would you have to redo if you cut the picture after grading and mixing?
 - What does a .drp not contain?
+- What do you compare the conform against on day 187?
 
 #### Sources for this day
 
 - Frame.io workflow guide, editing stages
-- Walter Murch, Rule of Six (University of Texas course page summarising the book)
-- R. Sharman, Moving Pictures: An Introduction to Cinema, Editing
 - Blackmagic Design, The Beginner's Guide to DaVinci Resolve 17
 
 #### Flashcards
 
 - Picture lock means? → No more editorial changes.
-- What builds on the lock? → Color, sound and finishing.
+- What follows the lock of the short? → Conform, grade, mix and delivery.
 - A .drp contains? → Only project metadata.

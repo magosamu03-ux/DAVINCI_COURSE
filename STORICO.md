@@ -16,6 +16,7 @@ Cosa è stato fatto, le decisioni prese e cosa resta. Si aggiorna a ogni blocco 
 | 31/12 | Campione spostato dalla settimana 20 alla 31; dispensa, indice dei concetti e storico |
 | 31/12 | Settimane 11, 12 e 13 in inglese: il mese 3 (giorni 49–78) è completo |
 | 01/01 | Mese 3 in italiano. Corretti i riepiloghi settimanali dalla 11 alla 32, che mostravano quello della settimana precedente. Pagina claude.ai aggiornata |
+| 02/01 | Controllo di coerenza dei mesi 1 e 2: le frasi “non ancora insegnato” ora rimandano al giorno giusto o sono state verificate sul manuale (J e L ripetuti, Linked Selection, linea della pelle, EQ di clip, preset e bitrate di esportazione, traccia sottotitoli). Cinque citazioni accorciate ora finiscono con “…”. Corretta l’etichetta del capitolo della Cut page. Settimana 31 riscritta come applicazione. Copertura del programma: 512 voci, nessuna mancante |
 
 ## Decisioni
 
@@ -41,10 +42,7 @@ Il vecchio piano lasciava fuori parti dell’app: tutti i tipi di montaggio sull
 
 | Dove | Cosa |
 |---|---|
-| Settimana 2 | La lezione dice che il relink dei media offline non è insegnato: si insegna il G65. Aggiungere il rimando. |
-| Settimana 4 | Tasto per scollegare audio e video: G63. Sincronizzazione dell’audio esterno: controllare cosa insegnano le settimane 5 e 10. |
-| Settimana 5 | Tasti della Cut page: G76. Traccia sottotitoli a mano: G146. |
-| Settimana 31 | Campione da riscrivere come applicazione di ciò che viene prima. |
+| Cut page | Il manuale dice che alcuni pulsanti hanno scorciatoie ma nei passi letti ne nomina solo una (F10, Overwrite). L’elenco completo resta non verificato. |
 | PDF mese 1 | Rigenerare: contengono il vecchio piano dei mesi successivi e il rimando alla “settimana 12” per la gestione colore (ora 15). |
 | Editor’s Guide | L’indice non è scaricabile: per il montaggio valgono i suoi argomenti dichiarati e i capitoli R33–R54. Riprovare. |
 

@@ -1,0 +1,31 @@
+5956|<1>In parole semplici:</1> un project è un elenco di istruzioni: quale file, da quale frame a quale frame, con quale colore e volume. Il video resta nella sua cartella. Ne derivano due conseguenze. La prima: puoi tagliare e ricolorare quanto vuoi e il file della camera non viene mai danneggiato. La seconda: se sposti o rinomini un file dopo averlo importato, l'istruzione non punta più a niente. Quindi scegli prima la cartella definitiva e importa dopo. Il giorno # mostra come indicare a Resolve un file spostato (relink).
+5957|“Aumenta la velocità di riproduzione in avanti ogni volta che premi L,”
+5958|<1>In parole semplici:</1> J, K e L stanno uno accanto all'altro sotto la mano destra. Guardi, fermi e torni indietro senza toccare il mouse, così gli occhi restano sull'immagine. La riproduzione lenta ti aiuta a trovare il frame esatto in cui cade una goccia. Premi di nuovo L, o di nuovo J, per andare più veloce in quella direzione.
+5959|Riprodurre più veloce
+5960|Premi L o J più volte
+5961|“Clicca il pulsante Link Audio/Video (oppure premi Shift-Command-L).”
+5962|<1>In parole semplici:</1> come impostazione predefinita un clic prende immagine e suono insieme, il che protegge il sync. Per un J-cut o un L-cut sciogli il collegamento un momento, sposti un solo bordo, poi ricolleghi. Il manuale indica i tasti del Mac: su Windows Command è Ctrl (nota mia).
+5963|Disattivare o riattivare Linked Selection
+5964|Pulsante Link Audio/Video, oppure Shift Command L (Ctrl Shift L)
+5965|<1>In parole semplici:</1> metti il microfono il più vicino possibile alla bocca senza che entri nell'inquadratura. Spegni frigo, ventola e telefono. Un microfono economico vicino a chi parla batte uno buono lontano. Poi registra # secondi di silenzio nella stanza. Se registri su un dispositivo separato, batti le mani una volta all'inizio di ogni take: il giorno # mostra come allineare quel suono con l'immagine.
+5966|Overwrite dalla Cut page
+5967|F# (non esiste un pulsante apposito)
+5968|Il manuale dice che alcuni pulsanti di edit della Cut page hanno scorciatoie da tastiera. Nei passi letti non è stato trovato l'elenco completo di quei tasti.
+5969|<1>In parole semplici:</1> Essendo una clip, vale tutto ciò che sai: la sposti, ne fai il trim e la metti su una track sopra l'immagine, così l'immagine si vede dietro. Il giorno # dà i margini di sicurezza per il testo e mostra come visualizzarli nel viewer.
+5970|<1>In parole semplici:</1> I sottotitoli stanno su un tipo di track tutto loro, separato dalle track video, così puoi cambiarne l'aspetto tutti insieme o esportarli. I sottotitoli automatici sono <2>[STUDIO-ONLY]</2>. Alternativa gratuita: scrivili a mano o importa un file di testo .srt. La track vuota la aggiungi tu; la consegna finale dei sottotitoli torna il giorno #.
+5971|Aggiungere a mano una track di sottotitoli
+5972|Clic destro sull'intestazione di una track, Add Subtitle Track
+5973|“La casella Show Skin Tone Indicator mostra una linea al tradizionale angolo Inphase, utile come riferimento generale per la tinta media della pelle.”
+5974|Mostrare la linea della pelle
+5975|Impostazioni del vectorscope, Show Skin Tone Indicator
+5976|“Agisce come una regolazione globale della luminosità dell'immagine, un'operazione a volte chiamata setup…”
+5977|“Le Master Wheel situate sotto i controlli Color Balance ti permettono di modificare con precisione il contrasto dell'immagine…”
+5978|“Questo unico parametro ti permette di aumentare o ridurre la distanza tra i valori più scuri e quelli più chiari…”
+5979|“Cambia il centro di tonalità attorno al quale le parti scure e chiare dell'immagine vengono stirate o compresse…”
+5980|“Ogni clip ha anche un EQ a quattro bande, completo di filtri low-pass e high-pass e di impostazioni parametriche per la regolazione fine e la soluzione di problemi audio a livello di clip.”
+5981|<1>In parole semplici:</1> Un equalizzatore (EQ) è un insieme di controlli di volume, ciascuno per una zona di frequenze. “Parametrico” significa che per ogni banda scegli dove agisce, quanto è larga e di quanto cambia. L'equalizzatore di track cambia tutto ciò che sta su una track; anche ogni singola clip ne ha uno suo, nell'Inspector.
+5982|Equalizzare una sola clip
+5983|Inspector della Edit page, scheda Audio, Clip Equalizer (quattro bande)
+5984|“scegli un volume abbastanza grande da contenere tutti i media del progetto…”
+5985|Menu delle opzioni di Render Settings, Save as New Preset
+5986|Render Settings, Video, Restrict to (Automatic oppure un massimo in Kb/s)

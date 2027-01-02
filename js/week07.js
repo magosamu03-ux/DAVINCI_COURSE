@@ -1,4 +1,6 @@
 // Week 7 (days 37-42): frequencies, EQ, high-pass, noise reduction, loudness, voice clean-up.
+{const M=(ch,file)=>['Blackmagic Design, DaVinci Resolve 18 Reference Manual, '+ch+' (mirrored copy)','https://ltbits.github.io/davinci-resolve-manuals/DR18/'+file+'.pdf','Manufacturer, v18'];
+Object.assign(SR,{rm37:M('chapter 37, Using the Inspector in the Edit Page','DR18-RM05-Edit')});}
 Object.assign(SR,{
 lib:['G. Dunbar, Understanding Sound From Ear to Engineer, Frequency spectrum (Pasadena City College)','https://human.libretexts.org/Workbench/From_Ear_to_Engineer/03%3A_Psychoacoustics/3.03%3A_Frequency_Spectrum','Open textbook'],
 vmk:['Videomaker, The audio spectrum: understanding EQ and frequency','https://www.videomaker.com/how-to/audio-how-to/the-audio-spectrum-understanding-eq-and-frequency/','Industry article'],
@@ -68,13 +70,12 @@ cards:[['Hearing range?','20 Hz to 20 kHz.'],['Intelligibility region?','About 1
 
 {now:`Yesterday you learned the regions. Today you make one region louder or quieter with an equaliser.`,
 topics:[
-['What an equaliser is',[['bm',`“The Fairlight page mixer includes a six-band parametric equalizer on each track,”`]],`An equaliser (EQ) is a set of volume controls, each for a region of frequencies. “Parametric” means that you choose for each band where it acts, how wide it is and how much it changes.`],
+['What an equaliser is',[['bm',`“The Fairlight page mixer includes a six-band parametric equalizer on each track,”`],['rm37',`“Each clip also has a four-band EQ, complete with low-pass, high-pass, and parametric settings for fine tuning and problem-solving audio issues at the clip level.”`]],`An equaliser (EQ) is a set of volume controls, each for a region of frequencies. “Parametric” means that you choose for each band where it acts, how wide it is and how much it changes. The track equaliser changes everything on a track; each single clip also has its own, in the Inspector.`],
 ['Cut before you boost',[['fl17',`~The guide's rule of thumb is to “cut narrow and boost wide”, with changes of about 2 to 3 dB.`]],`To remove something ugly, use a thin band and take only that away. To add something pleasant, use a wide gentle band. Big boosts raise noise together with the voice and can reach the ceiling.`],
 ['The middle is delicate',[['vmk',`“Be careful when cutting or boosting in this range as it is quite easy to lose or muddy subtle characteristics.”`]],`The midrange carries most of the voice. A small change there is very audible. Move little, then switch the EQ off and on to compare at the same volume.`]],
-docs:[['Equalise a whole track','The equalizer of the track in the Fairlight mixer','bm']],
+docs:[['Equalise a whole track','The equalizer of the track in the Fairlight mixer','bm'],['Equalise one clip','Edit page Inspector, Audio tab, Clip Equalizer (four bands)','rm37']],
 steps:['On the Fairlight page, double-click the EQ area at the top of the voice track strip.','Turn one band on. Boost it by a lot and sweep it until the problem sounds worst.','Turn that boost into a small cut at the same place.','Switch the EQ off and on.'],
 habits:['Fix the worst problem first, then stop.','If you cannot hear a difference, leave the band off.'],
-gaps:['The clip equaliser in the Inspector: its location was not read in a manual.'],
 practice:`Take a voice clip. Find one boomy or harsh region by sweeping and reduce it by about 3 dB. Save a before and after export.`,
 done:`you can describe what the cut removed.`,
 ask:['What does parametric mean?','Narrow or wide for a cut?','Why compare with the EQ off?'],

@@ -1,4 +1,6 @@
 // Week 8 (days 43-48): proxies and cache, archive, codecs, export presets, comparing exports, one-minute video.
+{const M=(ch,file)=>['Blackmagic Design, DaVinci Resolve 18 Reference Manual, '+ch+' (mirrored copy)','https://ltbits.github.io/davinci-resolve-manuals/DR18/'+file+'.pdf','Manufacturer, v18'];
+Object.assign(SR,{rm187:M('chapter 187, Rendering Media','DR18-RM14-Deliver')});}
 Object.assign(SR,{
 rm2:['Blackmagic Design, DaVinci Resolve 18 Reference Manual, chapter on setup and workflows (mirrored copy)','https://ltbits.github.io/davinci-resolve-manuals/DR18/DR18-RM02-SetupandWorkflows.pdf','Manufacturer, v18'],
 prx:['Blackmagic Design, DaVinci Resolve 18.6 Reference Manual, Proxy media (mirrored copy)','https://www.steakunderwater.com/VFXPedia/__man/Resolve18-6/DaVinciResolve18_Manual_files/part259.htm','Manufacturer, v18.6'],
@@ -52,7 +54,7 @@ cards:[['A proxy is…','a lighter copy used for editing.'],['The render cache s
 topics:[
 ['The project file alone',[['rm2',`Exporting a project writes “a self-contained file with a .drp file suffix.”`],['rm2',`~“Export Project” leaves out LUTs and stills. “Export Project With Stills and LUTs” includes them.`]],`A .drp holds your decisions: cuts, color, sound settings. It is small because the video files stay where they were. Opened on another computer without them, the clips are offline.`],
 ['The archive carries the media',[['bm',`“An archive is a self-contained project that includes all its media.”`],['rm2',`“The resulting archive that is written is a directory with the .dra file extension.”`]],`A .dra is a folder that holds the project and a copy of every file it uses, even files from different drives. It is large, and it is the thing to keep when a project is finished.`],
-['Check the space first',[['rm2',`“choose a volume that's large enough to accommodate the size of all the media from the project.”`]],`The archive is as big as all the material together. Look at the size of your media folder before you start.`],
+['Check the space first',[['rm2',`“choose a volume that's large enough to accommodate the size of all the media from the project…”`]],`The archive is as big as all the material together. Look at the size of your media folder before you start.`],
 ['A backup you have not restored is a hope',[['rm2',`~To restore, right-click in the Project Manager and choose Restore, then select the .dra folder, or drag the folder into the Project Manager.`]],`Restore it once, on a different folder, and play it. Then you know it works.`]],
 docs:[['Export the project only','Project Manager, right-click, Export Project','rm2'],['Archive with media','Project Manager, right-click the project, Archive','rm2'],['Bring an archive back','Project Manager, right-click, Restore','rm2']],
 steps:['Close the project and open the Project Manager.','Right-click the project, Archive, choose a drive with enough space.','In the dialog leave proxies and cache out, then confirm.','Restore it under a new name and play the timeline.'],
@@ -93,10 +95,9 @@ topics:[
 ['What a preset is',[['bm',`“DaVinci Resolve configures the Render Settings to output a file that conforms to the destination's requirements”`],['bm',`The Deliver page handles everything “from low-resolution editing proxies to the highest-quality master files”.`]],`A preset is a saved set of export settings. Ready-made ones exist for common destinations. Your own preset saves time and avoids forgetting a setting at midnight.`],
 ['What a platform asks for',[['yt',`~For uploads YouTube recommends MP4 with H.264, audio AAC-LC or Opus at 48 kHz, and the frame rate you recorded.`],['yt',`~For 1080p standard range at 24, 25 or 30 frames per second it suggests about 8 Mbps; at 48, 50 or 60 about 12 Mbps.`]],`These are upload figures: the platform compresses again. For your own master, use more. Keep 25 frames per second: changing the rate at export makes motion uneven.`],
 ['Master and copy',[['mdv',`“Higher bit rates inherently lead to larger output files”`]],`Deliver two files: a high quality master to keep, and a lighter copy to send. They come from the same timeline with two presets.`]],
-docs:[['Start from a ready preset','Deliver page, choose a preset at the top of Render Settings','bm'],['Keep your own','Creating a Custom Preset (Beginner\'s Guide, lesson 14)','bm']],
+docs:[['Start from a ready preset','Deliver page, choose a preset at the top of Render Settings','bm'],['Keep your own','Render Settings Options menu, Save as New Preset','rm187']],
 steps:['Deliver page: choose a ready preset or Custom.','Set MP4, H.264, resolution, 25 frames per second, bitrate; audio AAC.','Save the settings as a new preset from the menu of Render Settings.','Add to Render Queue, then render.'],
 habits:['Put the date and the version in the file name.','Watch the exported file from start to end.'],
-gaps:['The exact menu entry that saves a preset: not read.'],
 practice:`Create two presets, “master” and “send”. Export your week 5 video with both and compare the sizes.`,
 done:`you can export either one in two clicks.`,
 ask:['Why two presets?','What bitrate for a 1080p25 upload?','Why keep the frame rate?'],
@@ -110,10 +111,9 @@ topics:[
 ['Size against quality',[['mdv',`“Quality generally improves with higher bit rates”`],['mdv',`“Thus, it's always a tradeoff of size versus quality.”`]],`Bitrate is how much data each second may use. More data, fewer approximations. After a certain point you no longer see the difference, and only the size keeps growing.`],
 ['Some pictures are harder',[['mdv',`“the more motion there is in a video, the larger the output file will typically be.”`],['mdv',`“The more variability—such as noise—there is in the image, the more complex the compression process”`]],`A still face on a plain wall compresses well. Leaves in the wind, water, grain from a dark scene do not. Judge the hardest moment of your video, not the easiest.`],
 ['Where to look',[['mdv',`~Lossy compression produces artifacts and other forms of degradation, depending on the codec and on how much compression is applied.`]],`Look at smooth gradients (sky, walls), dark areas, fine texture and fast movement. Look at 100%, one pixel of the file on one pixel of the screen, and pause on the same frame in both files.`]],
-docs:[['Set the video bitrate','Deliver page, video settings, quality or bitrate limit','bm']],
+docs:[['Set the video bitrate','Render Settings, Video, Restrict to (Automatic or a maximum in Kb/s)','rm187']],
 steps:['Export the same 10 seconds at about 8 Mb/s and at about 20 Mb/s.','Import both into a new timeline, one above the other.','Set the viewer to 100%.','Switch the upper track off and on at the same frame.'],
 habits:['Choose a test part that contains movement and a dark area.','Compare also on the phone, where most people will watch.'],
-gaps:['The exact name of the bitrate control in your version: not read.'],
 practice:`Make the two exports, compare them at 100% and take a screenshot of the same frame from each. Write which differences you see and which bitrate you would use.`,
 done:`you can name a concrete place in the picture where the two differ, or state that you cannot see one.`,
 ask:['What kind of picture needs more bitrate?','Why compare the same frame?','When is more bitrate useless?'],
